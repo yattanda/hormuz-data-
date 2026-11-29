@@ -19,6 +19,7 @@ import subprocess
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -39,6 +40,40 @@ RSS_FEEDS = [
     "https://feeds.bbci.co.uk/news/world/rss.xml",
     "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
 ]
+
+# 情報元の版（2026-11-29 運営者。hormuz-ops/drafts/design/news-sources-expansion.md の段1）。
+# v1 は上の RSS_FEEDS（2026-10-25〜）。v2 は段1：
+#  - 協議の検索「Iran ceasefire talks 2026」は 11/16〜29 の15回で4件・11/29 は 0件だった。入力の見出しは
+#    攻撃・軍事 64%・外交・協議 6%に偏っていた。今の報道の語（talks・negotiations・mediation）で引き直す
+#  - 「MarineTraffic Hormuz ships 2026」は15回とも 0件。船への攻撃・拿捕・機雷の検索に替える
+#  - Google の検索は年の語をやめ、when:7d で直近7日に絞る（MAX_AGE_DAYS と同じ）
+#  - 1媒体の上限（SOURCE_CAP）で、同じ媒体が並ぶのを抑える
+#  - 選び方を「各検索から1件ずつ順番に」にし、1日（JST）の上限（DAY_CAP）で7日の幅に散らす
+# 本番に入れる前に、本番の直後の試し実行で5日並べて比べる（.github/workflows/update_manual.yml の Shadow）。
+# 推計した版は scenario-log.jsonl・scenario-inputs の feeds_version に残し、採点を版で分けられるようにする
+FEED_SETS = {
+    "v1": RSS_FEEDS,
+    "v2": [
+        "https://news.google.com/rss/search?q=Hormuz+strait+Iran+blockade+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=Hormuz+oil+flow+tanker+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=Iran+US+talks+OR+negotiations+OR+mediation+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=Iran+war+oil+price+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=war+risk+insurance+tanker+Hormuz+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=Hormuz+ship+attacked+OR+seized+OR+mine+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "https://www.aljazeera.com/xml/rss/all.xml",
+        "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
+    ],
+}
+# 1媒体あたりの上限（重複を除いた後・新しい順に数える）。None は上限なし（v1 は今までどおり）
+SOURCE_CAP = {"v1": None, "v2": 4}
+# 1日（JST）あたりの上限。v2 は when:7d で新しい記事が多く集まり、上限なしだと 40件が直近 0.8日分で
+# 埋まった（11/29 の手元の試し。v1 は最大 5.6日）。毎日の入れ替わりが増えないよう、7日の幅に散らす
+DAY_CAP = {"v1": None, "v2": 10}
+# v2 で1フィードから候補にする最大件数（Google ニュースの RSS は1回に最大100件）
+RR_FEED_POOL = 100
+# 本番の版。切り替えはこの値を直す PR で行う（環境変数 SCENARIO_FEEDS か --feeds で上書きできる）
+DEFAULT_FEEDS_VERSION = "v1"
 
 # 報道値（reported_figures）用に足していた検索3本（FIGURE_FEEDS・2026-10-26）は 2026-11-14 に外した。
 # 11/9〜11/14 の6回とも採用 0件で（Google ニュースの RSS は説明文が空で、数字の入った見出しがほぼ無い）、
@@ -95,11 +130,36 @@ def title_key(title):
     return re.sub(r"\W+", "", base).lower()
 
 
+# Google ニュースは短い間に続けて引くと 429・503 を返す（11/29：本番の6本すべて 503・試し実行で1本 429）。
+# 同じホストへは間をあけ、429・503 は1回だけ取り直す
+FEED_INTERVAL_SEC = 2
+FEED_RETRY_WAIT_SEC = 15
+_last_fetch = {}
+
+
+def parse_feed_xml(url):
+    """フィードを取って XML の根を返す。同じホストへは FEED_INTERVAL_SEC あけ、429・503 は1回だけ取り直す。"""
+    host = urllib.parse.urlparse(url).hostname or ""
+    for attempt in range(2):
+        wait = FEED_INTERVAL_SEC - (time.monotonic() - _last_fetch.get(host, -1e9))
+        if wait > 0:
+            time.sleep(wait)
+        _last_fetch[host] = time.monotonic()
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=10) as response:
+                return ET.parse(response).getroot()
+        except urllib.error.HTTPError as e:
+            if attempt == 0 and e.code in (429, 503):
+                print(f"[RSS] HTTP {e.code}・{FEED_RETRY_WAIT_SEC} 秒後に取り直す: {url[:70]}", file=sys.stderr)
+                time.sleep(FEED_RETRY_WAIT_SEC)
+                continue
+            raise
+
+
 def fetch_feed(url, now, max_age_days):
     """1本のフィードから、期間内でキーワードに合う記事を新しい順に返す。"""
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=10) as response:
-        root = ET.parse(response).getroot()
+    root = parse_feed_xml(url)
     host = urllib.parse.urlparse(url).hostname or ""
     items = []
     for item in root.iter("item"):
@@ -133,35 +193,82 @@ def fetch_feed(url, now, max_age_days):
     return items
 
 
-def fetch_rss_news(max_items=40, max_age_days=MAX_AGE_DAYS, per_feed_max=PER_FEED_MAX):
-    """全フィードからホルムズ関連の記事を集め、重複を除いて新しい順に返す。"""
+def fetch_rss_news(max_items=40, max_age_days=MAX_AGE_DAYS, per_feed_max=PER_FEED_MAX, feeds_version="v1"):
+    """全フィードからホルムズ関連の記事を集め、重複を除いて返す。
+
+    v1：各フィードの新しい順 per_feed_max 件を合わせ、全体を新しい順に max_items 件（2026-10-25〜）。
+    v2：各フィードから新しい順に1件ずつ順番に取る（話題＝検索ごとの釣り合いを保つ）。そのとき
+        1媒体 SOURCE_CAP 件・1日（JST）DAY_CAP 件を超える記事は飛ばす。並びは最後に新しい順にする。
+    """
     now = datetime.now(timezone.utc)
-    collected = []
-    for url in RSS_FEEDS:
+    round_robin = feeds_version != "v1"
+    source_cap = SOURCE_CAP.get(feeds_version)
+    day_cap = DAY_CAP.get(feeds_version)
+    # v2 は各フィードの全部（最大 RR_FEED_POOL 件）を候補にし、選ぶときに上限で絞る
+    take = RR_FEED_POOL if round_robin else per_feed_max
+    per_feed = []
+    collected = 0
+    for url in FEED_SETS[feeds_version]:
         try:
             items = fetch_feed(url, now, max_age_days)
         except Exception as e:
             print(f"[RSS] Error fetching {url}: {e}", file=sys.stderr)
             continue
         print(f"[RSS] {len(items):3d} 件（期間内・該当）: {url[:70]}")
-        for item in items[:per_feed_max]:
+        for item in items[:take]:
             item["feed"] = url
-        collected.extend(items[:per_feed_max])
+        per_feed.append(items[:take])
+        collected += len(items[:take])
 
     seen = set()
-    unique = []
-    for item in sorted(collected, key=lambda x: x["published"], reverse=True):
+    per_source = {}
+    per_day = {}
+    skipped = {"source": 0, "day": 0}
+
+    def accept(item):
         key = title_key(item["title"])
         if key in seen:
-            continue
+            return False
+        src = (item.get("source") or item.get("domain") or "").strip().lower()
+        if source_cap is not None and per_source.get(src, 0) >= source_cap:
+            skipped["source"] += 1
+            return False
+        day = jst_date(item["published"])
+        if day_cap is not None and per_day.get(day, 0) >= day_cap:
+            skipped["day"] += 1
+            return False
         seen.add(key)
-        unique.append(item)
+        per_source[src] = per_source.get(src, 0) + 1
+        per_day[day] = per_day.get(day, 0) + 1
+        return True
 
-    news = unique[:max_items]
+    news = []
+    if round_robin:
+        queues = [list(items) for items in per_feed]
+        while len(news) < max_items and any(queues):
+            for q in queues:
+                while q:
+                    item = q.pop(0)
+                    if accept(item):
+                        news.append(item)
+                        break
+                if len(news) >= max_items:
+                    break
+        news.sort(key=lambda x: x["published"], reverse=True)
+    else:
+        merged = [item for items in per_feed for item in items]
+        for item in sorted(merged, key=lambda x: x["published"], reverse=True):
+            if accept(item):
+                news.append(item)
+        news = news[:max_items]
+
+    if skipped["source"] or skipped["day"]:
+        print(f"[RSS] 上限で飛ばした：1媒体 {source_cap} 件で {skipped['source']} 件・"
+              f"1日 {day_cap} 件で {skipped['day']} 件（版 {feeds_version}）")
     if news:
         ages = sorted((now - n["published"]).total_seconds() / 86400 for n in news)
-        print(f"[RSS] 採用 {len(news)} 件（重複除去前 {len(collected)} 件）"
-              f" / 古さ 中央値 {ages[len(ages) // 2]:.1f} 日・最大 {ages[-1]:.1f} 日")
+        print(f"[RSS] 採用 {len(news)} 件（候補 {collected} 件） / 古さ 中央値 {ages[len(ages) // 2]:.1f} 日"
+              f"・最大 {ages[-1]:.1f} 日")
     return news
 
 
@@ -917,7 +1024,7 @@ def scenario_inputs_path(at, base=SCENARIO_INPUTS_DIR):
     return f"{base}/{at[:10]}_{at[11:13]}{at[14:16]}.json"
 
 
-def scenario_inputs_record(at, news_items, context_path="data/context.json"):
+def scenario_inputs_record(at, news_items, context_path="data/context.json", feeds_version=None):
     """推計に渡した見出しの記録（docs/data-sources-redesign.md §5-4。2026-11-14 運営者）。
 
     確率が動いたとき、揺れか入力の変化かを後から見分けるために残す。リポジトリは公開なので、
@@ -932,6 +1039,7 @@ def scenario_inputs_record(at, news_items, context_path="data/context.json"):
     return {
         "at": at,
         "context_sha256": context_sha256,
+        "feeds_version": feeds_version,
         "items": [
             {
                 "n": i,
@@ -948,7 +1056,7 @@ def scenario_inputs_record(at, news_items, context_path="data/context.json"):
     }
 
 
-def scenario_log_entry(manual, news_count, model_id=None, status_quo_ai=None, inputs=None):
+def scenario_log_entry(manual, news_count, model_id=None, status_quo_ai=None, inputs=None, feeds_version=None):
     """予測の記録の1行（docs/data-sources-redesign.md §5-4）。
 
     採点（scripts/score_scenarios.py）は judgment_date ごとに、判定日に当たったシナリオと
@@ -972,6 +1080,8 @@ def scenario_log_entry(manual, news_count, model_id=None, status_quo_ai=None, in
         "status_quo_ai": status_quo_ai,
         "inputs": inputs,
         "context_updated": (manual.get("context") or {}).get("updated"),
+        # 入力の情報元の版（FEED_SETS）。採点を版で分けるため（2026-11-29）。それより前の行には無い（v1）
+        "feeds_version": feeds_version,
     }
 
 
@@ -992,6 +1102,10 @@ def parse_args(argv=None):
                    help="ファイルを書かず、結果を表示するだけ")
     p.add_argument("--dry-run-entry", metavar="PATH",
                    help="--dry-run のとき、予測の記録に足すはずだった1行を PATH に書く（見張りの試し実行用）")
+    p.add_argument("--feeds", choices=sorted(FEED_SETS), default=None,
+                   help=f"入力の情報元の版（既定は環境変数 SCENARIO_FEEDS、無ければ {DEFAULT_FEEDS_VERSION}）")
+    p.add_argument("--dry-run-inputs", metavar="PATH",
+                   help="--dry-run のとき、推計に渡した見出しの記録を PATH に書く（本番との比べ用）")
     p.add_argument("--samples", type=int, default=SAMPLES,
                    help=f"同じ入力で答えさせる回数（既定 {SAMPLES}）")
     return p.parse_args(argv)
@@ -1009,7 +1123,12 @@ def main(argv=None):
     estimate = make_estimator()
 
     print("[Manual] Fetching RSS news...")
-    news_items = fetch_rss_news(max_items=MAX_ITEMS)
+    feeds_version = args.feeds or os.environ.get("SCENARIO_FEEDS") or DEFAULT_FEEDS_VERSION
+    if feeds_version not in FEED_SETS:
+        print(f"[Manual] 情報元の版 {feeds_version} がありません（{sorted(FEED_SETS)}）。", file=sys.stderr)
+        sys.exit(1)
+    print(f"[Manual] 情報元の版: {feeds_version}")
+    news_items = fetch_rss_news(max_items=MAX_ITEMS, feeds_version=feeds_version)
     print(f"[Manual] Found {len(news_items)} relevant articles.")
 
     if not news_items:
@@ -1078,7 +1197,7 @@ def main(argv=None):
 
     manual = build_manual_json(data, context, load_existing_manual())
     inputs_path = scenario_inputs_path(manual["updated_at"])
-    entry = scenario_log_entry(manual, len(news_items), model_id, status_quo_ai, inputs_path)
+    entry = scenario_log_entry(manual, len(news_items), model_id, status_quo_ai, inputs_path, feeds_version)
 
     if args.dry_run:
         print("[Manual] --dry-run のため書き込みません。")
@@ -1087,11 +1206,15 @@ def main(argv=None):
             # リポジトリの外（Actions の RUNNER_TEMP など）に置き、見張りの試し実行が読む
             write_json(entry, args.dry_run_entry)
             print(f"[Manual] 予測の記録に足すはずだった1行を {args.dry_run_entry} に書きました")
+        if args.dry_run_inputs:
+            write_json(scenario_inputs_record(manual["updated_at"], news_items, feeds_version=feeds_version),
+                       args.dry_run_inputs)
+            print(f"[Manual] 推計に渡した見出し {len(news_items)} 件を {args.dry_run_inputs} に書きました")
         return
 
     save_manual(manual)
     os.makedirs(SCENARIO_INPUTS_DIR, exist_ok=True)
-    write_json(scenario_inputs_record(manual["updated_at"], news_items), inputs_path)
+    write_json(scenario_inputs_record(manual["updated_at"], news_items, feeds_version=feeds_version), inputs_path)
     print(f"[Manual] 推計に渡した見出し {len(news_items)} 件を {inputs_path} に書きました")
     append_scenario_log(entry)
 

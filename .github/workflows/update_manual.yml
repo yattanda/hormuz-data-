@@ -9,6 +9,10 @@ on:
         description: '試し実行（ファイルを書かず、コミットもしない。結果はログに出す）'
         type: boolean
         default: false
+      feeds:
+        description: '入力の情報元の版（空なら本番の版。試し実行で次の版を確かめるときに v2 など）'
+        type: string
+        default: ''
 
 jobs:
   fetch-manual:
@@ -33,6 +37,8 @@ jobs:
       - name: Fetch and analyze news
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          # 空なら fetch_manual.py の本番の版（DEFAULT_FEEDS_VERSION）
+          SCENARIO_FEEDS: ${{ inputs.feeds }}
         # 本番は 09:30 JST の cron-job.org からの起動（workflow_dispatch）。
         # GitHub の予約実行は数時間遅れて動く予備なので、今日すでに更新済みなら何もしない
         run: |
@@ -58,6 +64,34 @@ jobs:
           if [ -d data/scenario-inputs ]; then git add data/scenario-inputs; fi
           git diff --staged --quiet || git commit -m "chore: update manual $(date -u '+%Y-%m-%d %H:%M UTC')"
           git push
+
+      # 影の試し実行：本番の直後に、次の版の情報元（SHADOW_FEEDS）で同じ推計を試す。ファイルは書かず
+      # コミットもしない。結果（予測の記録に足すはずだった1行と、推計に渡した見出し）は成果物に残し、
+      # 本番と並べて比べる（2026-11-29 運営者：切り替えの前に5日。hormuz-ops/drafts/design/news-sources-expansion.md）。
+      # 本番（cron-job.org からの起動）の回だけ動く。失敗しても本番には影響しない。比べ終えたらこの段を外す
+      - name: Shadow run (next feeds)
+        if: github.event_name == 'workflow_dispatch' && inputs.dry_run != true
+        continue-on-error: true
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          SHADOW_FEEDS: v2
+        run: |
+          mkdir -p "$RUNNER_TEMP/shadow"
+          python scripts/fetch_manual.py --dry-run --feeds "$SHADOW_FEEDS" \
+            --dry-run-entry "$RUNNER_TEMP/shadow/scenario-log-entry.json" \
+            --dry-run-inputs "$RUNNER_TEMP/shadow/scenario-inputs.json" > "$RUNNER_TEMP/shadow/log.txt" 2>&1 \
+            || echo "::warning::影の試し実行（$SHADOW_FEEDS）が失敗しました"
+          grep -E "^\[(RSS|Manual)\]" "$RUNNER_TEMP/shadow/log.txt" | grep -v "Error fetching" | tail -8 || true
+
+      - name: Upload shadow result
+        if: github.event_name == 'workflow_dispatch' && inputs.dry_run != true
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: shadow-${{ github.run_id }}
+          path: ${{ runner.temp }}/shadow/
+          if-no-files-found: ignore
+          retention-days: 30
 
       # 食い違いの検査と採点。WARN はこの実行の要約に出す。推計が失敗した日も、
       # 今あるファイルで検査する。ここが失敗してもワークフローは止めない
