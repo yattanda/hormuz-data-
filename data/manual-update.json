@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T09:32:29+09:00",
+  "updated_at": "2026-11-29T09:59:11+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
@@ -22,22 +22,22 @@
   "war_risk_premium_source": null,
   "scenario": {
     "A_diplomacy_pct": 12,
-    "B_partial_blockade_pct": 52,
-    "C_full_blockade_pct": 15,
-    "D_escalation_pct": 21
+    "B_partial_blockade_pct": 48,
+    "C_full_blockade_pct": 20,
+    "D_escalation_pct": 20
   },
   "scenario_range": {
     "A_diplomacy_pct": [
       12,
-      15
+      14
     ],
     "B_partial_blockade_pct": [
-      50,
-      54
+      45,
+      50
     ],
     "C_full_blockade_pct": [
-      14,
-      18
+      18,
+      23
     ],
     "D_escalation_pct": [
       20,
@@ -48,24 +48,40 @@
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "イラン海軍は、ホルムズ海峡東方で石油タンカーが機雷に触れて炎上したと主張した。",
+      "text": "米軍がイランの封鎖を突破しようとした商船を航行不能にし、イラン側は封鎖を打ち破ると表明した。",
       "items": [
-        1
+        14,
+        16,
+        18
       ],
       "sources": [
         {
+          "source": "The Jerusalem Post",
+          "domain": "www.jpost.com",
+          "title": "Senior IRGC officials vow to break US blockade on Strait of Hormuz, claim Iran's ports are 'open' - The Jerusalem Post",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxLU1CUTdXdndZZllNbjFmYUJIbjI5dTkxYnVUeTZpSVEwQ0JQVkNDQ3FJdzh4N0JtbnJ1aWI0Q3RFcDdDTkUtN05wclJSNFBVZlRnSmZGNHh1TTVFa3MwOEEyMURzdkdHY1E?oc=5",
+          "published": "2026-11-28"
+        },
+        {
           "source": "Al Jazeera",
           "domain": "www.aljazeera.com",
-          "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-          "published": "2026-11-29"
+          "title": "US military says it disabled merchant ship trying to breach Iran blockade - Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHhKQVVmUXhlYkI2T3JnUlhHb3pLYk9FRmlqX19JcjZrNWdFV0g3VDdZbGRSclp6akN4bnNjTFctbkdNanpLZWxVSkhPZXVWMDNLVjY1Vm9fTFZWQk10NFAtNFBkenhpMkZkSDFFaWpVVlRGVDhxZnNncmg5dXlVT1ZoaVlYQTZEQnVpc3o4UEhmLVFaeUJpQ0VwTzFVVkdhQWpHWGZ2T2JtM0pTSVl3YzA3R0dNUdIBuwFBVV95cUxQMl9KeEFfTjdYTkRLM1Zfblg0S3Q1OUVhQ1l1VVcyNHhrbHRjQ2Zvcl9TengzSTVrakVPWDM0d00zZy16N21VQVJ0QXNpSW1TT1hraHJYUkc5V3Q5bGxQbktSQ2t0SWlSWWlDeGtYeHBiS1haNDZhNHJJQ1Y0bU5sR1NwX0VCeVJaVlFlMVZkcEhJbzJZbHc0SGx6MFBRc3dLeVVwS0FSd0psbllDMXl6NThCdUNzbnpYcFY0?oc=5",
+          "published": "2026-11-28"
+        },
+        {
+          "source": "Reuters",
+          "domain": "www.reuters.com",
+          "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5",
+          "published": "2026-11-28"
         }
       ]
     },
     {
-      "text": "クウェートへのイランのドローン攻撃でイタリア人2人が死亡したと当局者が述べ、戦争終結に向けた協議は停滞が続く。",
+      "text": "クウェートへのドローン攻撃でイタリア人2人が死亡し、戦争終結に向けた協議は停滞している。",
       "items": [
-        4
+        23
       ],
       "sources": [
         {
@@ -79,5 +95,5 @@
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "イラン海軍は、ホルムズ海峡東方で石油タンカーが機雷に触れて炎上したと主張した。クウェートへのイランのドローン攻撃でイタリア人2人が死亡したと当局者が述べ、戦争終結に向けた協議は停滞が続く。"
+  "last_manual_note": "米軍がイランの封鎖を突破しようとした商船を航行不能にし、イラン側は封鎖を打ち破ると表明した。クウェートへのドローン攻撃でイタリア人2人が死亡し、戦争終結に向けた協議は停滞している。"
 }
