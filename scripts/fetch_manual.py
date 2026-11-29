@@ -56,6 +56,11 @@ KEYWORDS = ["Hormuz", "Iran", "blockade", "oil", "tanker", "ceasefire", "strait"
 MAX_AGE_DAYS = 7
 PER_FEED_MAX = 12
 MAX_ITEMS = 40
+# これより少ないときは推計しない（前回の値を残す）。2026-11-29 09:32 JST の回は
+# Google ニュースの検索6本がすべて HTTP 503 で、入力が 10件（いつもは 32〜40件・
+# 古さの中央値 3.5日）のまま公開された。本番（09:30）で止まれば、数時間遅れて動く GitHub の予約実行
+# （予備・--skip-if-updated-today）が取り直す
+MIN_ITEMS = 25
 
 # 媒体名を持たないフィード（<source> が無い）の表示名
 FEED_LABELS = {
@@ -1009,6 +1014,12 @@ def main(argv=None):
 
     if not news_items:
         print("[Manual] No news found. Skipping update.", file=sys.stderr)
+        sys.exit(0)
+    if len(news_items) < MIN_ITEMS:
+        # ::warning:: は Actions の実行の画面に注記として出る
+        print(f"::warning::推計の入力が {len(news_items)} 件で、下限の {MIN_ITEMS} 件に足りません。"
+              "フィードの取得の失敗とみて今回は更新せず、前回の値を残します"
+              "（予備の実行が取り直します）。", file=sys.stderr)
         sys.exit(0)
 
     context = load_context()
