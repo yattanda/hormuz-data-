@@ -19,6 +19,7 @@ import subprocess
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -129,11 +130,36 @@ def title_key(title):
     return re.sub(r"\W+", "", base).lower()
 
 
+# Google ニュースは短い間に続けて引くと 429・503 を返す（11/29：本番の6本すべて 503・試し実行で1本 429）。
+# 同じホストへは間をあけ、429・503 は1回だけ取り直す
+FEED_INTERVAL_SEC = 2
+FEED_RETRY_WAIT_SEC = 15
+_last_fetch = {}
+
+
+def parse_feed_xml(url):
+    """フィードを取って XML の根を返す。同じホストへは FEED_INTERVAL_SEC あけ、429・503 は1回だけ取り直す。"""
+    host = urllib.parse.urlparse(url).hostname or ""
+    for attempt in range(2):
+        wait = FEED_INTERVAL_SEC - (time.monotonic() - _last_fetch.get(host, -1e9))
+        if wait > 0:
+            time.sleep(wait)
+        _last_fetch[host] = time.monotonic()
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=10) as response:
+                return ET.parse(response).getroot()
+        except urllib.error.HTTPError as e:
+            if attempt == 0 and e.code in (429, 503):
+                print(f"[RSS] HTTP {e.code}・{FEED_RETRY_WAIT_SEC} 秒後に取り直す: {url[:70]}", file=sys.stderr)
+                time.sleep(FEED_RETRY_WAIT_SEC)
+                continue
+            raise
+
+
 def fetch_feed(url, now, max_age_days):
     """1本のフィードから、期間内でキーワードに合う記事を新しい順に返す。"""
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=10) as response:
-        root = ET.parse(response).getroot()
+    root = parse_feed_xml(url)
     host = urllib.parse.urlparse(url).hostname or ""
     items = []
     for item in root.iter("item"):
