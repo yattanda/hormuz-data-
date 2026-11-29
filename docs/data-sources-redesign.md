@@ -209,6 +209,7 @@ AI に流量を推計させる欄（`hormuz_daily_flow_mbpd`・`flow_disruption_
 - **予測の記録**：毎日の確率・幅・判定日・入力の記事数・モデルを `data/scenario-log.jsonl` に1行ずつ足す（`fetch_manual.py`・`--dry-run` では書かない。git の履歴からも復元できるが、採点に使いやすい形で持つ）
   - モデルは CLI の出力 JSON の `modelUsage` から取った実際のモデル ID（`model`）と、指定した別名（`model_requested`）。取れなかった日は `model` が null
   - 10/25 17:57・10/26 09:32 の2回は git の履歴から入れ直した（`backfilled` に元のコミット。記事数とモデル ID は null）。10/24〜25 の Gemini の回は入れない
+  - PR 4 のマージ（11/15）が遅れ、10/27〜11/15 の20日（判定日 2027-01-25〜02-13）が抜けていたので、2026-11-29 に同じ形で入れ直した（運営者）。各日 09:3x の1回だけで、どれも5回の中央値。`context_updated` は当時の `context.json`（10-25・10-26）で、D は 11/15 より前の広い読み方。11/9〜11/15 の入力には報道値用の検索3本の記事が混ざる（`backfilled.note` に書いた）
   - 同じ判定日の行が複数あれば（手動の再実行など）、採点は最後の行を使う
 - **推計に渡した見出しの記録**（2026-11-14 追加）：1回ごとに `data/scenario-inputs/YYYY-MM-DD_HHMM.json`（`updated_at` の JST の日時）。中身は `at`・`context_sha256`（`context.json` の中身のハッシュ。同じなら前提と経緯は同じ）・`items`（プロンプトの番号 `n`・`title`・`source`・`domain`・`link`・`published`・`feed`）。`scenario-log.jsonl` の行の `inputs` がこのパスを指す（それより前の行には無い）。説明文と本文は入れない（リポジトリが公開のため）。1回 約25KB・1年で約9MB の見込み
 - **採点**：運営者が「その日に判定したら当たるシナリオ」を期間ごとに記録する（`data/scenario-outcomes.json`・根拠の出典つき。D の「判定日までに」は「その日までの90日に」と読む）。`scripts/score_scenarios.py` が多クラスの Brier スコア（0 が満点・2 が最悪）を出し、次の3つと比べる
