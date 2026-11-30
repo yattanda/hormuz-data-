@@ -1,60 +1,82 @@
 {
-  "updated_at": "2026-11-29T09:59:11+09:00",
+  "updated_at": "2026-11-30T09:31:56+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 14,
+    "age_days": 15,
     "stale_after_days": 30,
     "stale": false,
     "timeline_updated": "2026-11-26",
-    "timeline_age_days": 3,
+    "timeline_age_days": 4,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
     "note": "この推計に与えた前提の基準日。data/context.json で管理している。"
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-02-27"
+    "judgment_date": "2027-02-28"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
     "A_diplomacy_pct": 12,
-    "B_partial_blockade_pct": 48,
-    "C_full_blockade_pct": 20,
-    "D_escalation_pct": 20
+    "B_partial_blockade_pct": 53,
+    "C_full_blockade_pct": 14,
+    "D_escalation_pct": 21
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      12,
-      14
+      10,
+      13
     ],
     "B_partial_blockade_pct": [
-      45,
-      50
+      50,
+      55
     ],
     "C_full_blockade_pct": [
-      18,
-      23
+      14,
+      15
     ],
     "D_escalation_pct": [
       20,
-      20
+      22
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "米軍がイランの封鎖を突破しようとした商船を航行不能にし、イラン側は封鎖を打ち破ると表明した。",
+      "text": "アラグチ外相は米国との間接協議に新たな進展はないと述べた。",
       "items": [
-        14,
-        16,
-        18
+        1
       ],
       "sources": [
+        {
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+          "published": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "text": "米軍が封鎖突破を図った船を航行不能にし、IRGC幹部は封鎖を破ると表明した。",
+      "items": [
+        11,
+        21,
+        23
+      ],
+      "sources": [
+        {
+          "source": "gCaptain",
+          "domain": "gcaptain.com",
+          "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade - gCaptain",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWZLY0tJSTZ3c2pGNFFuLVl6T0xBcUMyWU5XMG10dndNVlZ6dDl1SDA2VHh1UXpMakgwSTExYkQyNDlpNXZ3ZmwzbUlZc1FJWjI4TkJFbng3c2ZKVHA3WmlHSHRhQ2xXNE1EMUpCUFIyZ2UzRS1CRGNrS0luNlpWVW9Jd2NwbE1PcVBQSFBuNXJ0ckhSajV0ZlJSaw?oc=5",
+          "published": "2026-11-29"
+        },
         {
           "source": "The Jerusalem Post",
           "domain": "www.jpost.com",
@@ -68,32 +90,33 @@
           "title": "US military says it disabled merchant ship trying to breach Iran blockade - Al Jazeera",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHhKQVVmUXhlYkI2T3JnUlhHb3pLYk9FRmlqX19JcjZrNWdFV0g3VDdZbGRSclp6akN4bnNjTFctbkdNanpLZWxVSkhPZXVWMDNLVjY1Vm9fTFZWQk10NFAtNFBkenhpMkZkSDFFaWpVVlRGVDhxZnNncmg5dXlVT1ZoaVlYQTZEQnVpc3o4UEhmLVFaeUJpQ0VwTzFVVkdhQWpHWGZ2T2JtM0pTSVl3YzA3R0dNUdIBuwFBVV95cUxQMl9KeEFfTjdYTkRLM1Zfblg0S3Q1OUVhQ1l1VVcyNHhrbHRjQ2Zvcl9TengzSTVrakVPWDM0d00zZy16N21VQVJ0QXNpSW1TT1hraHJYUkc5V3Q5bGxQbktSQ2t0SWlSWWlDeGtYeHBiS1haNDZhNHJJQ1Y0bU5sR1NwX0VCeVJaVlFlMVZkcEhJbzJZbHc0SGx6MFBRc3dLeVVwS0FSd0psbllDMXl6NThCdUNzbnpYcFY0?oc=5",
           "published": "2026-11-28"
-        },
-        {
-          "source": "Reuters",
-          "domain": "www.reuters.com",
-          "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5",
-          "published": "2026-11-28"
         }
       ]
     },
     {
-      "text": "クウェートへのドローン攻撃でイタリア人2人が死亡し、戦争終結に向けた協議は停滞している。",
+      "text": "イランはホルムズでタンカーが機雷に触れたと主張している。",
       "items": [
-        23
+        10,
+        32
       ],
       "sources": [
         {
-          "source": "New York Times",
-          "domain": "rss.nytimes.com",
-          "title": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
-          "link": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
-          "published": "2026-11-27"
+          "source": "https://houseofsaud.com/",
+          "domain": "houseofsaud.com",
+          "title": "Iran’s Navy Says 1 of 3 Tankers Hit Mine and Caught Fire in Hormuz - https://houseofsaud.com/",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CbDdULTdhN0MzZEViRTVqYmR4cExFQXZSTEtXVGM1Z2t4eVRaMUdZMVFNUUN3a0Z4T0JMaTZ6MnlJSG5WUkIzNk9ZTElaMTZPSnpsWmFuQkNlV0Zzc1lMQWFCSHc0MGZnY2RR?oc=5",
+          "published": "2026-11-29"
+        },
+        {
+          "source": "Reuters",
+          "domain": "www.reuters.com",
+          "title": "Iran's Revolutionary Guards say two oil tankers hit sea mines near Oman’s Khasab - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcHNnYmJXdWlaS3JfaTRfQUhza0lkR0lSNjhWNVJoY1Mxd3VSVVZyOHV0R0xZbHl2TS1FX2VROGg0bmg1dHFUbG9ZckxfT2lSaFotSmNFczlabFRHWjZZUEYycHA3S0tXN0p4cHFvbjUyam9IcDBwYkFBSTJfbFZwLTVickFLaFU0bTYxeHI3eHVGTmQyV3ozMTQzWm4tWGduQi00RHJoclptRnlsQjJqdTdMTU9yX2w0OXRmanYtUndOZmtaSy1JdmRuRzg?oc=5",
+          "published": "2026-11-26"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "米軍がイランの封鎖を突破しようとした商船を航行不能にし、イラン側は封鎖を打ち破ると表明した。クウェートへのドローン攻撃でイタリア人2人が死亡し、戦争終結に向けた協議は停滞している。"
+  "last_manual_note": "アラグチ外相は米国との間接協議に新たな進展はないと述べた。米軍が封鎖突破を図った船を航行不能にし、IRGC幹部は封鎖を破ると表明した。イランはホルムズでタンカーが機雷に触れたと主張している。"
 }
