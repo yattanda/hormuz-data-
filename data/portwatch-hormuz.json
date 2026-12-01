@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-25T08:16:41+09:00",
+  "fetched_at": "2026-12-02T03:03:06+09:00",
   "measurement": "actual",
   "source": "IMF PortWatch（Daily Chokepoint Transit Calls）",
   "source_url": "https://portwatch.imf.org/datasets/3da2b9ca97684916b75c4013f95d18ab_0/about",
@@ -10,15 +10,15 @@
     "portid": "chokepoint6",
     "portname": "Strait of Hormuz"
   },
-  "latest_date": "2026-11-22",
+  "latest_date": "2026-11-29",
   "window": {
-    "period": "2026-11-16/2026-11-22",
+    "period": "2026-11-23/2026-11-29",
     "days": 7,
-    "total": 2.7,
-    "tanker": 0.3,
-    "cargo": 2.4,
-    "capacity_tanker_t": 1103,
-    "tanker_days_without_capacity": 0
+    "total": 1.7,
+    "tanker": 0.4,
+    "cargo": 1.3,
+    "capacity_tanker_t": 13306,
+    "tanker_days_without_capacity": 1
   },
   "baselines": {
     "2025": {
@@ -39,62 +39,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-09-24",
-      "total": 5,
-      "tanker": 3,
-      "cargo": 2,
-      "capacity_tanker_t": 56216,
-      "capacity_t": 104329
-    },
-    {
-      "date": "2026-09-25",
-      "total": 3,
-      "tanker": 2,
-      "cargo": 1,
-      "capacity_tanker_t": 4771,
-      "capacity_t": 4771
-    },
-    {
-      "date": "2026-09-26",
-      "total": 4,
-      "tanker": 1,
-      "cargo": 3,
-      "capacity_tanker_t": 14589,
-      "capacity_t": 15403
-    },
-    {
-      "date": "2026-09-27",
-      "total": 1,
-      "tanker": 1,
-      "cargo": 0,
-      "capacity_tanker_t": 8866,
-      "capacity_t": 8866
-    },
-    {
-      "date": "2026-09-28",
-      "total": 4,
-      "tanker": 2,
-      "cargo": 2,
-      "capacity_tanker_t": 19870,
-      "capacity_t": 34506
-    },
-    {
-      "date": "2026-09-29",
-      "total": 1,
-      "tanker": 0,
-      "cargo": 1,
-      "capacity_tanker_t": 0,
-      "capacity_t": 71715
-    },
-    {
-      "date": "2026-09-30",
-      "total": 4,
-      "tanker": 4,
-      "cargo": 0,
-      "capacity_tanker_t": 94024,
-      "capacity_t": 94024
-    },
     {
       "date": "2026-10-01",
       "total": 0,
@@ -518,6 +462,62 @@
       "cargo": 1,
       "capacity_tanker_t": 0,
       "capacity_t": 0
+    },
+    {
+      "date": "2026-11-23",
+      "total": 1,
+      "tanker": 1,
+      "cargo": 0,
+      "capacity_tanker_t": 0,
+      "capacity_t": 0
+    },
+    {
+      "date": "2026-11-24",
+      "total": 0,
+      "tanker": 0,
+      "cargo": 0,
+      "capacity_tanker_t": 0,
+      "capacity_t": 0
+    },
+    {
+      "date": "2026-11-25",
+      "total": 1,
+      "tanker": 0,
+      "cargo": 1,
+      "capacity_tanker_t": 0,
+      "capacity_t": 38815
+    },
+    {
+      "date": "2026-11-26",
+      "total": 2,
+      "tanker": 2,
+      "cargo": 0,
+      "capacity_tanker_t": 93144,
+      "capacity_t": 93144
+    },
+    {
+      "date": "2026-11-27",
+      "total": 3,
+      "tanker": 0,
+      "cargo": 3,
+      "capacity_tanker_t": 0,
+      "capacity_t": 82979
+    },
+    {
+      "date": "2026-11-28",
+      "total": 2,
+      "tanker": 0,
+      "cargo": 2,
+      "capacity_tanker_t": 0,
+      "capacity_t": 4755
+    },
+    {
+      "date": "2026-11-29",
+      "total": 3,
+      "tanker": 0,
+      "cargo": 3,
+      "capacity_tanker_t": 0,
+      "capacity_t": 1124
     }
   ],
   "note": "AIS で捕捉した通航の集計（IMF PortWatch）。AIS を切った船は含まない下限。対象はコンテナ・ばら積み・一般貨物・RoRo・タンカーの5種類。capacity_* は PortWatch が喫水などから推定した積載量（トン）。日付は UTC。fetched_at は中身が最後に変わった日時。"
