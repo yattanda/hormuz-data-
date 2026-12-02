@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:19:28+09:00",
+  "updated_at": "2026-12-02T09:31:59+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
@@ -21,14 +21,14 @@
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 14,
-    "B_partial_blockade_pct": 42,
-    "C_full_blockade_pct": 14,
-    "D_escalation_pct": 30
+    "A_diplomacy_pct": 15,
+    "B_partial_blockade_pct": 43,
+    "C_full_blockade_pct": 15,
+    "D_escalation_pct": 27
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      12,
+      14,
       15
     ],
     "B_partial_blockade_pct": [
@@ -36,11 +36,11 @@
       45
     ],
     "C_full_blockade_pct": [
-      10,
+      15,
       16
     ],
     "D_escalation_pct": [
-      30,
+      25,
       30
     ]
   },
@@ -48,9 +48,32 @@
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "IRGC海軍幹部は米国の海上封鎖に対抗する計画を近く実行すると述べた。",
+      "text": "イランは7条件付きで48時間以内のホルムズ再開を提案したが、トランプ氏は別の合意の見通しを退けたと報じられた。",
       "items": [
-        1
+        6,
+        10
+      ],
+      "sources": [
+        {
+          "source": "Yahoo Finance",
+          "domain": "finance.yahoo.com",
+          "title": "Oil Price Surges 5% as Trump Shuts Down Another Iran Deal Prospect - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkR0ZE9hVnBiYTNfR2VkOTlRSFJmWGp1Tmx4UU9FamJSZks1NFpzRFE5VjEzRkJpb0lEZGx4NU44RTFjc3RONXcwMmdqY0d6aWlaelhSNGxsbTFqLWdBYkN3Wi02eG9YbXVNeENyTW1SNm1jSy1RQy15MXkySjc0cUdLQlZaeURp?oc=5",
+          "published": "2026-12-02"
+        },
+        {
+          "source": "Middle East Monitor",
+          "domain": "www.middleeastmonitor.com",
+          "title": "Iran proposes reopening Strait of Hormuz within 48 hours subject to seven conditions - Middle East Monitor",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLWZQdmp4NWF4RXNoV0tFWl9IaHdsdHhMWUVNUWc2MGJUZWEySmVOY0VqT2pQUnc5d1F4WmNGVnU0Si1pNE9DdkhxdC1NdEhRUU9lZ2g5dDJvdzdQRXJ2OXpwZkh6ZEZoYzBGTV9uY3pISm5JZHVtTnVBbUwtTU5wbUM2VEVCQmtKcVY0SlI1WGM2U2JQOHBfcHllXzBRejlaMFN6OWpLazRKUElNcmZNcVJWSVNudjdkNnd4d3liQU9ZTUxidlpz0gHMAUFVX3lxTE1QTEpmeHpWV3hBblRzWGlzYVFWWXBzVFg4OG95SjNBbVM1LWJzb2g1QkNlcHhXa2ZIUnEtbTlSeFJOSjV3elZLZFRPOG1PRFBsZUhtLXljajdHY3dpdmFFc1ppaXEwaXNVZEtMRVZCeHU5ZjRHY0Exc1c5R2xCOF95eGY3Z2tKdG1DZ1dieXdtTVVianNQZVEybEZGRjJSY3Q4NVNIcWNBaGxwNklVeEdtaVVGVUwyR0tSSG44MmFZcWNpd2k5eXFwemVpNA?oc=5",
+          "published": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "text": "革命防衛隊海軍は米封鎖への対抗計画を近く実行すると述べた。",
+      "items": [
+        9
       ],
       "sources": [
         {
@@ -61,31 +84,8 @@
           "published": "2026-12-02"
         }
       ]
-    },
-    {
-      "text": "アラグチ外相は海峡再開の「2日間案」が協議の場にあるとし、カタールは米イラン協議の再開に取り組んでいる。",
-      "items": [
-        2,
-        27
-      ],
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Qatar says it’s trying to revive US-Iran talks",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
-          "published": "2026-12-02"
-        },
-        {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNXlYck9Kb0RpbnpKd1V1eGRqM3FYRjlYLVR6X3VhX0YydTZrVmdlNWd5SjV2Zy1yanUwaUc0N1ZZdWUxMlhOLWRHUmgza242ejZIMGpCOVhOYy10U0g0NmYyNEhUMXM3aUFxb2xCQXVSV2ZjSmlwOTNrZXk2SDhTckhscVZqUllOTlVtenh6ZTBYX1FLS2YwTXVFTlh2TGFoVUNuSlhGZkVfR0lwRlM2UDBB0gG3AUFVX3lxTE42ZWQyTTZ6V2dERjFqOHhDZVVLUWZLa3VqVGgyekE3Rm1mWlZXTXhqYXltanNoaVNuNzFaX1dZT1JNQnR3T1hEZ3pNUmtZX050T0N3QzkzN2swNVFMTndZWlZ2UUx5OXQwUThKR1NmWG5FRFpSQkR3aEFhNl9CaVFBZkpKSTFQTlRIRkN6WXU0SHNaM3hELVZRcW5nNzJpbjNpRjhoRnN0MWRGUXFqUnA0MXpiTm9oWQ?oc=5",
-          "published": "2026-11-30"
-        }
-      ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "IRGC海軍幹部は米国の海上封鎖に対抗する計画を近く実行すると述べた。アラグチ外相は海峡再開の「2日間案」が協議の場にあるとし、カタールは米イラン協議の再開に取り組んでいる。"
+  "last_manual_note": "イランは7条件付きで48時間以内のホルムズ再開を提案したが、トランプ氏は別の合意の見通しを退けたと報じられた。革命防衛隊海軍は米封鎖への対抗計画を近く実行すると述べた。"
 }
