@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T06:46:35+09:00",
+  "updated_at": "2026-12-03T09:32:20+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
@@ -7,8 +7,8 @@
     "age_days": 18,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-11-29",
-    "timeline_age_days": 4,
+    "timeline_updated": "2026-12-02",
+    "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
     "note": "この推計に与えた前提の基準日。data/context.json で管理している。"
@@ -21,22 +21,22 @@
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 11,
-    "B_partial_blockade_pct": 38,
-    "C_full_blockade_pct": 22,
-    "D_escalation_pct": 29
+    "A_diplomacy_pct": 12,
+    "B_partial_blockade_pct": 35,
+    "C_full_blockade_pct": 23,
+    "D_escalation_pct": 30
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      10,
-      12
+      12,
+      15
     ],
     "B_partial_blockade_pct": [
       33,
-      40
+      38
     ],
     "C_full_blockade_pct": [
-      18,
+      20,
       25
     ],
     "D_escalation_pct": [
@@ -48,43 +48,11 @@
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "イランは7条件付きで48時間以内の海峡再開を提案したが、トランプ氏は合意は不要と述べた。",
+      "text": "イランは米海上封鎖の打破を表明し、湾岸の石油輸出への脅威を強めた。",
       "items": [
         4,
-        19,
-        29
-      ],
-      "sources": [
-        {
-          "source": "CBS News",
-          "domain": "www.cbsnews.com",
-          "title": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5",
-          "published": "2026-12-03"
-        },
-        {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHUyVllkYVJxRDlZSDZwVmZPbTBjZEpIOHlQdk5oU29wTDJBejBINHpLWEFKenczbWp3cHlZblVGSGVQdEd0YzVwM2VZN2Q5MHZWUU5jN18yM2YyS0YwMzNaOWZ6R2kxSFYxdG9hcWsyV1F1Y2Vxd0RzM2JNNGtTdjZ5SG1kUUM0TFVMNW5RNm1ESzdUOHFJajc0SGZBREtCeTZUR1lwTHVISlYzRmlQRkpJcw?oc=5",
-          "published": "2026-12-02"
-        },
-        {
-          "source": "Middle East Monitor",
-          "domain": "www.middleeastmonitor.com",
-          "title": "Iran proposes reopening Strait of Hormuz within 48 hours subject to seven conditions - Middle East Monitor",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLWZQdmp4NWF4RXNoV0tFWl9IaHdsdHhMWUVNUWc2MGJUZWEySmVOY0VqT2pQUnc5d1F4WmNGVnU0Si1pNE9DdkhxdC1NdEhRUU9lZ2g5dDJvdzdQRXJ2OXpwZkh6ZEZoYzBGTV9uY3pISm5JZHVtTnVBbUwtTU5wbUM2VEVCQmtKcVY0SlI1WGM2U2JQOHBfcHllXzBRejlaMFN6OWpLazRKUElNcmZNcVJWSVNudjdkNnd4d3liQU9ZTUxidlpz0gHMAUFVX3lxTE1QTEpmeHpWV3hBblRzWGlzYVFWWXBzVFg4OG95SjNBbVM1LWJzb2g1QkNlcHhXa2ZIUnEtbTlSeFJOSjV3elZLZFRPOG1PRFBsZUhtLXljajdHY3dpdmFFc1ppaXEwaXNVZEtMRVZCeHU5ZjRHY0Exc1c5R2xCOF95eGY3Z2tKdG1DZ1dieXdtTVVianNQZVEybEZGRjJSY3Q4NVNIcWNBaGxwNklVeEdtaVVGVUwyR0tSSG44MmFZcWNpd2k5eXFwemVpNA?oc=5",
-          "published": "2026-12-01"
-        }
-      ]
-    },
-    {
-      "text": "イラン側は米封鎖の打破を表明し、海峡でタンカーが機雷に触れ炎上したと主張している。",
-      "items": [
-        1,
-        14,
-        25,
-        28
+        13,
+        20
       ],
       "sources": [
         {
@@ -95,10 +63,49 @@
           "published": "2026-12-03"
         },
         {
+          "source": "The Times of Israel",
+          "domain": "www.timesofisrael.com",
+          "title": "‘Break the blockade’: Iranian calls grow as diplomacy stalls, prices soar - The Times of Israel",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGI0a19KNWNfU2JjcTdKRXhLUWcwaEUydGNyQ2U5RklEdzFoVmJaa3ZEXzJ4aWdvQkhiZXowQ3ZUVTMxNGNRdVRDQTRtVUFNVGxxdDJtbi1JeXh5eVEza0FtcTllUzFBaUE3a3JqTnMwbS1xTjhZekFvNnFJQXVkOGhiV3VvTzlqNEFGUDFBZ1JqRGpYdDhIYWtrQ3ZUSE5TZGfSAacBQVVfeXFMT2dTQkd4X0ZMYmEtWEJ3R0tGN1pWNzhSLUxpb2pFVkVPVkEtYlJJNXJhRkROTThnWXhNM1l4UElkS2Q3UjNsQTdjclBzR1MzcUlZeHZNQUFxbnFEcnVYWjJEcEJXanZxZEZvRVBHOThpMndxZzQ4X1RrZVdycElsZW9CeGJERTRWUFlfR0otNFNxeFpFTWJzSy0zZWhPR3lNNjdPM3Foazg?oc=5",
+          "published": "2026-12-02"
+        },
+        {
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal - Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHUyVllkYVJxRDlZSDZwVmZPbTBjZEpIOHlQdk5oU29wTDJBejBINHpLWEFKenczbWp3cHlZblVGSGVQdEd0YzVwM2VZN2Q5MHZWUU5jN18yM2YyS0YwMzNaOWZ6R2kxSFYxdG9hcWsyV1F1Y2Vxd0RzM2JNNGtTdjZ5SG1kUUM0TFVMNW5RNm1ESzdUOHFJajc0SGZBREtCeTZUR1lwTHVISlYzRmlQRkpJc9IBuAFBVV95cUxOOUl3UDlfaXNQdlZPTFpVQjFjbzhsTHI4U25xVUJseUxKWVpsUnNnMkc2WHN2MjdlLVY5TUlLUlZPVWpxNWZGa3prWVlhZzVFdjlhVW9WMmp6TC1DUnBtSjU3d05hakEwTUw0OWVkdGJuUy1oUnNBTnpwY0o5bldpZHdUU05yaEFJZTE0WUtWOFYyMm9acDdINHpfclozU3pFdWNXclgtRml1ekw5MFpGa0o5RjZjTGNI?oc=5",
+          "published": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "text": "イランはホルムズでタンカーが機雷に触れたと主張し、トランプ氏は取引は不要と述べた。",
+      "items": [
+        5,
+        15,
+        20,
+        27
+      ],
+      "sources": [
+        {
+          "source": "CBS News",
+          "domain": "www.cbsnews.com",
+          "title": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5",
+          "published": "2026-12-03"
+        },
+        {
           "source": "Reuters",
           "domain": "www.reuters.com",
           "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz - Reuters",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNU1fcDNLdUhuZlc1eXV1V2g4T3k5UHBIUEQybndLWXo0UnZ0LXlxMm1TRzRIUzZTWG9qdHVEYmZEMDlLRnQ0SVFmUTlmNjNVSDM3aWttY2g2RnZJdGdWX1d3NUtsT0pJckRwUnNRdHp2VzNHSFFsb1pvd05LMHZMcUpLbHMwUG5pMVFhX1YxV2JyVzl4TjZtSWpYOE9zaHl1Qy1RREJlaTgzRENJZmtHdHlSYy1RZFhka09OYQ?oc=5",
+          "published": "2026-12-02"
+        },
+        {
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal - Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHUyVllkYVJxRDlZSDZwVmZPbTBjZEpIOHlQdk5oU29wTDJBejBINHpLWEFKenczbWp3cHlZblVGSGVQdEd0YzVwM2VZN2Q5MHZWUU5jN18yM2YyS0YwMzNaOWZ6R2kxSFYxdG9hcWsyV1F1Y2Vxd0RzM2JNNGtTdjZ5SG1kUUM0TFVMNW5RNm1ESzdUOHFJajc0SGZBREtCeTZUR1lwTHVISlYzRmlQRkpJc9IBuAFBVV95cUxOOUl3UDlfaXNQdlZPTFpVQjFjbzhsTHI4U25xVUJseUxKWVpsUnNnMkc2WHN2MjdlLVY5TUlLUlZPVWpxNWZGa3prWVlhZzVFdjlhVW9WMmp6TC1DUnBtSjU3d05hakEwTUw0OWVkdGJuUy1oUnNBTnpwY0o5bldpZHdUU05yaEFJZTE0WUtWOFYyMm9acDdINHpfclozU3pFdWNXclgtRml1ekw5MFpGa0o5RjZjTGNI?oc=5",
           "published": "2026-12-02"
         },
         {
@@ -107,17 +114,10 @@
           "title": "3 tankers hit mines near Strait of Hormuz, Iran says - The Hill",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVGlfejZ2TkRSbXZiV3JocHlON09LQzIxMFRaWG1WVFdhaTFSZlBManZhQnZwYndMbE5GOEQ2Skdwbjc3dXB3d1ZmRmMycDczc1V3MnpLU0lDYThOX25LeFR5XzEwQ3pyWXpwdlFkdGtQek5McnhwVm9scnUteGlSaE10WkRhR3N1c3pUUGNoVzJLNGfSAZgBQVVfeXFMTkw5N2p2NktoWklGRmRvcDQ1YmNHODNsaHZYZXdfZF95NVh5R1JuYlNrUmlSRHFpQ0pib2JNOGt0SzlKMFRTaU5FT1l2YkwxVk9OV2d0VGVVY0JMdG8zYjdGcmdLbWoyV3p2SC1DU1NaclBPMUxYUlNRTzM0R1NKdDZIUkZDbFZ6NVhFY3UtSHdDMjdZZ0xpYkI?oc=5",
           "published": "2026-12-02"
-        },
-        {
-          "source": "Reuters",
-          "domain": "www.reuters.com",
-          "title": "Iran will soon carry out plans to counter US blockade, Guards' navy official says - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODMtbVRRUjladG5fU0Eyc1J0VG9QX2haOTRZSkhDRzZUaFVqUV9BQ1pCXy1ESW9YOVVJck5Na0xaRWxOcDFzZUdrOTBEby1fT3poVVZPcjhwbTY0bHQ4b1UzVHUwT3Y3N21ZV3dCSUEzbjVTSmFoM3RScnVWUS02UDFUUkFiX2RmdlpXM1RaNGN4TXNKNGpMQnF4aGZJSU4yZmlYVjU5UXZWU3RFYnJBMFdJc0Y0SzhQdl9vY3oyQ2hQcmhrbHNyQmd3?oc=5",
-          "published": "2026-12-02"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "イランは7条件付きで48時間以内の海峡再開を提案したが、トランプ氏は合意は不要と述べた。イラン側は米封鎖の打破を表明し、海峡でタンカーが機雷に触れ炎上したと主張している。"
+  "last_manual_note": "イランは米海上封鎖の打破を表明し、湾岸の石油輸出への脅威を強めた。イランはホルムズでタンカーが機雷に触れたと主張し、トランプ氏は取引は不要と述べた。"
 }
