@@ -932,8 +932,23 @@ def aggregate_samples(samples, context):
     }
 
 
-def updated_today(path="data/manual-update.json"):
-    """既存ファイルが今日（JST）すでに更新されているか。"""
+# 予備の回（GitHub の予約実行）は 09:30 JST の予定から十数時間遅れることがある。日付をまたいで
+# 本番（09:30 JST の起動）の前に動いたときは、前日の枠の予備として扱う（2026-12-02 01:19・12-03 06:46 に
+# 予備が新しい日の推計を出し、同じ日に本番と2行になった）。
+BACKUP_SLOT_START = (9, 30)  # 本番の起動（cron-job.org・09:30 JST）と同じ
+
+
+def backup_slot_date(now):
+    """予備の回が受け持つ日（JST）。本番の前の時間なら前日の枠。"""
+    jst = timezone(timedelta(hours=9))
+    now = now.astimezone(jst)
+    if (now.hour, now.minute) < BACKUP_SLOT_START:
+        return now.date() - timedelta(days=1)
+    return now.date()
+
+
+def updated_today(path="data/manual-update.json", now=None):
+    """既存ファイルが予備の回の受け持つ日（JST・backup_slot_date）にすでに更新されているか。"""
     prev = load_existing_manual(path)
     raw = str(prev.get("updated_at") or "")
     try:
@@ -941,7 +956,8 @@ def updated_today(path="data/manual-update.json"):
     except ValueError:
         return False
     jst = timezone(timedelta(hours=9))
-    return at.astimezone(jst).date() == datetime.now(jst).date()
+    now = now or datetime.now(jst)
+    return at.astimezone(jst).date() >= backup_slot_date(now)
 
 def build_manual_json(data, context, previous=None):
     """manual-update.json の形式に変換。
