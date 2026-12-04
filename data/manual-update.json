@@ -1,97 +1,95 @@
 {
-  "updated_at": "2026-12-03T09:32:20+09:00",
+  "updated_at": "2026-12-04T09:32:07+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 18,
+    "age_days": 19,
     "stale_after_days": 30,
     "stale": false,
     "timeline_updated": "2026-12-02",
-    "timeline_age_days": 1,
+    "timeline_age_days": 2,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
     "note": "この推計に与えた前提の基準日。data/context.json で管理している。"
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-03"
+    "judgment_date": "2027-03-04"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 12,
-    "B_partial_blockade_pct": 35,
-    "C_full_blockade_pct": 23,
-    "D_escalation_pct": 30
+    "A_diplomacy_pct": 11,
+    "B_partial_blockade_pct": 30,
+    "C_full_blockade_pct": 30,
+    "D_escalation_pct": 29
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      12,
-      15
+      10,
+      12
     ],
     "B_partial_blockade_pct": [
-      33,
-      38
+      25,
+      35
     ],
     "C_full_blockade_pct": [
-      20,
-      25
+      23,
+      35
     ],
     "D_escalation_pct": [
       25,
-      30
+      31
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "イランは米海上封鎖の打破を表明し、湾岸の石油輸出への脅威を強めた。",
+      "text": "ホルムズ周辺の米イラン間の戦闘は、夏以降で最も激しい水準に達したと報じられた。",
       "items": [
-        4,
-        13,
-        20
+        10,
+        13
       ],
       "sources": [
         {
-          "source": "The Guardian",
-          "domain": "www.theguardian.com",
-          "title": "Iran’s leaders vow to break US naval blockade as government braces for protests - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTzZuaU9oR0s0bU5Gb2pSSEdPd1ZldV94U0FGZjdkM2Zydm9yRnJQbVhvaXgyWXhJUUlQYm14NWVNeFpYenRfTUcwRjJhUkhiQnZMdkVqRlVab0VNZnpWelJLNm1vNDZkc1BrV2Z4TnhYaG9aZXdvY2YyYVJrTVN1WHlReC1SdzVFTk53UVRXVFVKbmxEdnI4aTh3RlpBVnVORUYwNTE5WQ?oc=5",
+          "source": "The Jerusalem Post",
+          "domain": "www.jpost.com",
+          "title": "Strait of Hormuz fighting hits highest level since summer as US losses mount - The Jerusalem Post",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGdnZlLTRPNHhoa1pueEg3c25aUlNtOHo0TjJNYXFUVlg3b2RMcFVzdzhxdFFFUUY4N1g5WXJyTG5waTFVTmtJbWx2OTU3Z2FmM0V4c3l0UVhFMlk1a3JF?oc=5",
           "published": "2026-12-03"
         },
         {
           "source": "The Times of Israel",
           "domain": "www.timesofisrael.com",
-          "title": "‘Break the blockade’: Iranian calls grow as diplomacy stalls, prices soar - The Times of Israel",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGI0a19KNWNfU2JjcTdKRXhLUWcwaEUydGNyQ2U5RklEdzFoVmJaa3ZEXzJ4aWdvQkhiZXowQ3ZUVTMxNGNRdVRDQTRtVUFNVGxxdDJtbi1JeXh5eVEza0FtcTllUzFBaUE3a3JqTnMwbS1xTjhZekFvNnFJQXVkOGhiV3VvTzlqNEFGUDFBZ1JqRGpYdDhIYWtrQ3ZUSE5TZGfSAacBQVVfeXFMT2dTQkd4X0ZMYmEtWEJ3R0tGN1pWNzhSLUxpb2pFVkVPVkEtYlJJNXJhRkROTThnWXhNM1l4UElkS2Q3UjNsQTdjclBzR1MzcUlZeHZNQUFxbnFEcnVYWjJEcEJXanZxZEZvRVBHOThpMndxZzQ4X1RrZVdycElsZW9CeGJERTRWUFlfR0otNFNxeFpFTWJzSy0zZWhPR3lNNjdPM3Foazg?oc=5",
-          "published": "2026-12-02"
-        },
-        {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHUyVllkYVJxRDlZSDZwVmZPbTBjZEpIOHlQdk5oU29wTDJBejBINHpLWEFKenczbWp3cHlZblVGSGVQdEd0YzVwM2VZN2Q5MHZWUU5jN18yM2YyS0YwMzNaOWZ6R2kxSFYxdG9hcWsyV1F1Y2Vxd0RzM2JNNGtTdjZ5SG1kUUM0TFVMNW5RNm1ESzdUOHFJajc0SGZBREtCeTZUR1lwTHVISlYzRmlQRkpJc9IBuAFBVV95cUxOOUl3UDlfaXNQdlZPTFpVQjFjbzhsTHI4U25xVUJseUxKWVpsUnNnMkc2WHN2MjdlLVY5TUlLUlZPVWpxNWZGa3prWVlhZzVFdjlhVW9WMmp6TC1DUnBtSjU3d05hakEwTUw0OWVkdGJuUy1oUnNBTnpwY0o5bldpZHdUU05yaEFJZTE0WUtWOFYyMm9acDdINHpfclozU3pFdWNXclgtRml1ekw5MFpGa0o5RjZjTGNI?oc=5",
-          "published": "2026-12-02"
+          "title": "US-Iran fighting around Hormuz said to reach highest intensity since summer - The Times of Israel",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYTFuV1drR01KY3FCX2tHam9tRFU3OVE1cWZPc054b1hNbnZuYWlvRHZHMVZwbTJIZGZWSW1mY2FWdWcxVmgtdlF0UUVLaE56bVZXZFJaSXoycHBxREotT0kyX0JmVVhqTFBFY3E2VTJUQzVSVl9zdUFjTWEycVRndTQtUXZPeDlIaHJ4OEtXYWhiREVuNVJxZWRxYW1QenVPVGQ0Yy0yc3FuUdIBrwFBVV95cUxOR2l1bDNNYzVjUS1UT0Q0NktiLUxVLUdOTjN3VmY0QkZyUl9nUGdlZmtlZTExUnJGdmRWdXphMW9yNHJlZDd2Y0N6X21xZVVYWWhWNVpaek9QdUFGMHZ0Q3NTNF9razlidVpNeFRBMjRBd0ZVblZSMUROR09kTjlRM3FDVjNoSDhWMjItX19lbHlWSFJiazJ1TjZyNzNmSElYakQ1dXBhTGVZLXloS0c0?oc=5",
+          "published": "2026-12-03"
         }
       ]
     },
     {
-      "text": "イランはホルムズでタンカーが機雷に触れたと主張し、トランプ氏は取引は不要と述べた。",
+      "text": "IRGCはタンカーが機雷に触れて炎上したと主張し、トランプ氏はイランとの合意を否定した。",
       "items": [
-        5,
-        15,
-        20,
-        27
+        1,
+        23,
+        35
       ],
       "sources": [
         {
-          "source": "CBS News",
-          "domain": "www.cbsnews.com",
-          "title": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5",
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
+          "published": "2026-12-04"
+        },
+        {
+          "source": "Beinsure",
+          "domain": "beinsure.com",
+          "title": "Trump rules out Iran deal as US disputes Strait of Hormuz oil tanker attacks - Beinsure",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUdkd21DcTdvdEgxOVFyNkNsc1gxa1IxRXlGNmx4ZUFzd1YzX1BSVHdVYWRMUjZ2WFJmd2NZMEgxNk5VRV9mZmROQlhxSS1rTTE5U2xFbm1EU1lZSkEzNF84bkZRZFpiZlBqU01za0RsbVlmNEg1a0RteXN4V2hIbklBRk52eDhhZlhxOWtONXg5RmNvbjI2SjFXUkFKcG9rckFpVkVB?oc=5",
           "published": "2026-12-03"
         },
         {
@@ -100,24 +98,10 @@
           "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz - Reuters",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNU1fcDNLdUhuZlc1eXV1V2g4T3k5UHBIUEQybndLWXo0UnZ0LXlxMm1TRzRIUzZTWG9qdHVEYmZEMDlLRnQ0SVFmUTlmNjNVSDM3aWttY2g2RnZJdGdWX1d3NUtsT0pJckRwUnNRdHp2VzNHSFFsb1pvd05LMHZMcUpLbHMwUG5pMVFhX1YxV2JyVzl4TjZtSWpYOE9zaHl1Qy1RREJlaTgzRENJZmtHdHlSYy1RZFhka09OYQ?oc=5",
           "published": "2026-12-02"
-        },
-        {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHUyVllkYVJxRDlZSDZwVmZPbTBjZEpIOHlQdk5oU29wTDJBejBINHpLWEFKenczbWp3cHlZblVGSGVQdEd0YzVwM2VZN2Q5MHZWUU5jN18yM2YyS0YwMzNaOWZ6R2kxSFYxdG9hcWsyV1F1Y2Vxd0RzM2JNNGtTdjZ5SG1kUUM0TFVMNW5RNm1ESzdUOHFJajc0SGZBREtCeTZUR1lwTHVISlYzRmlQRkpJc9IBuAFBVV95cUxOOUl3UDlfaXNQdlZPTFpVQjFjbzhsTHI4U25xVUJseUxKWVpsUnNnMkc2WHN2MjdlLVY5TUlLUlZPVWpxNWZGa3prWVlhZzVFdjlhVW9WMmp6TC1DUnBtSjU3d05hakEwTUw0OWVkdGJuUy1oUnNBTnpwY0o5bldpZHdUU05yaEFJZTE0WUtWOFYyMm9acDdINHpfclozU3pFdWNXclgtRml1ekw5MFpGa0o5RjZjTGNI?oc=5",
-          "published": "2026-12-02"
-        },
-        {
-          "source": "The Hill",
-          "domain": "thehill.com",
-          "title": "3 tankers hit mines near Strait of Hormuz, Iran says - The Hill",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVGlfejZ2TkRSbXZiV3JocHlON09LQzIxMFRaWG1WVFdhaTFSZlBManZhQnZwYndMbE5GOEQ2Skdwbjc3dXB3d1ZmRmMycDczc1V3MnpLU0lDYThOX25LeFR5XzEwQ3pyWXpwdlFkdGtQek5McnhwVm9scnUteGlSaE10WkRhR3N1c3pUUGNoVzJLNGfSAZgBQVVfeXFMTkw5N2p2NktoWklGRmRvcDQ1YmNHODNsaHZYZXdfZF95NVh5R1JuYlNrUmlSRHFpQ0pib2JNOGt0SzlKMFRTaU5FT1l2YkwxVk9OV2d0VGVVY0JMdG8zYjdGcmdLbWoyV3p2SC1DU1NaclBPMUxYUlNRTzM0R1NKdDZIUkZDbFZ6NVhFY3UtSHdDMjdZZ0xpYkI?oc=5",
-          "published": "2026-12-02"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "イランは米海上封鎖の打破を表明し、湾岸の石油輸出への脅威を強めた。イランはホルムズでタンカーが機雷に触れたと主張し、トランプ氏は取引は不要と述べた。"
+  "last_manual_note": "ホルムズ周辺の米イラン間の戦闘は、夏以降で最も激しい水準に達したと報じられた。IRGCはタンカーが機雷に触れて炎上したと主張し、トランプ氏はイランとの合意を否定した。"
 }
