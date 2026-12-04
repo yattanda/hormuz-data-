@@ -933,16 +933,16 @@ def aggregate_samples(samples, context):
 
 
 # 予備の回（GitHub の予約実行）は 09:30 JST の予定から十数時間遅れることがある。日付をまたいで
-# 本番の前（0〜9時台）に動いたときは、前日の枠の予備として扱う（2026-12-02 01:19・12-03 06:46 に
+# 本番（09:30 JST の起動）の前に動いたときは、前日の枠の予備として扱う（2026-12-02 01:19・12-03 06:46 に
 # 予備が新しい日の推計を出し、同じ日に本番と2行になった）。
-BACKUP_SLOT_START_HOUR = 9
+BACKUP_SLOT_START = (9, 30)  # 本番の起動（cron-job.org・09:30 JST）と同じ
 
 
 def backup_slot_date(now):
     """予備の回が受け持つ日（JST）。本番の前の時間なら前日の枠。"""
     jst = timezone(timedelta(hours=9))
     now = now.astimezone(jst)
-    if now.hour < BACKUP_SLOT_START_HOUR:
+    if (now.hour, now.minute) < BACKUP_SLOT_START:
         return now.date() - timedelta(days=1)
     return now.date()
 
