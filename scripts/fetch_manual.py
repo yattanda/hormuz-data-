@@ -49,7 +49,12 @@ RSS_FEEDS = [
 #  - Google の検索は年の語をやめ、when:7d で直近7日に絞る（MAX_AGE_DAYS と同じ）
 #  - 1媒体の上限（SOURCE_CAP）で、同じ媒体が並ぶのを抑える
 #  - 選び方を「各検索から1件ずつ順番に」にし、1日（JST）の上限（DAY_CAP）で7日の幅に散らす
-# 本番に入れる前に、本番の直後の試し実行で5日並べて比べる（.github/workflows/update_manual.yml の Shadow）。
+# 本番に入れる前に、本番の直後の試し実行で5日並べて比べた（11/30〜12/4・.github/workflows/update_manual.yml の Shadow）。
+# 5日の平均の差（v2−v1）は A +1・B +5・C −5・D −1。12/3〜4 は C が v1 23→30・v2 15→14 と分かれた
+# （v1 は1つの大きな出来事の同じ件の続報で埋まり、v2 は1検索1件ずつの決まりで続報が減り仲介の記事が入る）。
+# 当たり具合は判定日まで分からないので、入力の偏り（外交・協議 v1 2〜11%・v2 10〜20%）と
+# 候補の余裕（v1 39〜47件・v2 304〜401件。下限は MIN_ITEMS）で v2 を本番にすると決めた（2026-12-04 運営者）。
+# 切り替えの後もしばらく v1 を影で回し、大きな出来事への反応が鈍りすぎていないかを見る
 # 推計した版は scenario-log.jsonl・scenario-inputs の feeds_version に残し、採点を版で分けられるようにする
 FEED_SETS = {
     "v1": RSS_FEEDS,
@@ -73,7 +78,7 @@ DAY_CAP = {"v1": None, "v2": 10}
 # v2 で1フィードから候補にする最大件数（Google ニュースの RSS は1回に最大100件）
 RR_FEED_POOL = 100
 # 本番の版。切り替えはこの値を直す PR で行う（環境変数 SCENARIO_FEEDS か --feeds で上書きできる）
-DEFAULT_FEEDS_VERSION = "v1"
+DEFAULT_FEEDS_VERSION = "v2"
 
 # 報道値（reported_figures）用に足していた検索3本（FIGURE_FEEDS・2026-10-26）は 2026-11-14 に外した。
 # 11/9〜11/14 の6回とも採用 0件で（Google ニュースの RSS は説明文が空で、数字の入った見出しがほぼ無い）、
