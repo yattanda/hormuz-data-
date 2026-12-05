@@ -70,11 +70,21 @@ FEED_SETS = {
         "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
     ],
 }
+# v3（2026-12-05 運営者「v3 として影で並べる」）：検索と上限は v2 と同じで、各検索の中の並びだけを替える。
+# v2 は各検索の結果を日付の新しい順に並べ直してから1件ずつ取るため、出たばかりの転載サイトが勝ち、
+# 重い記事が落ちていた（12/4・12/5 の入力にトランプ氏の「合意を求めない」〈12/2〉が無く、
+# 封鎖の検索で Google の 17位の Al Jazeera の記事が日付順では 65位・ISW の要約は 3位が 37位）。
+# v3 は Google ニュースの返す順（関連度）のまま取る。12/5 の手元の試しで大手の媒体 9 → 16件・
+# 古さの中央 1.5 → 2.7日（最大 2.8 → 6.5日）。本番に入れる前に影で v2 と並べる
+FEED_SETS["v3"] = list(FEED_SETS["v2"])
+# 各検索の中の並び。"date" は新しい順（v1・v2）、"feed" はフィードの返す順（Google ニュースは関連度）
+FEED_ORDER = {"v1": "date", "v2": "date", "v3": "feed"}
 # 1媒体あたりの上限（重複を除いた後・新しい順に数える）。None は上限なし（v1 は今までどおり）
-SOURCE_CAP = {"v1": None, "v2": 4}
+SOURCE_CAP = {"v1": None, "v2": 4, "v3": 4}
 # 1日（JST）あたりの上限。v2 は when:7d で新しい記事が多く集まり、上限なしだと 40件が直近 0.8日分で
 # 埋まった（11/29 の手元の試し。v1 は最大 5.6日）。毎日の入れ替わりが増えないよう、7日の幅に散らす
-DAY_CAP = {"v1": None, "v2": 10}
+# （実際は 40件が4日分で埋まり、12/5 は 183件を飛ばしていた。v3 は v2 と比べやすいよう同じ値のまま）
+DAY_CAP = {"v1": None, "v2": 10, "v3": 10}
 # v2 で1フィードから候補にする最大件数（Google ニュースの RSS は1回に最大100件）
 RR_FEED_POOL = 100
 # 本番の版。切り替えはこの値を直す PR で行う（環境変数 SCENARIO_FEEDS か --feeds で上書きできる）
@@ -162,8 +172,11 @@ def parse_feed_xml(url):
             raise
 
 
-def fetch_feed(url, now, max_age_days):
-    """1本のフィードから、期間内でキーワードに合う記事を新しい順に返す。"""
+def fetch_feed(url, now, max_age_days, order="date"):
+    """1本のフィードから、期間内でキーワードに合う記事を返す。
+
+    order が "date" なら新しい順、"feed" ならフィードの返す順（Google ニュースの検索は関連度の順）。
+    """
     root = parse_feed_xml(url)
     host = urllib.parse.urlparse(url).hostname or ""
     items = []
@@ -194,7 +207,8 @@ def fetch_feed(url, now, max_age_days):
             "link": (item.findtext("link", "") or "").strip(),
             "published": published,
         })
-    items.sort(key=lambda x: x["published"], reverse=True)
+    if order == "date":
+        items.sort(key=lambda x: x["published"], reverse=True)
     return items
 
 
@@ -204,18 +218,20 @@ def fetch_rss_news(max_items=40, max_age_days=MAX_AGE_DAYS, per_feed_max=PER_FEE
     v1：各フィードの新しい順 per_feed_max 件を合わせ、全体を新しい順に max_items 件（2026-10-25〜）。
     v2：各フィードから新しい順に1件ずつ順番に取る（話題＝検索ごとの釣り合いを保つ）。そのとき
         1媒体 SOURCE_CAP 件・1日（JST）DAY_CAP 件を超える記事は飛ばす。並びは最後に新しい順にする。
+    v3：v2 と同じだが、各フィードの中はフィードの返す順（関連度）のまま取る（FEED_ORDER）。
     """
     now = datetime.now(timezone.utc)
     round_robin = feeds_version != "v1"
     source_cap = SOURCE_CAP.get(feeds_version)
     day_cap = DAY_CAP.get(feeds_version)
+    order = FEED_ORDER.get(feeds_version, "date")
     # v2 は各フィードの全部（最大 RR_FEED_POOL 件）を候補にし、選ぶときに上限で絞る
     take = RR_FEED_POOL if round_robin else per_feed_max
     per_feed = []
     collected = 0
     for url in FEED_SETS[feeds_version]:
         try:
-            items = fetch_feed(url, now, max_age_days)
+            items = fetch_feed(url, now, max_age_days, order)
         except Exception as e:
             print(f"[RSS] Error fetching {url}: {e}", file=sys.stderr)
             continue

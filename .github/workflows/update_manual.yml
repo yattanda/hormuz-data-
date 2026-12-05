@@ -70,20 +70,26 @@ jobs:
       # 本番と並べて比べる。11/30〜12/4 は次の版 v2 を影で5日比べた（2026-11-29 運営者）。
       # 本番を v2 にしたので、影は前の版 v1 に向け、v2 が大きな出来事への反応を鈍らせすぎて
       # いないかを2週間ほど見る（2026-12-04 運営者）。
-      # 本番（cron-job.org からの起動）の回だけ動く。失敗しても本番には影響しない。比べ終えたらこの段を外す
+      # v2 が重い記事を落としていたので、各検索の中を関連度の順で取る v3 も影に足し、v2 と並べる
+      # （2026-12-05 運営者「v3 として影で並べる」）。版ごとに shadow/<版>/ に分けて残す。
+      # 本番（cron-job.org からの起動）の回だけ動く。失敗しても本番には影響しない。比べ終えたら版を外す
       - name: Shadow run (other feeds)
         if: github.event_name == 'workflow_dispatch' && inputs.dry_run != true
         continue-on-error: true
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          SHADOW_FEEDS: v1
+          SHADOW_FEEDS: v1 v3
         run: |
-          mkdir -p "$RUNNER_TEMP/shadow"
-          python scripts/fetch_manual.py --dry-run --feeds "$SHADOW_FEEDS" \
-            --dry-run-entry "$RUNNER_TEMP/shadow/scenario-log-entry.json" \
-            --dry-run-inputs "$RUNNER_TEMP/shadow/scenario-inputs.json" > "$RUNNER_TEMP/shadow/log.txt" 2>&1 \
-            || echo "::warning::影の試し実行（$SHADOW_FEEDS）が失敗しました"
-          grep -E "^\[(RSS|Manual)\]" "$RUNNER_TEMP/shadow/log.txt" | grep -v "Error fetching" | tail -8 || true
+          for v in $SHADOW_FEEDS; do
+            d="$RUNNER_TEMP/shadow/$v"
+            mkdir -p "$d"
+            python scripts/fetch_manual.py --dry-run --feeds "$v" \
+              --dry-run-entry "$d/scenario-log-entry.json" \
+              --dry-run-inputs "$d/scenario-inputs.json" > "$d/log.txt" 2>&1 \
+              || echo "::warning::影の試し実行（$v）が失敗しました"
+            echo "== 影 $v"
+            grep -E "^\[(RSS|Manual)\]" "$d/log.txt" | grep -v "Error fetching" | tail -8 || true
+          done
 
       - name: Upload shadow result
         if: github.event_name == 'workflow_dispatch' && inputs.dry_run != true
