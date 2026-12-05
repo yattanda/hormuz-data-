@@ -10,7 +10,7 @@ on:
         type: boolean
         default: false
       feeds:
-        description: '入力の情報元の版（空なら本番の版。試し実行で次の版を確かめるときに v2 など）'
+        description: '入力の情報元の版（空なら本番の版 v2。試し実行で別の版を確かめるときに v1 など）'
         type: string
         default: ''
 
@@ -65,16 +65,18 @@ jobs:
           git diff --staged --quiet || git commit -m "chore: update manual $(date -u '+%Y-%m-%d %H:%M UTC')"
           git push
 
-      # 影の試し実行：本番の直後に、次の版の情報元（SHADOW_FEEDS）で同じ推計を試す。ファイルは書かず
+      # 影の試し実行：本番の直後に、別の版の情報元（SHADOW_FEEDS）で同じ推計を試す。ファイルは書かず
       # コミットもしない。結果（予測の記録に足すはずだった1行と、推計に渡した見出し）は成果物に残し、
-      # 本番と並べて比べる（2026-11-29 運営者：切り替えの前に5日。hormuz-ops/drafts/design/news-sources-expansion.md）。
+      # 本番と並べて比べる。11/30〜12/4 は次の版 v2 を影で5日比べた（2026-11-29 運営者）。
+      # 本番を v2 にしたので、影は前の版 v1 に向け、v2 が大きな出来事への反応を鈍らせすぎて
+      # いないかを2週間ほど見る（2026-12-04 運営者）。
       # 本番（cron-job.org からの起動）の回だけ動く。失敗しても本番には影響しない。比べ終えたらこの段を外す
-      - name: Shadow run (next feeds)
+      - name: Shadow run (other feeds)
         if: github.event_name == 'workflow_dispatch' && inputs.dry_run != true
         continue-on-error: true
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          SHADOW_FEEDS: v2
+          SHADOW_FEEDS: v1
         run: |
           mkdir -p "$RUNNER_TEMP/shadow"
           python scripts/fetch_manual.py --dry-run --feeds "$SHADOW_FEEDS" \
