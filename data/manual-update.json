@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-04T09:32:07+09:00",
+  "updated_at": "2026-12-05T09:32:07+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 19,
+    "age_days": 20,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-02",
-    "timeline_age_days": 2,
+    "timeline_updated": "2026-12-04",
+    "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
     "note": "この推計に与えた前提の基準日。data/context.json で管理している。"
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-04"
+    "judgment_date": "2027-03-05"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 11,
-    "B_partial_blockade_pct": 30,
+    "A_diplomacy_pct": 12,
+    "B_partial_blockade_pct": 33,
     "C_full_blockade_pct": 30,
-    "D_escalation_pct": 29
+    "D_escalation_pct": 25
   },
   "scenario_range": {
     "A_diplomacy_pct": [
@@ -32,58 +32,49 @@
       12
     ],
     "B_partial_blockade_pct": [
-      25,
-      35
+      28,
+      40
     ],
     "C_full_blockade_pct": [
       23,
-      35
+      32
     ],
     "D_escalation_pct": [
       25,
-      31
+      30
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "ホルムズ周辺の米イラン間の戦闘は、夏以降で最も激しい水準に達したと報じられた。",
+      "text": "ホルムズ海峡に米空軍F-16が墜落し、操縦士は救助されたが墜落の原因は分かっていない。",
       "items": [
-        10,
-        13
+        1
       ],
       "sources": [
         {
-          "source": "The Jerusalem Post",
-          "domain": "www.jpost.com",
-          "title": "Strait of Hormuz fighting hits highest level since summer as US losses mount - The Jerusalem Post",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGdnZlLTRPNHhoa1pueEg3c25aUlNtOHo0TjJNYXFUVlg3b2RMcFVzdzhxdFFFUUY4N1g5WXJyTG5waTFVTmtJbWx2OTU3Z2FmM0V4c3l0UVhFMlk1a3JF?oc=5",
-          "published": "2026-12-03"
-        },
-        {
-          "source": "The Times of Israel",
-          "domain": "www.timesofisrael.com",
-          "title": "US-Iran fighting around Hormuz said to reach highest intensity since summer - The Times of Israel",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYTFuV1drR01KY3FCX2tHam9tRFU3OVE1cWZPc054b1hNbnZuYWlvRHZHMVZwbTJIZGZWSW1mY2FWdWcxVmgtdlF0UUVLaE56bVZXZFJaSXoycHBxREotT0kyX0JmVVhqTFBFY3E2VTJUQzVSVl9zdUFjTWEycVRndTQtUXZPeDlIaHJ4OEtXYWhiREVuNVJxZWRxYW1QenVPVGQ0Yy0yc3FuUdIBrwFBVV95cUxOR2l1bDNNYzVjUS1UT0Q0NktiLUxVLUdOTjN3VmY0QkZyUl9nUGdlZmtlZTExUnJGdmRWdXphMW9yNHJlZDd2Y0N6X21xZVVYWWhWNVpaek9QdUFGMHZ0Q3NTNF9razlidVpNeFRBMjRBd0ZVblZSMUROR09kTjlRM3FDVjNoSDhWMjItX19lbHlWSFJiazJ1TjZyNzNmSElYakQ1dXBhTGVZLXloS0c0?oc=5",
-          "published": "2026-12-03"
+          "source": "New York Times",
+          "domain": "rss.nytimes.com",
+          "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+          "link": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+          "published": "2026-12-05"
         }
       ]
     },
     {
-      "text": "IRGCはタンカーが機雷に触れて炎上したと主張し、トランプ氏はイランとの合意を否定した。",
+      "text": "トランプ氏はイランとの合意を否定し、イラン指導部は米国の海上封鎖の打破を掲げている。",
       "items": [
-        1,
-        23,
+        21,
         35
       ],
       "sources": [
         {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-          "published": "2026-12-04"
+          "source": "The Guardian",
+          "domain": "www.theguardian.com",
+          "title": "Iran’s leaders vow to break US naval blockade as government braces for protests - The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTzZuaU9oR0s0bU5Gb2pSSEdPd1ZldV94U0FGZjdkM2Zydm9yRnJQbVhvaXgyWXhJUUlQYm14NWVNeFpYenRfTUcwRjJhUkhiQnZMdkVqRlVab0VNZnpWelJLNm1vNDZkc1BrV2Z4TnhYaG9aZXdvY2YyYVJrTVN1WHlReC1SdzVFTk53UVRXVFVKbmxEdnI4aTh3RlpBVnVORUYwNTE5WQ?oc=5",
+          "published": "2026-12-03"
         },
         {
           "source": "Beinsure",
@@ -91,17 +82,10 @@
           "title": "Trump rules out Iran deal as US disputes Strait of Hormuz oil tanker attacks - Beinsure",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUdkd21DcTdvdEgxOVFyNkNsc1gxa1IxRXlGNmx4ZUFzd1YzX1BSVHdVYWRMUjZ2WFJmd2NZMEgxNk5VRV9mZmROQlhxSS1rTTE5U2xFbm1EU1lZSkEzNF84bkZRZFpiZlBqU01za0RsbVlmNEg1a0RteXN4V2hIbklBRk52eDhhZlhxOWtONXg5RmNvbjI2SjFXUkFKcG9rckFpVkVB?oc=5",
           "published": "2026-12-03"
-        },
-        {
-          "source": "Reuters",
-          "domain": "www.reuters.com",
-          "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNU1fcDNLdUhuZlc1eXV1V2g4T3k5UHBIUEQybndLWXo0UnZ0LXlxMm1TRzRIUzZTWG9qdHVEYmZEMDlLRnQ0SVFmUTlmNjNVSDM3aWttY2g2RnZJdGdWX1d3NUtsT0pJckRwUnNRdHp2VzNHSFFsb1pvd05LMHZMcUpLbHMwUG5pMVFhX1YxV2JyVzl4TjZtSWpYOE9zaHl1Qy1RREJlaTgzRENJZmtHdHlSYy1RZFhka09OYQ?oc=5",
-          "published": "2026-12-02"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "ホルムズ周辺の米イラン間の戦闘は、夏以降で最も激しい水準に達したと報じられた。IRGCはタンカーが機雷に触れて炎上したと主張し、トランプ氏はイランとの合意を否定した。"
+  "last_manual_note": "ホルムズ海峡に米空軍F-16が墜落し、操縦士は救助されたが墜落の原因は分かっていない。トランプ氏はイランとの合意を否定し、イラン指導部は米国の海上封鎖の打破を掲げている。"
 }
