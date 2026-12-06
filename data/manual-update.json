@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05T09:32:07+09:00",
+  "updated_at": "2026-12-06T09:31:58+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 20,
+    "age_days": 21,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-04",
+    "timeline_updated": "2026-12-05",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,32 +15,32 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-05"
+    "judgment_date": "2027-03-06"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 12,
-    "B_partial_blockade_pct": 33,
-    "C_full_blockade_pct": 30,
-    "D_escalation_pct": 25
+    "A_diplomacy_pct": 14,
+    "B_partial_blockade_pct": 45,
+    "C_full_blockade_pct": 15,
+    "D_escalation_pct": 26
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      10,
-      12
+      14,
+      17
     ],
     "B_partial_blockade_pct": [
-      28,
-      40
+      40,
+      50
     ],
     "C_full_blockade_pct": [
-      23,
-      32
+      15,
+      20
     ],
     "D_escalation_pct": [
-      25,
+      21,
       30
     ]
   },
@@ -48,11 +48,50 @@
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "ホルムズ海峡に米空軍F-16が墜落し、操縦士は救助されたが墜落の原因は分かっていない。",
+      "text": "IRGCはホルムズ海峡でタンカー5隻が炎上したと主張した。",
       "items": [
-        1
+        1,
+        2,
+        3
       ],
       "sources": [
+        {
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran war live: IRGC says 5 tankers on fire; Hezbollah protests in Beirut",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+          "published": "2026-12-06"
+        },
+        {
+          "source": "https://houseofsaud.com/",
+          "domain": "houseofsaud.com",
+          "title": "Iran Says 5 Oil Tankers Exploded In Strait Of Hormuz And Blames The Ships - https://houseofsaud.com/",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16SU9vZkZIUE9XX3Y2Q0h2aFVUQzNmdEs0Q1FoT0pFelVUeWctUElJaFpqSUE4ck5qLXhSQ0M4V25LTlVlSThLSW15cm5wek51Nmc5MlhnM2YtYjlWRzJESFdpNDhNRF9za0lIcw?oc=5",
+          "published": "2026-12-06"
+        },
+        {
+          "source": "Times Now",
+          "domain": "www.timesnownews.com",
+          "title": "5 Oil Tankers Ablaze In Strait Of Hormuz As Iran Claims Ships Defied Blockade - Times Now",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX0swcFk1dFJQUTBoakFCWXNCVDZIdFZEVzlxOXdCZDFiV2dHOVNGS2NhRGRnb1ZhcjY3Z3l0WTd1Mjc0TmpRM1hCaTV3NDhTOG9Pbkw2UE9uWXRkcWhMaDQxbG4wYUQwU2FpU2NTWGoycFFjaGI1NWc1LXgzd05hTUxKYk14SkVFM2VKVDh4STRIV0FiU2VuRlc1Z0tqRWhOclNtSU9JLU5ZNWZ6QlQ0SmQ3Q0xMZGR6ejRnMm9seXlSV1lnZ3ZrTDV1RXBMaVVKcm9CYVo1b9IB3AFBVV95cUxOS2lDZ1JlNDZTazhYYnJrSFc3SVBZQ1M0ZWFkOERvVnA3NWxvZzM5dlRfQm9WLTJCTmRnNlZuNmpXeExRTTR5NDJPNjlaTVJMNGt4SGM0V0lSX2FFcW5WdDNuODVwV2twVmhoSUZCbE9HWG1KSWQwcUI1UG5iSjNmbWI2aXdtbnhmY2JjaktEZ2psQWJaUXR1bjBPb0hMZzBlRkdaRmJFLXRkclJwQS1nNTZsRnZzelNyUGFXVDdCTVZkSkF6TjZ1R0FUejNDbzNqaERQQ3lvMG9sN1Vi?oc=5",
+          "published": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "text": "米F-16が海峡付近で失われ、パイロットは救助された。",
+      "items": [
+        9,
+        15
+      ],
+      "sources": [
+        {
+          "source": "BBC",
+          "domain": "feeds.bbci.co.uk",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06"
+        },
         {
           "source": "New York Times",
           "domain": "rss.nytimes.com",
@@ -63,29 +102,21 @@
       ]
     },
     {
-      "text": "トランプ氏はイランとの合意を否定し、イラン指導部は米国の海上封鎖の打破を掲げている。",
+      "text": "イランは米国が封鎖を解けば海峡を再開し核協議に戻ると提案した。",
       "items": [
-        21,
         35
       ],
       "sources": [
         {
-          "source": "The Guardian",
-          "domain": "www.theguardian.com",
-          "title": "Iran’s leaders vow to break US naval blockade as government braces for protests - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTzZuaU9oR0s0bU5Gb2pSSEdPd1ZldV94U0FGZjdkM2Zydm9yRnJQbVhvaXgyWXhJUUlQYm14NWVNeFpYenRfTUcwRjJhUkhiQnZMdkVqRlVab0VNZnpWelJLNm1vNDZkc1BrV2Z4TnhYaG9aZXdvY2YyYVJrTVN1WHlReC1SdzVFTk53UVRXVFVKbmxEdnI4aTh3RlpBVnVORUYwNTE5WQ?oc=5",
-          "published": "2026-12-03"
-        },
-        {
-          "source": "Beinsure",
-          "domain": "beinsure.com",
-          "title": "Trump rules out Iran deal as US disputes Strait of Hormuz oil tanker attacks - Beinsure",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUdkd21DcTdvdEgxOVFyNkNsc1gxa1IxRXlGNmx4ZUFzd1YzX1BSVHdVYWRMUjZ2WFJmd2NZMEgxNk5VRV9mZmROQlhxSS1rTTE5U2xFbm1EU1lZSkEzNF84bkZRZFpiZlBqU01za0RsbVlmNEg1a0RteXN4V2hIbklBRk52eDhhZlhxOWtONXg5RmNvbjI2SjFXUkFKcG9rckFpVkVB?oc=5",
+          "source": "KATU",
+          "domain": "katu.com",
+          "title": "Iran proposes reopening Strait, resuming nuclear talks if US lifts blockade - KATU",
+          "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxPSXd5UWFwMFpGcnNFY3lvaXRucFB1QXc3RGZOZGtiS250Zjk3MHdRblNGS0loMzJvVFFQLXZpN2dzNjYyc1NKSVdzVzVzWkVEMklrQmFsUDFYMEZiS0FFcnF0cHo5dm0xNzlGUTh3eTltMHRTSGg3bnRGWV9sOFd5blJkbVFBeU4weVF2MTVRMnR2VnJLWjhtd3pDLXhFYXRLV2NNUWtyMWpiMGhQWHhDX1lRNWUzVFd5Mm9aX2dUQzd0LS16ZWtaQTB0ajc2ZWNVMkFDT2JNYzVDWDBrdEZIMXUxcG5veXhQWXhiTVdNRkxDS29PWGhYLTJSWlFacXQ5SUMzOHJiRjlaZDJjMU50VTN4UmRTRklRdi1hQnR2MFVCNnUxWkIwUEF1RGpFMWlCVk10NGkwVWxBMkxwb0t6M3BQWWF2VWh1QlZwcVBWN3IzTFI3Z241M2k0d2FKTXBtSldpaUVrX0ZTMUpyTFR4RUIwOUduTUJxZ1p3b1lPM0RqclEt?oc=5",
           "published": "2026-12-03"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "ホルムズ海峡に米空軍F-16が墜落し、操縦士は救助されたが墜落の原因は分かっていない。トランプ氏はイランとの合意を否定し、イラン指導部は米国の海上封鎖の打破を掲げている。"
+  "last_manual_note": "IRGCはホルムズ海峡でタンカー5隻が炎上したと主張した。米F-16が海峡付近で失われ、パイロットは救助された。イランは米国が封鎖を解けば海峡を再開し核協議に戻ると提案した。"
 }
