@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-07T09:32:09+09:00",
+  "updated_at": "2026-12-08T09:31:55+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 22,
+    "age_days": 23,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-06",
+    "timeline_updated": "2026-12-07",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,29 +15,29 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-07"
+    "judgment_date": "2027-03-08"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 15,
-    "B_partial_blockade_pct": 50,
-    "C_full_blockade_pct": 13,
-    "D_escalation_pct": 22
+    "A_diplomacy_pct": 17,
+    "B_partial_blockade_pct": 53,
+    "C_full_blockade_pct": 10,
+    "D_escalation_pct": 20
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      14,
+      15,
       20
     ],
     "B_partial_blockade_pct": [
       45,
-      52
+      55
     ],
     "C_full_blockade_pct": [
       10,
-      15
+      13
     ],
     "D_escalation_pct": [
       20,
@@ -48,41 +48,33 @@
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "米軍は、ホルムズ海峡付近で失われたF-16が別の米軍機の誤った標的設定で撃墜されたとみられると発表した。",
+      "text": "ホルムズ海峡周辺でタンカーへの攻撃が続き、4日間で6隻が攻撃された。",
       "items": [
-        1,
-        2
+        10
       ],
       "sources": [
         {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-          "published": "2026-12-07"
-        },
-        {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-          "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-          "published": "2026-12-07"
+          "source": "gCaptain",
+          "domain": "gcaptain.com",
+          "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz - gCaptain",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHJrZXYyMmItWC1yUVRHcTYtbTUwRXg0akY4Rkd4bUFyQmtyOHJtWnN0OXNXSDV0UTZfWmxReGdvMDlfYjZTb1podUh4LUplRFJpeEZXbEJfVUlrUkg3VV9ja1FfWHNfbUtjMEFaTGpKUFBkQzlFZndiOGhRTmxUWjc3VFJEYzdEajlWUFhHYlpRcko3aGRxVFVtdHhxUllmMDR0YlpuXzlTdHNwMndoUVNPU3E?oc=5",
+          "published": "2026-12-08"
         }
       ]
     },
     {
-      "text": "イランは海峡でタンカー5隻が爆発したと主張し、カタールは米イラン協議の進展を伝えた。",
+      "text": "カタールは米イラン協議の進展を報告し、アラグチ外相は提案への決断を米側に求めた。",
       "items": [
-        16,
-        26
+        2,
+        34
       ],
       "sources": [
         {
-          "source": "The Economic Times",
-          "domain": "economictimes.indiatimes.com",
-          "title": "Iran claims 5 oil tankers exploded trying to transit Strait of Hormuz - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc1lNelNBVzVWNmVMbUx1Vm5JU09BajJORnR3UG8teERDLXVobE5mNGptYnlRQlFYU3M4bm04MDVwalhRUEtSSmlZODM2OWFIR1o1OWJhcDY4OUdrbVd1TFVhcVVLamJZRGk0SXBwb1RlVFdhSGtFSVk5ODk3cmQ2cEFXQ1F1YXRGMElBQ0FZcHcwdFpuY3kyR01fY2JZM0w4OFEwcWVWVlhPU2s3dWxrVlY5R2RYY1NVSmRqSm1GVkRDa2ktWGZNVDhPdUFkVkZ1Ukp4RDdCLTZuMGRfbFdrem0tUWVmY2xscHlIa0kyVlBJbE1V0gHuAUFVX3lxTFBwWnVaQnkta2JZcG9Sb216V05KOV9KbFZRR2Y1WmMwOXZ3eHJkUXc0d05LZHktMzB6czNWcnZYRjdzZHU4TFh2NDVHQWMweHdENjVWQ3ljWkRFX0xnTmh5TklyVmR6MXBTeld4QU1BWklKb0ZOOHNZTk9jOGQ5OTFNTWUySWxUc3lVN1Z2RFlQZG1UX1BleVdFdnV4RG9uQzk0U01GOWpaRGRHOWkyd0FaRWF0VmU3R1ByN2h2Tkl1SGotNXljY2dFWXJfRXVjTE5HVGRiWTdLLWQ1TkRoVWZCaVAxdUg0Y1Q3ampNeXc?oc=5",
-          "published": "2026-12-06"
+          "source": "www.tmgm.com",
+          "domain": "www.tmgm.com",
+          "title": "Iran's Araghchi: A fair and equitable plan is on the table, it is time for a decision - www.tmgm.com",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOWoxa01zcC1udjhDaTRPNVNDUlJzdHN4Ylc1YlNxS1lPOFFIYkJ4UFZoanlQZ1hRRUcxNXJoMW9qMEVJYUZxXzhiTWNGNTl5ZTFVdVh6ZmkyUlF0M196UmNzVG81eFdhaE10NGxHZ0RSMVVNNURPYktrQ085dTdBMkgwVndwY3o3c2tYNVdLOG1XY2pfSDhlSVFvUkpiUUNQdUVRX3hRYmV3WlZUaWFsSkFiMm5IY2ZJQlAtWTlwYlF5VUpfYXJqNjBrWGJlOGxLaVd5b1V1OUtKTXBpaWhoaHlR?oc=5",
+          "published": "2026-12-08"
         },
         {
           "source": "Euronews.com",
@@ -95,5 +87,5 @@
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "米軍は、ホルムズ海峡付近で失われたF-16が別の米軍機の誤った標的設定で撃墜されたとみられると発表した。イランは海峡でタンカー5隻が爆発したと主張し、カタールは米イラン協議の進展を伝えた。"
+  "last_manual_note": "ホルムズ海峡周辺でタンカーへの攻撃が続き、4日間で6隻が攻撃された。カタールは米イラン協議の進展を報告し、アラグチ外相は提案への決断を米側に求めた。"
 }
