@@ -30,7 +30,6 @@
   "stale_after_days": 30,
   "_comment_timeline_stale": "timeline に事実を追記しないまま経過してよい日数。context_updated は前提値（流量・隻数・係数）を変えたときにしか動かないため、経緯の陳腐化はこの閾値で別に検知する。超えると fetch_manual.py が警告を出し、manual-update.json の context.timeline_stale が true になる。",
   "timeline_stale_after_days": 7,
-
   "normal_flow_mbpd": {
     "value": 20.9,
     "unit": "百万バレル/日",
@@ -48,7 +47,6 @@
     },
     "todo": "EIA が新しい期を公表したら値と basis_year を更新する。"
   },
-
   "normal_vessels_per_day": {
     "_comment": "カード1「2025年平均比」の分母。index.html が IMF PortWatch の7日平均の通航数をこの値で割って割合を出す。分子と同じ出典（PortWatch）にそろえる（docs/data-sources-redesign.md Q2）。scripts/fetch_manual.py のプロンプトも同じ値を参照する。",
     "value": 85.5,
@@ -56,9 +54,12 @@
     "verified": true,
     "basis": "IMF PortWatch（Daily Chokepoint Transit Calls・chokepoint6）の 2025年の日次通航の平均（2025-01-01〜12-31・365日）。data/portwatch-hormuz.json の baselines.2025.total と同じ値で、取得のたびに計算し直して5%以上動けば fetch_portwatch.py が WARN を出す。対象はコンテナ・ばら積み・一般貨物・RoRo・タンカーの5種類だけで、報道の「100隻超/日」（Al Jazeera が Kpler・UNCTAD を参照）より少ないのは主にこのためとみられる。2026年1〜2月（開戦前・68.1隻/日）は緊張の高まりが入っているとみて使わない。2026-10-26 に報道の概数 100 から差し替えた。それ以前の 200（2026-04-15 の index.html 初版の定数・一次資料なし）は 2026-09-05 に 100 へ直している。",
     "source_url": "https://portwatch.imf.org/datasets/3da2b9ca97684916b75c4013f95d18ab_0/about",
-    "previous": {"value": 100, "until": "2026-10-26", "source_url": "https://www.aljazeera.com/news/2026/8/27/how-a-95-percent-drop-in-hormuz-traffic-changed-global-shipping"}
+    "previous": {
+      "value": 100,
+      "until": "2026-10-26",
+      "source_url": "https://www.aljazeera.com/news/2026/8/27/how-a-95-percent-drop-in-hormuz-traffic-changed-global-shipping"
+    }
   },
-
   "untracked_share_reported": {
     "_comment": "AIS で追跡できない船の割合の報道値。数値には掛けず、index.html のカード1に出典つきの文章でだけ示す（docs/data-sources-redesign.md Q4）。新しい週の報道を見つけたら差し替える。",
     "value": 70,
@@ -71,7 +72,6 @@
     "source_url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-29-july-2026",
     "basis": "Strait of Hormuz Brief（2026-07-29 発行）。直前3週は 42% → 55% → 70% と動いており、週ごとの振れが大きい。"
   },
-
   "dark_factor": {
     "_comment": "【2026-10-26 から表示に使っていない】AIS 非検出（ダークシッピング）船舶を見込むための補正係数。以前は index.html が AIS 受信の実測隻数に掛けて「推定実通航数」を出していた。根拠が無く、追跡できない割合は週ごとに大きく動くため、数値に掛けるのをやめ、untracked_share_reported を文章で示す形にした（docs/data-sources-redesign.md Q4）。記録として残す。",
     "value": 1.35,
@@ -81,7 +81,6 @@
     "source_url": null,
     "todo": "値そのものが未検証。1.35 は AIS 消灯率 25.9% に相当するが、Lloyd's List Intelligence の Strait of Hormuz Brief（2026-07-29 発行・対象週 7/20-26）は全船種の 70% が AIS で追跡不能としており、直前3週の推移も 42% → 55% → 70% と上昇している。どの週の実測とも整合しない過小な値である。実測（VesselAPI）が復旧した時点で、消灯率 70% に対応する 3.33 を起点に再設定する。ただし Lloyd's の母集団は全船種・週次であり、当サイトの bbox 実測と一致する保証がないため、突き合わせは実測復旧後に行う。なお Kpler 集計の「2026-08 に 8 割超」（Al Jazeera 2026-08-20）は dark or otherwise unclassified routes の割合であって AIS 消灯率ではなく、Kpler はこれらの船を隻数に数えているため係数の根拠には使えない（2026-09-06 に確認）。出典と基準期間を確定できたら label と source_url を埋めて verified を true にする。参照: https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-29-july-2026"
   },
-
   "scenario_horizon_days": 90,
   "_comment_scenario_horizon": "確率は「今日から scenario_horizon_days 日後（判定日）にどのシナリオに当たるか」として答えさせる。期間を決めないと問いが一つに定まらず、回ごとに解釈が変わる（2026-10-25 導入）。",
   "scenario_rule": "判定日に、D → A → C → B の順で最初に当てはまるもの1つに当たる。4つは重ならず、必ずどれか1つに当たる。",
@@ -92,7 +91,6 @@
     "C_full_blockade_pct": "イラン・米国による二重封鎖の制度化・経済疲弊深刻化 — D・A に当たらず、判定日の時点で、イランによる通航の制限と米軍の対イラン海上封鎖がどちらも続き、公式の協議や仲介を通じたやり取りが30日以上ない",
     "D_escalation_pct": "全面対決・ホルムズ海峡の無期限閉鎖 — 判定日までに、米国とイランの間で次のどちらかが起きる。起きればその後の状態にかかわらず D。(1) 全面戦争の再開：どちらかが MOU・停戦の終了、または戦争の再開を公式に表明して攻撃する。または、一方が相手の国の中枢（指導部・核施設・発電や石油などの基盤）を広く狙う攻撃を始める（2026-02-28 の開戦と同じ種類の攻撃）。(2) 武力による海峡の制圧：どちらかが軍事作戦で海峡の島や沿岸を占拠する。または、すべての船の通航を武力で止めると宣言して実行する。次は D に含めない：特定の攻撃への報復と説明され、対象を軍事拠点・発射台・船などに限った攻撃と、その応酬（例：2026-09-01 の米軍の数十か所への攻撃とイランの弾道ミサイルの応酬、9/5 の米軍によるイランのタンカー3隻への攻撃）。攻撃した主体の分からない船への攻撃。フーシ派など、米国・イラン以外の勢力による攻撃。"
   },
-
   "timeline": [
     {
       "date": "2026-02-28",
@@ -629,9 +627,17 @@
       "fact": "UKMTO公式は12/6に警報234（Attack）を出した。UAEのコルファカン東13海里で、錨泊中のタンカーが未確認の飛翔体（unknown projectile）を受け、乗組員は全員無事で環境への影響は報告されていないと報告した。公式の本文に発生時刻・船名・攻撃主体の記載はない。12/5の警報231〜233（フジャイラ東・ディバ東）とは番号も位置も別の事案。",
       "source": "UKMTO公式 警報234（2026-12-06発行。https://www.ukmto.org/recent-incidents）・Arab News 2026-12-06（https://www.arabnews.com/middle-east/unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451）・Jerusalem Post 2026-12-06（https://www.jpost.com/middle-east/article-917237）"
     },
-    {"date": "2026-12-07", "fact": "UKMTO公式は12/7に警報236・237（いずれもAttack）を出した。236は、本文に「Incident Time: 0915UTC」とあり、海峡内でタンカーが未確認の飛翔体（unknown projectile）を受けたが、船体の損傷の報告はなく乗組員は無事とした。237は、オマーンのKhasab北東9海里で、海峡を出る向きのLNGタンカーが未確認の飛翔体を受けて船内で火災が起き、まだ完全には鎮火しておらず、乗組員は無事で環境への影響の報告はないとした。237の公式の本文に発生時刻の記載はなく、両警報とも船名・攻撃主体の記載はない。", "source": "UKMTO公式 警報236・237（2026-12-07〜08発行。https://www.ukmto.org/recent-incidents）・gCaptain 2026-12-08（https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/）"}
+    {
+      "date": "2026-12-07",
+      "fact": "UKMTO公式は12/7に警報236・237（いずれもAttack）を出した。236は、本文に「Incident Time: 0915UTC」とあり、海峡内でタンカーが未確認の飛翔体（unknown projectile）を受けたが、船体の損傷の報告はなく乗組員は無事とした。237は、オマーンのKhasab北東9海里で、海峡を出る向きのLNGタンカーが未確認の飛翔体を受けて船内で火災が起き、まだ完全には鎮火しておらず、乗組員は無事で環境への影響の報告はないとした。237の公式の本文に発生時刻の記載はなく、両警報とも船名・攻撃主体の記載はない。",
+      "source": "UKMTO公式 警報236・237（2026-12-07〜08発行。https://www.ukmto.org/recent-incidents）・gCaptain 2026-12-08（https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/）"
+    },
+    {
+      "date": "2026-12-08",
+      "fact": "カタール外務省は12/8、同国のLNG船Umm Slal（Nakilat所有）が12/7に攻撃を受けたとして、イランによる攻撃だと非難した。Nakilatは、乗組員に負傷はなく船体に損傷があると述べた。UAE外務省もイランの攻撃を非難した。UKMTOの警報237（12/7にKhasab北東9海里で出る向きのLNGタンカーが被弾）と日・船種・状況は重なるが、船名と警報を結びつけて書いた記事は確認できていない。",
+      "source": "Al-Monitor 2026-12-08（https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag）・Gulf News 2026-12-08（https://gulfnews.com/uae/government/uae-strongly-condemns-iranian-attack-on-qatari-lng-tanker-umm-salal-1.500776003）"
+    }
   ],
-
   "_removed_2026-09-04": {
     "_comment": "2026-04-17 から 2026-09-04 まで、以下の前提が scripts/fetch_manual.py のプロンプトに固定されたまま更新されていなかった。失効が確認できたものをこの版で削除した。削除の記録として残す。",
     "removed": [
