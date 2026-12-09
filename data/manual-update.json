@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T09:31:55+09:00",
+  "updated_at": "2026-12-09T09:31:50+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 23,
+    "age_days": 24,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-07",
+    "timeline_updated": "2026-12-08",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,29 +15,29 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-08"
+    "judgment_date": "2027-03-09"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 17,
-    "B_partial_blockade_pct": 53,
-    "C_full_blockade_pct": 10,
-    "D_escalation_pct": 20
+    "A_diplomacy_pct": 14,
+    "B_partial_blockade_pct": 49,
+    "C_full_blockade_pct": 15,
+    "D_escalation_pct": 22
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      15,
-      20
+      12,
+      15
     ],
     "B_partial_blockade_pct": [
       45,
-      55
+      50
     ],
     "C_full_blockade_pct": [
-      10,
-      13
+      13,
+      16
     ],
     "D_escalation_pct": [
       20,
@@ -48,44 +48,51 @@
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "ホルムズ海峡周辺でタンカーへの攻撃が続き、4日間で6隻が攻撃された。",
+      "text": "カタールはLNG船への攻撃をイランによるものと非難した。",
       "items": [
-        10
+        8
       ],
       "sources": [
         {
-          "source": "gCaptain",
-          "domain": "gcaptain.com",
-          "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz - gCaptain",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHJrZXYyMmItWC1yUVRHcTYtbTUwRXg0akY4Rkd4bUFyQmtyOHJtWnN0OXNXSDV0UTZfWmxReGdvMDlfYjZTb1podUh4LUplRFJpeEZXbEJfVUlrUkg3VV9ja1FfWHNfbUtjMEFaTGpKUFBkQzlFZndiOGhRTmxUWjc3VFJEYzdEajlWUFhHYlpRcko3aGRxVFVtdHhxUllmMDR0YlpuXzlTdHNwMndoUVNPU3E?oc=5",
-          "published": "2026-12-08"
+          "source": "New York Times",
+          "domain": "rss.nytimes.com",
+          "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+          "link": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+          "published": "2026-12-09"
         }
       ]
     },
     {
-      "text": "カタールは米イラン協議の進展を報告し、アラグチ外相は提案への決断を米側に求めた。",
+      "text": "イランは交渉再開の前提として、米国に戦争終結と海上封鎖の解除を求めている。",
       "items": [
-        2,
-        34
+        21
       ],
       "sources": [
         {
-          "source": "www.tmgm.com",
-          "domain": "www.tmgm.com",
-          "title": "Iran's Araghchi: A fair and equitable plan is on the table, it is time for a decision - www.tmgm.com",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOWoxa01zcC1udjhDaTRPNVNDUlJzdHN4Ylc1YlNxS1lPOFFIYkJ4UFZoanlQZ1hRRUcxNXJoMW9qMEVJYUZxXzhiTWNGNTl5ZTFVdVh6ZmkyUlF0M196UmNzVG81eFdhaE10NGxHZ0RSMVVNNURPYktrQ085dTdBMkgwVndwY3o3c2tYNVdLOG1XY2pfSDhlSVFvUkpiUUNQdUVRX3hRYmV3WlZUaWFsSkFiMm5IY2ZJQlAtWTlwYlF5VUpfYXJqNjBrWGJlOGxLaVd5b1V1OUtKTXBpaWhoaHlR?oc=5",
-          "published": "2026-12-08"
-        },
+          "source": "WQOW",
+          "domain": "www.wqow.com",
+          "title": "Iran Says U.S. Must End War and Lift Naval Blockade Before Negotiations Resume - WQOW",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWXRxT1JyeU50X1NoT3JRbEVfa0dzaldsbEVIQUpOdnJuQThPSXJNcWRmc01rUHpQR2Q3RmZUdEV2a0l0THp4a09jNEUyRmVET2trRk5EWkZQRlJ4TE5mUEM1MFVlUFA3dTJ4N1BzaFY3VUxCVVdOODdzM0JiVjd0em4yYW9LWEVvNlF0OGRXWnJoa3lYWDRncUI0SEVrdjFPaDZjaFQwVi1NeEZRb2NpS1R3YVNKUlVuSmZtbkF6dk1oMThEU0FEWXVQdXVydW1WdEFuZkpoX1V6YjB6NEFqU00xM1BZX1E?oc=5",
+          "published": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "text": "米国はイランへの制裁を強化した。",
+      "items": [
+        2
+      ],
+      "sources": [
         {
-          "source": "Euronews.com",
-          "domain": "www.euronews.com",
-          "title": "Video. Qatar reports progress in US-Iran talks at Doha Forum - Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR1dCT1VUc3R4RWY2SXprbU5CMVBCbFdfU0VnMVBKbHJzZzlRZm5Nc0puT3Vta3hwenRlaEZGUjhtSHRLcEZkcC1qNnN5TXExRENUdUs5WnlWWHFaQVVfYllYX290QkI5cVlwUktRLWhId2RvNEM5Ny1zRFpmcmJLNnBLQmZUWG12TmlSc3ZaMWtoS0lxU3lIcE5DcTRQeHBIeGhFZ2VtNS1fRjhpTllCOTVNU0tkYV9MREZoYVJSWDY4MjdKUkx2ZjNB?oc=5",
-          "published": "2026-12-05"
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+          "published": "2026-12-09"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "ホルムズ海峡周辺でタンカーへの攻撃が続き、4日間で6隻が攻撃された。カタールは米イラン協議の進展を報告し、アラグチ外相は提案への決断を米側に求めた。"
+  "last_manual_note": "カタールはLNG船への攻撃をイランによるものと非難した。イランは交渉再開の前提として、米国に戦争終結と海上封鎖の解除を求めている。米国はイランへの制裁を強化した。"
 }
