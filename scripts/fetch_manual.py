@@ -76,15 +76,24 @@ FEED_SETS = {
 # 封鎖の検索で Google の 17位の Al Jazeera の記事が日付順では 65位・ISW の要約は 3位が 37位）。
 # v3 は Google ニュースの返す順（関連度）のまま取る。12/5 の手元の試しで大手の媒体 9 → 16件・
 # 古さの中央 1.5 → 2.7日（最大 2.8 → 6.5日）。本番に入れる前に影で v2 と並べる
-FEED_SETS["v3"] = list(FEED_SETS["v2"])
+# 12/6〜12/9 の影で、v3 は大手の媒体が v2 の約2倍（23〜25件・v2 9〜14件）だったが、古さの中央が 2.9〜3.6日
+# （v1・v2 は 1.0〜1.5日）、5日より古い記事が 40件中 8〜14件で、前日からの入れ替わりも 11〜18件（v2 27〜30件）。
+# 関連度の順のまま7日の幅から取ると、何日も前の大きな記事が毎日残る（2026-12-09 運営者「v3 を直して試す」）。
+# そこで v3 は検索を when:4d に、期間を4日（FEED_MAX_AGE）に絞り、1日の上限を 14件にする。
+# 12/9 の手元の試し（選びだけ・1〜2回）：古さの中央 1.3日・最大 3.7日・大手 17件・外交・協議 22%
+# （同じ時刻の v2 は 1.7日・大手 8件・20%、直す前の v3 は 3.4日・大手 25件・20%）
+FEED_SETS["v3"] = [u.replace("when:7d", "when:4d") for u in FEED_SETS["v2"]]
+# 版ごとの記事の期間（日）。無い版は MAX_AGE_DAYS
+FEED_MAX_AGE = {"v3": 4}
 # 各検索の中の並び。"date" は新しい順（v1・v2）、"feed" はフィードの返す順（Google ニュースは関連度）
 FEED_ORDER = {"v1": "date", "v2": "date", "v3": "feed"}
 # 1媒体あたりの上限（重複を除いた後・新しい順に数える）。None は上限なし（v1 は今までどおり）
 SOURCE_CAP = {"v1": None, "v2": 4, "v3": 4}
 # 1日（JST）あたりの上限。v2 は when:7d で新しい記事が多く集まり、上限なしだと 40件が直近 0.8日分で
 # 埋まった（11/29 の手元の試し。v1 は最大 5.6日）。毎日の入れ替わりが増えないよう、7日の幅に散らす
-# （実際は 40件が4日分で埋まり、12/5 は 183件を飛ばしていた。v3 は v2 と比べやすいよう同じ値のまま）
-DAY_CAP = {"v1": None, "v2": 10, "v3": 10}
+# （実際は 40件が4日分で埋まり、12/5 は 183件を飛ばしていた。v3 は期間が4日なので 14件。
+# 10件のままだと古さの中央 1.7日で、4日目の記事まで同じ数だけ入る）
+DAY_CAP = {"v1": None, "v2": 10, "v3": 14}
 # v2 で1フィードから候補にする最大件数（Google ニュースの RSS は1回に最大100件）
 RR_FEED_POOL = 100
 # 本番の版。切り替えはこの値を直す PR で行う（環境変数 SCENARIO_FEEDS か --feeds で上書きできる）
@@ -219,8 +228,10 @@ def fetch_rss_news(max_items=40, max_age_days=MAX_AGE_DAYS, per_feed_max=PER_FEE
     v2：各フィードから新しい順に1件ずつ順番に取る（話題＝検索ごとの釣り合いを保つ）。そのとき
         1媒体 SOURCE_CAP 件・1日（JST）DAY_CAP 件を超える記事は飛ばす。並びは最後に新しい順にする。
     v3：v2 と同じだが、各フィードの中はフィードの返す順（関連度）のまま取る（FEED_ORDER）。
+        期間は FEED_MAX_AGE（4日）・1日の上限は 14件。
     """
     now = datetime.now(timezone.utc)
+    max_age_days = min(max_age_days, FEED_MAX_AGE.get(feeds_version, max_age_days))
     round_robin = feeds_version != "v1"
     source_cap = SOURCE_CAP.get(feeds_version)
     day_cap = DAY_CAP.get(feeds_version)
