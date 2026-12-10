@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T09:31:50+09:00",
+  "updated_at": "2026-12-10T09:31:53+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 24,
+    "age_days": 25,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-08",
+    "timeline_updated": "2026-12-09",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,16 +15,16 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-09"
+    "judgment_date": "2027-03-10"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 14,
-    "B_partial_blockade_pct": 49,
-    "C_full_blockade_pct": 15,
-    "D_escalation_pct": 22
+    "A_diplomacy_pct": 12,
+    "B_partial_blockade_pct": 50,
+    "C_full_blockade_pct": 18,
+    "D_escalation_pct": 20
   },
   "scenario_range": {
     "A_diplomacy_pct": [
@@ -33,24 +33,25 @@
     ],
     "B_partial_blockade_pct": [
       45,
-      50
+      55
     ],
     "C_full_blockade_pct": [
-      13,
-      16
+      15,
+      23
     ],
     "D_escalation_pct": [
-      20,
-      25
+      15,
+      22
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "カタールはLNG船への攻撃をイランによるものと非難した。",
+      "text": "カタールは12/7のLNG船攻撃をイランによるものと非難した。",
       "items": [
-        8
+        20,
+        23
       ],
       "sources": [
         {
@@ -59,40 +60,55 @@
           "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
           "link": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
           "published": "2026-12-09"
-        }
-      ]
-    },
-    {
-      "text": "イランは交渉再開の前提として、米国に戦争終結と海上封鎖の解除を求めている。",
-      "items": [
-        21
-      ],
-      "sources": [
+        },
         {
-          "source": "WQOW",
-          "domain": "www.wqow.com",
-          "title": "Iran Says U.S. Must End War and Lift Naval Blockade Before Negotiations Resume - WQOW",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWXRxT1JyeU50X1NoT3JRbEVfa0dzaldsbEVIQUpOdnJuQThPSXJNcWRmc01rUHpQR2Q3RmZUdEV2a0l0THp4a09jNEUyRmVET2trRk5EWkZQRlJ4TE5mUEM1MFVlUFA3dTJ4N1BzaFY3VUxCVVdOODdzM0JiVjd0em4yYW9LWEVvNlF0OGRXWnJoa3lYWDRncUI0SEVrdjFPaDZjaFQwVi1NeEZRb2NpS1R3YVNKUlVuSmZtbkF6dk1oMThEU0FEWXVQdXVydW1WdEFuZkpoX1V6YjB6NEFqU00xM1BZX1E?oc=5",
-          "published": "2026-12-07"
+          "source": "WSJ",
+          "domain": "www.wsj.com",
+          "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVRqY09mRE90SU5sVFV4OTdwakVvUlA4dkIwRUtzaXlTTkZqX3pYaFVycjV1RFFMS2lXSUJTaVc1cloxV0daN05GaFo3QS1uWE1Mcm9KZG1OSlN2WUxTaHdrbUx2Vk9jNTYzbWNNQ3VSS3RJWXBZVTE1UTNxaVJOMzdtWDQ1YkxzOVJodVJkSlZPYzhvd2J0aGZURUdSdG1OVnQ5dDVUZlhjdWY5QW1TcTlvQWplZw?oc=5",
+          "published": "2026-12-08"
         }
       ]
     },
     {
-      "text": "米国はイランへの制裁を強化した。",
+      "text": "ルビオ国務長官は対イラン経済圧力を当面続けると述べた。",
       "items": [
-        2
+        1
       ],
       "sources": [
         {
           "source": "Al Jazeera",
           "domain": "www.aljazeera.com",
-          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+          "title": "Iran war live: Rubio says economic pressure against Iran will continue",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "text": "イラクはイラン・米国との協議に向けた外交構想を提案した。",
+      "items": [
+        13,
+        16
+      ],
+      "sources": [
+        {
+          "source": "A News",
+          "domain": "www.anews.com.tr",
+          "title": "Iraq proposes regional diplomatic initiative for talks with Iranian, US leaders - A News",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGtkMllRdWxKNl9OQnF2a3NHbTVNT1U0SXVXRjI3YUVfdXpLWWtob2xOWkdkc0xTODdfMGsyVGVYNHo2aWR4NEJCM1g0dnA3ejhPT2pkTjYyakd3S2lLT1ZTRFB5M3VZSHRuM25pSWNjd2tWZ0RLTnlmRWdvM2tvSkxxVFFXSkRSbm0xX0YydU9ZZkpHem1RV1ROUUU2dktEN0pNUDNkbUtFc1hNRk4zRVJ6LUR2LWJIYVIwbVBmempSak1E?oc=5",
+          "published": "2026-12-09"
+        },
+        {
+          "source": "TRT World",
+          "domain": "www.trtworld.com",
+          "title": "Iraq proposes diplomatic initiative for talks with Iran, US to undo status quo - TRT World",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KVkt2SzZkVXB4U21la3dTMjdBMUc3czRmcUVvSGxrQWtnZWVIajdPNVZEalBoTHZZbExrQzZVbTBQajRBd3E4ZWx0a0ZpdGhVcGZ2TEpzWkk?oc=5",
           "published": "2026-12-09"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "カタールはLNG船への攻撃をイランによるものと非難した。イランは交渉再開の前提として、米国に戦争終結と海上封鎖の解除を求めている。米国はイランへの制裁を強化した。"
+  "last_manual_note": "カタールは12/7のLNG船攻撃をイランによるものと非難した。ルビオ国務長官は対イラン経済圧力を当面続けると述べた。イラクはイラン・米国との協議に向けた外交構想を提案した。"
 }
