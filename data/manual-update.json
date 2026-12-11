@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-10T09:31:53+09:00",
+  "updated_at": "2026-12-11T09:32:21+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 25,
+    "age_days": 26,
     "stale_after_days": 30,
     "stale": false,
     "timeline_updated": "2026-12-09",
-    "timeline_age_days": 1,
+    "timeline_age_days": 2,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
     "note": "この推計に与えた前提の基準日。data/context.json で管理している。"
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-10"
+    "judgment_date": "2027-03-11"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 12,
-    "B_partial_blockade_pct": 50,
-    "C_full_blockade_pct": 18,
-    "D_escalation_pct": 20
+    "A_diplomacy_pct": 14,
+    "B_partial_blockade_pct": 52,
+    "C_full_blockade_pct": 15,
+    "D_escalation_pct": 19
   },
   "scenario_range": {
     "A_diplomacy_pct": [
@@ -32,12 +32,12 @@
       15
     ],
     "B_partial_blockade_pct": [
-      45,
+      50,
       55
     ],
     "C_full_blockade_pct": [
-      15,
-      23
+      13,
+      21
     ],
     "D_escalation_pct": [
       15,
@@ -48,10 +48,10 @@
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "カタールは12/7のLNG船攻撃をイランによるものと非難した。",
+      "text": "カタールは自国のLNG船への攻撃をイランによるものと非難した。",
       "items": [
-        20,
-        23
+        29,
+        33
       ],
       "sources": [
         {
@@ -71,44 +71,44 @@
       ]
     },
     {
-      "text": "ルビオ国務長官は対イラン経済圧力を当面続けると述べた。",
+      "text": "イランはエネルギー不足で全国1日休業を宣言した。",
       "items": [
-        1
+        21,
+        27
       ],
       "sources": [
         {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iran war live: Rubio says economic pressure against Iran will continue",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
-          "published": "2026-12-10"
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "domain": "www.abc.net.au",
+          "title": "Iran declares one-day shutdown as war strains energy supplies - ABC News & Headlines – Australian Broadcasting Corporation",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2VFNVZhUWhnTkhsWlZoZUdlMDlGWmRDWDEyQW9uVUtOcVh1Y2k3VzZVZWV6emlNOXd5d0RGMV95YmFib29rSFBVMU1GZVpPVGxDV3pPSS1tNjhoOHk1cENpbFJvN05SQXNWVl9uSlJnSWgySmtoaDU5TlRoU0VDOVJVV3dhVjAxb1JuZng3ZGcyMGNhcmFfZmR6Z3pMSkdva25IeDF3OXhOWG84RzVN?oc=5",
+          "published": "2026-12-09"
+        },
+        {
+          "source": "Ynetnews",
+          "domain": "www.ynetnews.com",
+          "title": "Iran orders nationwide shutdown to save gas and fuel as US blockade deepens energy crisis - Ynetnews",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DNWJiaGpKaWwxRGVhWW5ZTGxqN252Mmp4b2NHcVdjd3d0TmJ4LU1sbWQ5WlJZQ28wRmNHRjFITVJBNjljNVN5bVBOZEM0bU4yLXJQV0tn?oc=5",
+          "published": "2026-12-09"
         }
       ]
     },
     {
-      "text": "イラクはイラン・米国との協議に向けた外交構想を提案した。",
+      "text": "米下院はイラン戦争の終結を求めた。",
       "items": [
-        13,
-        16
+        3
       ],
       "sources": [
         {
-          "source": "A News",
-          "domain": "www.anews.com.tr",
-          "title": "Iraq proposes regional diplomatic initiative for talks with Iranian, US leaders - A News",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGtkMllRdWxKNl9OQnF2a3NHbTVNT1U0SXVXRjI3YUVfdXpLWWtob2xOWkdkc0xTODdfMGsyVGVYNHo2aWR4NEJCM1g0dnA3ejhPT2pkTjYyakd3S2lLT1ZTRFB5M3VZSHRuM25pSWNjd2tWZ0RLTnlmRWdvM2tvSkxxVFFXSkRSbm0xX0YydU9ZZkpHem1RV1ROUUU2dktEN0pNUDNkbUtFc1hNRk4zRVJ6LUR2LWJIYVIwbVBmempSak1E?oc=5",
-          "published": "2026-12-09"
-        },
-        {
-          "source": "TRT World",
-          "domain": "www.trtworld.com",
-          "title": "Iraq proposes diplomatic initiative for talks with Iran, US to undo status quo - TRT World",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KVkt2SzZkVXB4U21la3dTMjdBMUc3czRmcUVvSGxrQWtnZWVIajdPNVZEalBoTHZZbExrQzZVbTBQajRBd3E4ZWx0a0ZpdGhVcGZ2TEpzWkk?oc=5",
-          "published": "2026-12-09"
+          "source": "France 24",
+          "domain": "www.france24.com",
+          "title": "US House demands end to Iran war in fresh rebuke to Trump - France 24",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUS1uVmx6Vnp6VFVQb1BiSG95XzctSTFfNW8zME4yY0Z4WlBBQ1o5R3cyRGxOZG14N19Va3NZTGkzaHlhUUlHbkQwcDMwYnNINmVyVlhYVkVFWVZJOUVyZGVRY0l1ckY2OXV6UVlWcWZHdnVuQmRkNC1VNXVEUVZBR0xxZnAxT1c4a08yOTJQZXJKMXV0Ymc3MkRkN0M0SGRxU3VBUHpvOA?oc=5",
+          "published": "2026-12-11"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "カタールは12/7のLNG船攻撃をイランによるものと非難した。ルビオ国務長官は対イラン経済圧力を当面続けると述べた。イラクはイラン・米国との協議に向けた外交構想を提案した。"
+  "last_manual_note": "カタールは自国のLNG船への攻撃をイランによるものと非難した。イランはエネルギー不足で全国1日休業を宣言した。米下院はイラン戦争の終結を求めた。"
 }
