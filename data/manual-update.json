@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-11T09:32:21+09:00",
+  "updated_at": "2026-12-12T09:32:01+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 26,
+    "age_days": 27,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-09",
-    "timeline_age_days": 2,
+    "timeline_updated": "2026-12-11",
+    "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
     "note": "この推計に与えた前提の基準日。data/context.json で管理している。"
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-11"
+    "judgment_date": "2027-03-12"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 14,
-    "B_partial_blockade_pct": 52,
-    "C_full_blockade_pct": 15,
-    "D_escalation_pct": 19
+    "A_diplomacy_pct": 13,
+    "B_partial_blockade_pct": 46,
+    "C_full_blockade_pct": 21,
+    "D_escalation_pct": 20
   },
   "scenario_range": {
     "A_diplomacy_pct": [
@@ -32,15 +32,15 @@
       15
     ],
     "B_partial_blockade_pct": [
-      50,
-      55
+      44,
+      50
     ],
     "C_full_blockade_pct": [
-      13,
-      21
+      15,
+      23
     ],
     "D_escalation_pct": [
-      15,
+      20,
       22
     ]
   },
@@ -48,67 +48,91 @@
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "カタールは自国のLNG船への攻撃をイランによるものと非難した。",
+      "text": "イランはイスラエルに寄港した船のホルムズ通航を2年間禁じると表明した。",
       "items": [
-        29,
-        33
+        6,
+        9,
+        16
       ],
       "sources": [
         {
-          "source": "New York Times",
-          "domain": "rss.nytimes.com",
-          "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
-          "link": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
-          "published": "2026-12-09"
+          "source": "NewsCord",
+          "domain": "newscord.org",
+          "title": "Iran to bar ships calling at Israeli ports from Hormuz for 2 years - NewsCord",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XS2ZvRWZwckE2eGVkbllHWElEb21WcDZCTkpSMmd1MWt1bHdzYlduVWkwSkV5WEVZQXFpa2U2b1E4VzcyVUNNNk8wVnZObkNCVFdoZ20yUGVMYTZ4eXFtTTh1SjF5ODlMdnNIR0c2TnB6UXUzQnVVOEIzVmdTdVE?oc=5",
+          "published": "2026-12-12"
         },
         {
-          "source": "WSJ",
-          "domain": "www.wsj.com",
-          "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVRqY09mRE90SU5sVFV4OTdwakVvUlA4dkIwRUtzaXlTTkZqX3pYaFVycjV1RFFMS2lXSUJTaVc1cloxV0daN05GaFo3QS1uWE1Mcm9KZG1OSlN2WUxTaHdrbUx2Vk9jNTYzbWNNQ3VSS3RJWXBZVTE1UTNxaVJOMzdtWDQ1YkxzOVJodVJkSlZPYzhvd2J0aGZURUdSdG1OVnQ5dDVUZlhjdWY5QW1TcTlvQWplZw?oc=5",
-          "published": "2026-12-08"
-        }
-      ]
-    },
-    {
-      "text": "イランはエネルギー不足で全国1日休業を宣言した。",
-      "items": [
-        21,
-        27
-      ],
-      "sources": [
-        {
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "domain": "www.abc.net.au",
-          "title": "Iran declares one-day shutdown as war strains energy supplies - ABC News & Headlines – Australian Broadcasting Corporation",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2VFNVZhUWhnTkhsWlZoZUdlMDlGWmRDWDEyQW9uVUtOcVh1Y2k3VzZVZWV6emlNOXd5d0RGMV95YmFib29rSFBVMU1GZVpPVGxDV3pPSS1tNjhoOHk1cENpbFJvN05SQXNWVl9uSlJnSWgySmtoaDU5TlRoU0VDOVJVV3dhVjAxb1JuZng3ZGcyMGNhcmFfZmR6Z3pMSkdva25IeDF3OXhOWG84RzVN?oc=5",
-          "published": "2026-12-09"
+          "source": "The Maritime Executive",
+          "domain": "maritime-executive.com",
+          "title": "Iran Escalates Hormuz Threat to Include Ships Calling at Israeli Ports - The Maritime Executive",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1JGRHg1VEhiYUliNlpUV0pjN2JodFd0TVNLN2ZjNmYzZjRPTDNPWFlWYUp1enMwd05QRGM2YUFjMmlxbFMxeDlSRXg4QWlleGxzbG92ZkxQRDluUjZ5d0E3d3AzdFF6WW1SNG1idUxSWTBzUzZtMGE0ek1EZVRhZzBmeXJQYVBOLU9KZHlhMlBsandZeFdKMjVnbmZIVmhBSUM0dEhkaXBCVFBsTFE?oc=5",
+          "published": "2026-12-12"
         },
         {
-          "source": "Ynetnews",
-          "domain": "www.ynetnews.com",
-          "title": "Iran orders nationwide shutdown to save gas and fuel as US blockade deepens energy crisis - Ynetnews",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DNWJiaGpKaWwxRGVhWW5ZTGxqN252Mmp4b2NHcVdjd3d0TmJ4LU1sbWQ5WlJZQ28wRmNHRjFITVJBNjljNVN5bVBOZEM0bU4yLXJQV0tn?oc=5",
-          "published": "2026-12-09"
-        }
-      ]
-    },
-    {
-      "text": "米下院はイラン戦争の終結を求めた。",
-      "items": [
-        3
-      ],
-      "sources": [
-        {
-          "source": "France 24",
-          "domain": "www.france24.com",
-          "title": "US House demands end to Iran war in fresh rebuke to Trump - France 24",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUS1uVmx6Vnp6VFVQb1BiSG95XzctSTFfNW8zME4yY0Z4WlBBQ1o5R3cyRGxOZG14N19Va3NZTGkzaHlhUUlHbkQwcDMwYnNINmVyVlhYVkVFWVZJOUVyZGVRY0l1ckY2OXV6UVlWcWZHdnVuQmRkNC1VNXVEUVZBR0xxZnAxT1c4a08yOTJQZXJKMXV0Ymc3MkRkN0M0SGRxU3VBUHpvOA?oc=5",
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know - Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWF6cmtXZHVxWW93bkVPSTNtekF3Z0hCMF9TTlJoQ2drNjNlY0tEUi1DRmQ4ZWc4dExHTndFV2xEdE1CMm80Q0JOOGVpd2lPV3NnT1VzbDVIYXRDeTN5YW9aQ3V6RlJ0cmxTQkdQM0hIR2xPZ0xQYmFhZmY0SFZVU1lhSlprQ1pmWHo2SE1sWGRWenVxdjQ0QmhFR0x1QlRWVDNpLVVha0pzRFBlN1RmX09B0gG3AUFVX3lxTFBseTFwN2l3Q0hIbFJaLWM4SmZwWFpmQmdiZUJERG82Wm9jU3dpMl9oX1hWV2VwMzF6eWIyMEU2U3FMeWEzMnhVU3VXT2ZvNVJIN0VORFpUa0xlNHdaRGxqZ1R0ZkpuTUhBRUh5a1NxbFJ4Yy1oeGZSa0VwU1BRcXBPVlVyUXNTM1R0QWhrR2QxSUhOVE9RcVRlMmNSOFRuZGxkWnBNT2RKcURGTF9xX1hoSW15NVBtQQ?oc=5",
           "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "text": "米国は海運各社に海峡を通るタンカーを増やすよう求めている。",
+      "items": [
+        7,
+        22,
+        26
+      ],
+      "sources": [
+        {
+          "source": "Bloomberg",
+          "domain": "www.bloomberg.com",
+          "title": "US Wants More Oil Tankers Going Through Hormuz, Energy Boss Says - Bloomberg",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObEt4N3lBU2FSMnNsdF9Xc29nZnR5eGxMUzF2ckdnd3Q2S2E1M2d3Tkt5X3A4SkxGbHFSNkYxMjVvREMxbDRaWUJSa01fcUU2QWVJcVFtcERudkZRYzBuZm1GQUcxQml0dkxPMnM1WU94VjM0V0UxbnhNWHhQMnM2RDFLQ25Yc2xSZU1NNDdLTVlmcFZTWXN6M1cydmNzdy1IYmpXYmRHWjU1ZnI4R1FwNkw1LUw?oc=5",
+          "published": "2026-12-12"
+        },
+        {
+          "source": "The Media Line",
+          "domain": "themedialine.org",
+          "title": "US Presses Shipping Companies To Increase Oil Traffic Through Strait of Hormuz - The Media Line",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3hDUjlqeTNrcnhzV2x5akVPMFpQRTcybDRhNlBNRGpzY2ZtZTBlbFRta0JEM0gtc3huR29UcDRwbnBoT2c1Z2Z1RmVnT1ROY1lROWlYbnlGOEFrOEt6WlAxU09TNkdwaXdBYTJoQXg4bUNpTzZxS0U3WTZRUnJXeEJyVl9rcnZFWEx0T1FZZFBsLVhicV9RZFZEWFdGTHZkYjBkeG1OdmY5VTMtQUZVaEVvV0w?oc=5",
+          "published": "2026-12-10"
+        },
+        {
+          "source": "The Insight International",
+          "domain": "theinsightinternational.com",
+          "title": "US urges shipowners to send more tankers through Hormuz despite attacks - The Insight International",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY2Y4UV9SYUNNd2UyYkhoYlRVWEpCRWpRU2FIaDhla0FKUVAtRkhmTjJPWXMwNzFzTTFpOGF2SXFTbVhoYkFMQ1AtalpMQTlXSkpBS2FyYTl4QThMbWt5TTE5bkFWUTU2TEI0cm5OaUJaSTROeGRpQUZMS1dHWjRjTksyYzNJZjF5dzd4OGpMSEFpanhLcF9FeTI0Z2VJaWNCWkh6UXNNRmd1N1ZjZTdNN0N2TDk5Mkw4UXdV?oc=5",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "text": "イラクは米イラン首脳との協議に向けた外交構想を提案した。",
+      "items": [
+        33,
+        35
+      ],
+      "sources": [
+        {
+          "source": "A News",
+          "domain": "www.anews.com.tr",
+          "title": "Iraq proposes regional diplomatic initiative for talks with Iranian, US leaders - A News",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGtkMllRdWxKNl9OQnF2a3NHbTVNT1U0SXVXRjI3YUVfdXpLWWtob2xOWkdkc0xTODdfMGsyVGVYNHo2aWR4NEJCM1g0dnA3ejhPT2pkTjYyakd3S2lLT1ZTRFB5M3VZSHRuM25pSWNjd2tWZ0RLTnlmRWdvM2tvSkxxVFFXSkRSbm0xX0YydU9ZZkpHem1RV1ROUUU2dktEN0pNUDNkbUtFc1hNRk4zRVJ6LUR2LWJIYVIwbVBmempSak1E?oc=5",
+          "published": "2026-12-09"
+        },
+        {
+          "source": "TRT World",
+          "domain": "www.trtworld.com",
+          "title": "Iraq proposes diplomatic initiative for talks with Iran, US to undo status quo - TRT World",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KVkt2SzZkVXB4U21la3dTMjdBMUc3czRmcUVvSGxrQWtnZWVIajdPNVZEalBoTHZZbExrQzZVbTBQajRBd3E4ZWx0a0ZpdGhVcGZ2TEpzWkk?oc=5",
+          "published": "2026-12-09"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "カタールは自国のLNG船への攻撃をイランによるものと非難した。イランはエネルギー不足で全国1日休業を宣言した。米下院はイラン戦争の終結を求めた。"
+  "last_manual_note": "イランはイスラエルに寄港した船のホルムズ通航を2年間禁じると表明した。米国は海運各社に海峡を通るタンカーを増やすよう求めている。イラクは米イラン首脳との協議に向けた外交構想を提案した。"
 }
