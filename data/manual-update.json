@@ -1,138 +1,122 @@
 {
-  "updated_at": "2026-12-12T09:32:01+09:00",
+  "updated_at": "2026-12-13T09:32:01+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 27,
+    "age_days": 28,
     "stale_after_days": 30,
     "stale": false,
     "timeline_updated": "2026-12-11",
-    "timeline_age_days": 1,
+    "timeline_age_days": 2,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
     "note": "この推計に与えた前提の基準日。data/context.json で管理している。"
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-12"
+    "judgment_date": "2027-03-13"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 13,
-    "B_partial_blockade_pct": 46,
-    "C_full_blockade_pct": 21,
-    "D_escalation_pct": 20
+    "A_diplomacy_pct": 18,
+    "B_partial_blockade_pct": 50,
+    "C_full_blockade_pct": 17,
+    "D_escalation_pct": 15
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      12,
-      15
+      15,
+      18
     ],
     "B_partial_blockade_pct": [
-      44,
-      50
+      47,
+      55
     ],
     "C_full_blockade_pct": [
       15,
-      23
+      20
     ],
     "D_escalation_pct": [
-      20,
-      22
+      15,
+      20
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "イランはイスラエルに寄港した船のホルムズ通航を2年間禁じると表明した。",
+      "text": "イランは米国の人道支援の申し出を拒否した。",
       "items": [
-        6,
-        9,
-        16
+        1,
+        8,
+        18
       ],
       "sources": [
         {
-          "source": "NewsCord",
-          "domain": "newscord.org",
-          "title": "Iran to bar ships calling at Israeli ports from Hormuz for 2 years - NewsCord",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XS2ZvRWZwckE2eGVkbllHWElEb21WcDZCTkpSMmd1MWt1bHdzYlduVWkwSkV5WEVZQXFpa2U2b1E4VzcyVUNNNk8wVnZObkNCVFdoZ20yUGVMYTZ4eXFtTTh1SjF5ODlMdnNIR0c2TnB6UXUzQnVVOEIzVmdTdVE?oc=5",
-          "published": "2026-12-12"
+          "source": "NHKニュース",
+          "domain": "www3.nhk.or.jp",
+          "title": "Iran reportedly rejects US offer of humanitarian aid - NHKニュース",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xdnhtRE5vWjg3TFlOT19FNVoxdWF4dUk4OHZFN290Z0d6Tk1UWEdCX2czTlpVZDloTUJRczZsS1RyS1pQbFpHLWgwdGxEYnVfT3llbDBkN2hQcnZudnI4cWxKTQ?oc=5",
+          "published": "2026-12-13"
         },
         {
-          "source": "The Maritime Executive",
-          "domain": "maritime-executive.com",
-          "title": "Iran Escalates Hormuz Threat to Include Ships Calling at Israeli Ports - The Maritime Executive",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1JGRHg1VEhiYUliNlpUV0pjN2JodFd0TVNLN2ZjNmYzZjRPTDNPWFlWYUp1enMwd05QRGM2YUFjMmlxbFMxeDlSRXg4QWlleGxzbG92ZkxQRDluUjZ5d0E3d3AzdFF6WW1SNG1idUxSWTBzUzZtMGE0ek1EZVRhZzBmeXJQYVBOLU9KZHlhMlBsandZeFdKMjVnbmZIVmhBSUM0dEhkaXBCVFBsTFE?oc=5",
-          "published": "2026-12-12"
+          "source": "New York Post",
+          "domain": "nypost.com",
+          "title": "Iran calls Trump’s reported $300M medical aid offer a ‘shameful lie’ as flu outbreak rages - New York Post",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRm9FbURnSExkUFhZU1hmQkpod2pUcE1UWE90dUN2T2h0TEU5OU11Zk1kYTVBRmxSLUNqTGJqRzhySWV2NjZxSjF0TWVjc1ZqcDdJUjloNGdHM3FmTEwtVTRldkpQQk8wVVdpTHdxb0xfbUh2NEkteHBpeS15V2N5anlVZlh0Yy1WOVZqenBUanZrZGlvaU90dWlOTlJjeXl1d0pyd1JOcE9yYzgxY09hcDlWSnJiSEFRR0FieVVJMURJN2Q4UUN3?oc=5",
+          "published": "2026-12-13"
         },
         {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWF6cmtXZHVxWW93bkVPSTNtekF3Z0hCMF9TTlJoQ2drNjNlY0tEUi1DRmQ4ZWc4dExHTndFV2xEdE1CMm80Q0JOOGVpd2lPV3NnT1VzbDVIYXRDeTN5YW9aQ3V6RlJ0cmxTQkdQM0hIR2xPZ0xQYmFhZmY0SFZVU1lhSlprQ1pmWHo2SE1sWGRWenVxdjQ0QmhFR0x1QlRWVDNpLVVha0pzRFBlN1RmX09B0gG3AUFVX3lxTFBseTFwN2l3Q0hIbFJaLWM4SmZwWFpmQmdiZUJERG82Wm9jU3dpMl9oX1hWV2VwMzF6eWIyMEU2U3FMeWEzMnhVU3VXT2ZvNVJIN0VORFpUa0xlNHdaRGxqZ1R0ZkpuTUhBRUh5a1NxbFJ4Yy1oeGZSa0VwU1BRcXBPVlVyUXNTM1R0QWhrR2QxSUhOVE9RcVRlMmNSOFRuZGxkWnBNT2RKcURGTF9xX1hoSW15NVBtQQ?oc=5",
+          "source": "Axios",
+          "domain": "www.axios.com",
+          "title": "Scoop: Iran rejects U.S. offer of humanitarian aid amid health crisis - Axios",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wWkJSbFlBc21Dd2FUa2tIbDJZUE9mLWUzVXhuNC1MUVEza0JkVlBDai1LcmctaFFmR0VlQTFMcFB2b29iV25WU3ozSWJudmhQU1VmMjJmaDZ5andwMnNFS2pld0QtSGVZTVZTOEV1VXdZM2M?oc=5",
+          "published": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "text": "米国は船主にホルムズ通航の増加を促すが、攻撃は続き通航は低迷している。",
+      "items": [
+        10,
+        28
+      ],
+      "sources": [
+        {
+          "source": "International Business Times Australia",
+          "domain": "www.ibtimes.com.au",
+          "title": "Strait Of Hormuz Crisis: US Urges Shipowners To Send More Tankers As Attacks Rise And Traffic Stays Depressed - International Business Times Australia",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmdJeXdXek5EckZtdDlSemlhRUl1SjRuMGM0Z3o1MlJWNFR3WWlKdExMSDJXRGlvUTlxSWZqNU41U0lXSGhGYU1iT1VsUUxya2xlbkZVTFgyNXgtRzZTdXEydFJHYVR3ZTVWZFk0dXJhUHdjbDRQQ2txWE44QUNPd0I3Zw?oc=5",
+          "published": "2026-12-13"
+        },
+        {
+          "source": "Marine Insight",
+          "domain": "www.marineinsight.com",
+          "title": "US Urges More Ships Through Strait Of Hormuz After 4,500 Crossed Under Its Protection - Marine Insight",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUHVLWF9IMzZmRnQ2SkQxc1ltRlJJMTVfMTNTMzNQRWlacmd0bGFOMFBoWHlaeHBDRS1kbHBlQUpEN1hjcGxxUnBya3VHc0Q1QmRWdkR3Yjc3UllVX0xWcXFUeEc0WnRIYTJ6cnFyNkFPLWliVTIza1FqNFY2M0lZSGpmTERlUkRqNDZySGQ0WVd4UjJxSXZ2Zm4yZzhJc0NReU1aZnRmV3FIWm8?oc=5",
           "published": "2026-12-11"
         }
       ]
     },
     {
-      "text": "米国は海運各社に海峡を通るタンカーを増やすよう求めている。",
+      "text": "UKMTOは海峡の通航が戦前比80%減だと報告した。",
       "items": [
-        7,
-        22,
-        26
+        24
       ],
       "sources": [
         {
-          "source": "Bloomberg",
-          "domain": "www.bloomberg.com",
-          "title": "US Wants More Oil Tankers Going Through Hormuz, Energy Boss Says - Bloomberg",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObEt4N3lBU2FSMnNsdF9Xc29nZnR5eGxMUzF2ckdnd3Q2S2E1M2d3Tkt5X3A4SkxGbHFSNkYxMjVvREMxbDRaWUJSa01fcUU2QWVJcVFtcERudkZRYzBuZm1GQUcxQml0dkxPMnM1WU94VjM0V0UxbnhNWHhQMnM2RDFLQ25Yc2xSZU1NNDdLTVlmcFZTWXN6M1cydmNzdy1IYmpXYmRHWjU1ZnI4R1FwNkw1LUw?oc=5",
-          "published": "2026-12-12"
-        },
-        {
-          "source": "The Media Line",
-          "domain": "themedialine.org",
-          "title": "US Presses Shipping Companies To Increase Oil Traffic Through Strait of Hormuz - The Media Line",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3hDUjlqeTNrcnhzV2x5akVPMFpQRTcybDRhNlBNRGpzY2ZtZTBlbFRta0JEM0gtc3huR29UcDRwbnBoT2c1Z2Z1RmVnT1ROY1lROWlYbnlGOEFrOEt6WlAxU09TNkdwaXdBYTJoQXg4bUNpTzZxS0U3WTZRUnJXeEJyVl9rcnZFWEx0T1FZZFBsLVhicV9RZFZEWFdGTHZkYjBkeG1OdmY5VTMtQUZVaEVvV0w?oc=5",
-          "published": "2026-12-10"
-        },
-        {
-          "source": "The Insight International",
-          "domain": "theinsightinternational.com",
-          "title": "US urges shipowners to send more tankers through Hormuz despite attacks - The Insight International",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY2Y4UV9SYUNNd2UyYkhoYlRVWEpCRWpRU2FIaDhla0FKUVAtRkhmTjJPWXMwNzFzTTFpOGF2SXFTbVhoYkFMQ1AtalpMQTlXSkpBS2FyYTl4QThMbWt5TTE5bkFWUTU2TEI0cm5OaUJaSTROeGRpQUZMS1dHWjRjTksyYzNJZjF5dzd4OGpMSEFpanhLcF9FeTI0Z2VJaWNCWkh6UXNNRmd1N1ZjZTdNN0N2TDk5Mkw4UXdV?oc=5",
-          "published": "2026-12-10"
-        }
-      ]
-    },
-    {
-      "text": "イラクは米イラン首脳との協議に向けた外交構想を提案した。",
-      "items": [
-        33,
-        35
-      ],
-      "sources": [
-        {
-          "source": "A News",
-          "domain": "www.anews.com.tr",
-          "title": "Iraq proposes regional diplomatic initiative for talks with Iranian, US leaders - A News",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGtkMllRdWxKNl9OQnF2a3NHbTVNT1U0SXVXRjI3YUVfdXpLWWtob2xOWkdkc0xTODdfMGsyVGVYNHo2aWR4NEJCM1g0dnA3ejhPT2pkTjYyakd3S2lLT1ZTRFB5M3VZSHRuM25pSWNjd2tWZ0RLTnlmRWdvM2tvSkxxVFFXSkRSbm0xX0YydU9ZZkpHem1RV1ROUUU2dktEN0pNUDNkbUtFc1hNRk4zRVJ6LUR2LWJIYVIwbVBmempSak1E?oc=5",
-          "published": "2026-12-09"
-        },
-        {
-          "source": "TRT World",
-          "domain": "www.trtworld.com",
-          "title": "Iraq proposes diplomatic initiative for talks with Iran, US to undo status quo - TRT World",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KVkt2SzZkVXB4U21la3dTMjdBMUc3czRmcUVvSGxrQWtnZWVIajdPNVZEalBoTHZZbExrQzZVbTBQajRBd3E4ZWx0a0ZpdGhVcGZ2TEpzWkk?oc=5",
-          "published": "2026-12-09"
+          "source": "Anadolu Ajansı",
+          "domain": "aa.com.tr",
+          "title": "Strait of Hormuz shipping traffic down 80% from pre-war levels: UK maritime agency - Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ2s1cUgweWFYNV9Lczh0MmNSSzQ3c0QzODJzVFJMWFlTVzR1MXhiZGc4WXlzc0RjUEMybDRtc01EOVJJYWxvbTA5bmRIUHJzam1nYjl4dUxtaldzLWhQTUxmeGZjWkFoUjZQbTRQUlNuQzFUeTZjWDgyTUVVNkZlNDRLR2tvOWpOeXd6RXhINVkzdFoyRjlNclRVZmxlWTdpVTdBUnNKWlprWHBVYTNjY0ZHVnY5OVFtX0dfcVFtaVBoRld3OVRR?oc=5",
+          "published": "2026-12-11"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "イランはイスラエルに寄港した船のホルムズ通航を2年間禁じると表明した。米国は海運各社に海峡を通るタンカーを増やすよう求めている。イラクは米イラン首脳との協議に向けた外交構想を提案した。"
+  "last_manual_note": "イランは米国の人道支援の申し出を拒否した。米国は船主にホルムズ通航の増加を促すが、攻撃は続き通航は低迷している。UKMTOは海峡の通航が戦前比80%減だと報告した。"
 }
