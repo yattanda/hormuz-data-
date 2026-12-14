@@ -10,7 +10,7 @@ on:
         type: boolean
         default: false
       feeds:
-        description: '入力の情報元の版（空なら本番の版 v2。試し実行で別の版を確かめるときに v1 など）'
+        description: '入力の情報元の版（空なら本番の版 v3。試し実行で別の版を確かめるときに v2 など）'
         type: string
         default: ''
 
@@ -72,13 +72,14 @@ jobs:
       # いないかを2週間ほど見る（2026-12-04 運営者）。
       # v2 が重い記事を落としていたので、各検索の中を関連度の順で取る v3 も影に足し、v2 と並べる
       # （2026-12-05 運営者「v3 として影で並べる」）。版ごとに shadow/<版>/ に分けて残す。
+      # 本番を v3 にしたので、影は前の版 v2 だけにし、2週間ほど並べて見る（2026-12-14）。
       # 本番（cron-job.org からの起動）の回だけ動く。失敗しても本番には影響しない。比べ終えたら版を外す
       - name: Shadow run (other feeds)
         if: github.event_name == 'workflow_dispatch' && inputs.dry_run != true
         continue-on-error: true
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          SHADOW_FEEDS: v1 v3
+          SHADOW_FEEDS: v2
         run: |
           for v in $SHADOW_FEEDS; do
             d="$RUNNER_TEMP/shadow/$v"
