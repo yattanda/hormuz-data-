@@ -1,43 +1,43 @@
 {
-  "updated_at": "2026-12-13T09:32:01+09:00",
+  "updated_at": "2026-12-14T09:32:06+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 28,
+    "age_days": 29,
     "stale_after_days": 30,
     "stale": false,
     "timeline_updated": "2026-12-11",
-    "timeline_age_days": 2,
+    "timeline_age_days": 3,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
     "note": "この推計に与えた前提の基準日。data/context.json で管理している。"
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-13"
+    "judgment_date": "2027-03-14"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 18,
-    "B_partial_blockade_pct": 50,
-    "C_full_blockade_pct": 17,
-    "D_escalation_pct": 15
+    "A_diplomacy_pct": 22,
+    "B_partial_blockade_pct": 45,
+    "C_full_blockade_pct": 13,
+    "D_escalation_pct": 20
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      15,
-      18
+      22,
+      25
     ],
     "B_partial_blockade_pct": [
-      47,
-      55
+      42,
+      47
     ],
     "C_full_blockade_pct": [
-      15,
-      20
+      13,
+      17
     ],
     "D_escalation_pct": [
       15,
@@ -48,75 +48,83 @@
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "イランは米国の人道支援の申し出を拒否した。",
+      "text": "IRGCはタンカー5隻が機雷に触れたと主張し、米中央軍は否定した。",
       "items": [
         1,
-        8,
-        18
+        12
       ],
       "sources": [
         {
-          "source": "NHKニュース",
-          "domain": "www3.nhk.or.jp",
-          "title": "Iran reportedly rejects US offer of humanitarian aid - NHKニュース",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xdnhtRE5vWjg3TFlOT19FNVoxdWF4dUk4OHZFN290Z0d6Tk1UWEdCX2czTlpVZDloTUJRczZsS1RyS1pQbFpHLWgwdGxEYnVfT3llbDBkN2hQcnZudnI4cWxKTQ?oc=5",
-          "published": "2026-12-13"
+          "source": "investingLive",
+          "domain": "investinglive.com",
+          "title": "Iran claims five tankers hit Hormuz mines, US denies it: two stories for oil traders - investingLive",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNckVBWnlRdmhWb0xEQ3Q3ekw1c0ZoQU0yTTl6WXJ5dUVQdXl3Y3k3Q19uLTROMkNGU0JkeUJFUlByNXVZSVVlTlpuSFl0d05kQ3dyQ3Nrb1p6ZDZmZEpQYXJsVkszNHQ2dUZ4aHBDOVZkS3pwcmFsSTh0dHlOSlRpdVJYOVVFREduYjRyUlllOVBSR3FoV3RsV3pmcm84Y28wMUI1M19qcEdGVEs4VDQzbWtNa1FYeWZ0RkFtVEVB?oc=5",
+          "published": "2026-12-14"
         },
         {
-          "source": "New York Post",
-          "domain": "nypost.com",
-          "title": "Iran calls Trump’s reported $300M medical aid offer a ‘shameful lie’ as flu outbreak rages - New York Post",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRm9FbURnSExkUFhZU1hmQkpod2pUcE1UWE90dUN2T2h0TEU5OU11Zk1kYTVBRmxSLUNqTGJqRzhySWV2NjZxSjF0TWVjc1ZqcDdJUjloNGdHM3FmTEwtVTRldkpQQk8wVVdpTHdxb0xfbUh2NEkteHBpeS15V2N5anlVZlh0Yy1WOVZqenBUanZrZGlvaU90dWlOTlJjeXl1d0pyd1JOcE9yYzgxY09hcDlWSnJiSEFRR0FieVVJMURJN2Q4UUN3?oc=5",
+          "source": "CNBC",
+          "domain": "www.cnbc.com",
+          "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?oc=5",
           "published": "2026-12-13"
-        },
+        }
+      ]
+    },
+    {
+      "text": "UKMTOによると海峡の通航は戦前比約80%減で、イランはイスラエル寄港船の通航を禁じた。",
+      "items": [
+        26,
+        34,
+        40
+      ],
+      "sources": [
         {
-          "source": "Axios",
-          "domain": "www.axios.com",
-          "title": "Scoop: Iran rejects U.S. offer of humanitarian aid amid health crisis - Axios",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wWkJSbFlBc21Dd2FUa2tIbDJZUE9mLWUzVXhuNC1MUVEza0JkVlBDai1LcmctaFFmR0VlQTFMcFB2b29iV25WU3ozSWJudmhQU1VmMjJmaDZ5andwMnNFS2pld0QtSGVZTVZTOEV1VXdZM2M?oc=5",
+          "source": "Türkiye Today",
+          "domain": "www.turkiyetoday.com",
+          "title": "Strait of Hormuz traffic plunges 80% as Iran bans Israel-linked ships - Türkiye Today",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQandEbXVtVk12SUI5ZEdZUHpZUUpHaE5UZmVJTFpxZW9fNUNieUQ4dzc3bXFoWTlUSTl1VTNOODRxOHg3Qm56bWlQMlplaC1rSjVmcjRfSGFHMWJhd1pET05NQ0JadUdJSDg1Smw3OEE1Vk9saEpQTmpqdk51dEFDTXQyNG9CdU1fbEg5ZzUyc3VFSjFfdlh5MzNiNmxJangtTEFWeEtZSjd0LWNQQ3pXZF9B?oc=5",
           "published": "2026-12-12"
-        }
-      ]
-    },
-    {
-      "text": "米国は船主にホルムズ通航の増加を促すが、攻撃は続き通航は低迷している。",
-      "items": [
-        10,
-        28
-      ],
-      "sources": [
-        {
-          "source": "International Business Times Australia",
-          "domain": "www.ibtimes.com.au",
-          "title": "Strait Of Hormuz Crisis: US Urges Shipowners To Send More Tankers As Attacks Rise And Traffic Stays Depressed - International Business Times Australia",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmdJeXdXek5EckZtdDlSemlhRUl1SjRuMGM0Z3o1MlJWNFR3WWlKdExMSDJXRGlvUTlxSWZqNU41U0lXSGhGYU1iT1VsUUxya2xlbkZVTFgyNXgtRzZTdXEydFJHYVR3ZTVWZFk0dXJhUHdjbDRQQ2txWE44QUNPd0I3Zw?oc=5",
-          "published": "2026-12-13"
         },
-        {
-          "source": "Marine Insight",
-          "domain": "www.marineinsight.com",
-          "title": "US Urges More Ships Through Strait Of Hormuz After 4,500 Crossed Under Its Protection - Marine Insight",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUHVLWF9IMzZmRnQ2SkQxc1ltRlJJMTVfMTNTMzNQRWlacmd0bGFOMFBoWHlaeHBDRS1kbHBlQUpEN1hjcGxxUnBya3VHc0Q1QmRWdkR3Yjc3UllVX0xWcXFUeEc0WnRIYTJ6cnFyNkFPLWliVTIza1FqNFY2M0lZSGpmTERlUkRqNDZySGQ0WVd4UjJxSXZ2Zm4yZzhJc0NReU1aZnRmV3FIWm8?oc=5",
-          "published": "2026-12-11"
-        }
-      ]
-    },
-    {
-      "text": "UKMTOは海峡の通航が戦前比80%減だと報告した。",
-      "items": [
-        24
-      ],
-      "sources": [
         {
           "source": "Anadolu Ajansı",
           "domain": "aa.com.tr",
           "title": "Strait of Hormuz shipping traffic down 80% from pre-war levels: UK maritime agency - Anadolu Ajansı",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ2s1cUgweWFYNV9Lczh0MmNSSzQ3c0QzODJzVFJMWFlTVzR1MXhiZGc4WXlzc0RjUEMybDRtc01EOVJJYWxvbTA5bmRIUHJzam1nYjl4dUxtaldzLWhQTUxmeGZjWkFoUjZQbTRQUlNuQzFUeTZjWDgyTUVVNkZlNDRLR2tvOWpOeXd6RXhINVkzdFoyRjlNclRVZmxlWTdpVTdBUnNKWlprWHBVYTNjY0ZHVnY5OVFtX0dfcVFtaVBoRld3OVRR?oc=5",
           "published": "2026-12-11"
+        },
+        {
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know - Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWF6cmtXZHVxWW93bkVPSTNtekF3Z0hCMF9TTlJoQ2drNjNlY0tEUi1DRmQ4ZWc4dExHTndFV2xEdE1CMm80Q0JOOGVpd2lPV3NnT1VzbDVIYXRDeTN5YW9aQ3V6RlJ0cmxTQkdQM0hIR2xPZ0xQYmFhZmY0SFZVU1lhSlprQ1pmWHo2SE1sWGRWenVxdjQ0QmhFR0x1QlRWVDNpLVVha0pzRFBlN1RmX09B0gG3AUFVX3lxTFBseTFwN2l3Q0hIbFJaLWM4SmZwWFpmQmdiZUJERG82Wm9jU3dpMl9oX1hWV2VwMzF6eWIyMEU2U3FMeWEzMnhVU3VXT2ZvNVJIN0VORFpUa0xlNHdaRGxqZ1R0ZkpuTUhBRUh5a1NxbFJ4Yy1oeGZSa0VwU1BRcXBPVlVyUXNTM1R0QWhrR2QxSUhOVE9RcVRlMmNSOFRuZGxkWnBNT2RKcURGTF9xX1hoSW15NVBtQQ?oc=5",
+          "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "text": "和平期待で原油価格は下落している。",
+      "items": [
+        30,
+        36
+      ],
+      "sources": [
+        {
+          "source": "New York Times",
+          "domain": "rss.nytimes.com",
+          "title": "Oil Prices Drop to Lowest Level in Months",
+          "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
+          "published": "2026-12-12"
+        },
+        {
+          "source": "BBC",
+          "domain": "www.bbc.com",
+          "title": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
+          "published": "2026-12-11"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "イランは米国の人道支援の申し出を拒否した。米国は船主にホルムズ通航の増加を促すが、攻撃は続き通航は低迷している。UKMTOは海峡の通航が戦前比80%減だと報告した。"
+  "last_manual_note": "IRGCはタンカー5隻が機雷に触れたと主張し、米中央軍は否定した。UKMTOによると海峡の通航は戦前比約80%減で、イランはイスラエル寄港船の通航を禁じた。和平期待で原油価格は下落している。"
 }
