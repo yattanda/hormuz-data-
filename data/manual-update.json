@@ -1,66 +1,73 @@
 {
-  "updated_at": "2026-12-14T09:32:06+09:00",
+  "updated_at": "2026-12-15T09:31:54+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 29,
+    "age_days": 30,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-11",
-    "timeline_age_days": 3,
+    "timeline_updated": "2026-12-14",
+    "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
     "note": "この推計に与えた前提の基準日。data/context.json で管理している。"
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-14"
+    "judgment_date": "2027-03-15"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 22,
-    "B_partial_blockade_pct": 45,
-    "C_full_blockade_pct": 13,
-    "D_escalation_pct": 20
+    "A_diplomacy_pct": 20,
+    "B_partial_blockade_pct": 44,
+    "C_full_blockade_pct": 10,
+    "D_escalation_pct": 26
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      22,
+      20,
       25
     ],
     "B_partial_blockade_pct": [
-      42,
+      37,
       47
     ],
     "C_full_blockade_pct": [
-      13,
-      17
+      10,
+      13
     ],
     "D_escalation_pct": [
-      15,
-      20
+      20,
+      28
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "IRGCはタンカー5隻が機雷に触れたと主張し、米中央軍は否定した。",
+      "text": "イランは米海上封鎖の突破を狙う命令を出したと最高安全保障当局者が述べた。",
       "items": [
-        1,
-        12
+        8
       ],
       "sources": [
         {
-          "source": "investingLive",
-          "domain": "investinglive.com",
-          "title": "Iran claims five tankers hit Hormuz mines, US denies it: two stories for oil traders - investingLive",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNckVBWnlRdmhWb0xEQ3Q3ekw1c0ZoQU0yTTl6WXJ5dUVQdXl3Y3k3Q19uLTROMkNGU0JkeUJFUlByNXVZSVVlTlpuSFl0d05kQ3dyQ3Nrb1p6ZDZmZEpQYXJsVkszNHQ2dUZ4aHBDOVZkS3pwcmFsSTh0dHlOSlRpdVJYOVVFREduYjRyUlllOVBSR3FoV3RsV3pmcm84Y28wMUI1M19qcEdGVEs4VDQzbWtNa1FYeWZ0RkFtVEVB?oc=5",
-          "published": "2026-12-14"
-        },
+          "source": "Reuters",
+          "domain": "www.reuters.com",
+          "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm9BWEJoNEhTQncxWWlHMVFXSjVobWphMzRIbkZ1YnptWHpuM0VqQ1BFaDAtQUFnWllzRTdDdmlFUEwtSWhfM2JheVhSMmRDNG9HYnZQTHZVUlFDLVg0NWQwQ2hTam9kQnVyMXlvRFF6S1pGbWdzREllZFR2Y3AwS3g4YjNhNWY3QUtLUEZ1SkszLUo5dE5wTWpsYnlnVm81TVBSXy1uMnlrOWxWM29RaUhJSWRfVHRnWVk2WEIzXzVKcU5mNTZyRDVEM1A?oc=5",
+          "published": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "text": "イランはタンカー5隻が機雷に触れたと主張し、米国は否定した。",
+      "items": [
+        27
+      ],
+      "sources": [
         {
           "source": "CNBC",
           "domain": "www.cnbc.com",
@@ -71,60 +78,21 @@
       ]
     },
     {
-      "text": "UKMTOによると海峡の通航は戦前比約80%減で、イランはイスラエル寄港船の通航を禁じた。",
+      "text": "仲介者は米イラン協議を前に緊張緩和の窓口を設けた。",
       "items": [
-        26,
-        34,
-        40
+        16
       ],
       "sources": [
         {
-          "source": "Türkiye Today",
-          "domain": "www.turkiyetoday.com",
-          "title": "Strait of Hormuz traffic plunges 80% as Iran bans Israel-linked ships - Türkiye Today",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQandEbXVtVk12SUI5ZEdZUHpZUUpHaE5UZmVJTFpxZW9fNUNieUQ4dzc3bXFoWTlUSTl1VTNOODRxOHg3Qm56bWlQMlplaC1rSjVmcjRfSGFHMWJhd1pET05NQ0JadUdJSDg1Smw3OEE1Vk9saEpQTmpqdk51dEFDTXQyNG9CdU1fbEg5ZzUyc3VFSjFfdlh5MzNiNmxJangtTEFWeEtZSjd0LWNQQ3pXZF9B?oc=5",
-          "published": "2026-12-12"
-        },
-        {
-          "source": "Anadolu Ajansı",
-          "domain": "aa.com.tr",
-          "title": "Strait of Hormuz shipping traffic down 80% from pre-war levels: UK maritime agency - Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ2s1cUgweWFYNV9Lczh0MmNSSzQ3c0QzODJzVFJMWFlTVzR1MXhiZGc4WXlzc0RjUEMybDRtc01EOVJJYWxvbTA5bmRIUHJzam1nYjl4dUxtaldzLWhQTUxmeGZjWkFoUjZQbTRQUlNuQzFUeTZjWDgyTUVVNkZlNDRLR2tvOWpOeXd6RXhINVkzdFoyRjlNclRVZmxlWTdpVTdBUnNKWlprWHBVYTNjY0ZHVnY5OVFtX0dfcVFtaVBoRld3OVRR?oc=5",
-          "published": "2026-12-11"
-        },
-        {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWF6cmtXZHVxWW93bkVPSTNtekF3Z0hCMF9TTlJoQ2drNjNlY0tEUi1DRmQ4ZWc4dExHTndFV2xEdE1CMm80Q0JOOGVpd2lPV3NnT1VzbDVIYXRDeTN5YW9aQ3V6RlJ0cmxTQkdQM0hIR2xPZ0xQYmFhZmY0SFZVU1lhSlprQ1pmWHo2SE1sWGRWenVxdjQ0QmhFR0x1QlRWVDNpLVVha0pzRFBlN1RmX09B0gG3AUFVX3lxTFBseTFwN2l3Q0hIbFJaLWM4SmZwWFpmQmdiZUJERG82Wm9jU3dpMl9oX1hWV2VwMzF6eWIyMEU2U3FMeWEzMnhVU3VXT2ZvNVJIN0VORFpUa0xlNHdaRGxqZ1R0ZkpuTUhBRUh5a1NxbFJ4Yy1oeGZSa0VwU1BRcXBPVlVyUXNTM1R0QWhrR2QxSUhOVE9RcVRlMmNSOFRuZGxkWnBNT2RKcURGTF9xX1hoSW15NVBtQQ?oc=5",
-          "published": "2026-12-11"
-        }
-      ]
-    },
-    {
-      "text": "和平期待で原油価格は下落している。",
-      "items": [
-        30,
-        36
-      ],
-      "sources": [
-        {
-          "source": "New York Times",
-          "domain": "rss.nytimes.com",
-          "title": "Oil Prices Drop to Lowest Level in Months",
-          "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
-          "published": "2026-12-12"
-        },
-        {
-          "source": "BBC",
-          "domain": "www.bbc.com",
-          "title": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
-          "published": "2026-12-11"
+          "source": "EnergyNow.com",
+          "domain": "energynow.com",
+          "title": "Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says - EnergyNow.com",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW9XY1RIS0dyRHREWmRIQThiVmp4RklrTmJlOXhoMHVPcFhMOUNqVzBWY2NqY24xVjh0TTM0YmZDZXJzNDF1WHFkTTdEZHlzTzVuWlRGUHNRNG4zY3NZcnMwQkQ2MlRQMFhCLUY0eG9UVl9VQ245d3d0LVZGMmFzb29mVWJnU3dCREF6azlmbi1IaldNVHZqTFBXWTRrd2hIbUtfTktORE4?oc=5",
+          "published": "2026-12-14"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "IRGCはタンカー5隻が機雷に触れたと主張し、米中央軍は否定した。UKMTOによると海峡の通航は戦前比約80%減で、イランはイスラエル寄港船の通航を禁じた。和平期待で原油価格は下落している。"
+  "last_manual_note": "イランは米海上封鎖の突破を狙う命令を出したと最高安全保障当局者が述べた。イランはタンカー5隻が機雷に触れたと主張し、米国は否定した。仲介者は米イラン協議を前に緊張緩和の窓口を設けた。"
 }
