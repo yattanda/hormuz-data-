@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T09:32:30+09:00",
+  "updated_at": "2026-12-17T09:31:56+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 31,
+    "age_days": 32,
     "stale_after_days": 30,
     "stale": true,
-    "timeline_updated": "2026-12-15",
+    "timeline_updated": "2026-12-16",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,108 +15,77 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-16"
+    "judgment_date": "2027-03-17"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 15,
-    "B_partial_blockade_pct": 49,
-    "C_full_blockade_pct": 15,
-    "D_escalation_pct": 21
+    "A_diplomacy_pct": 14,
+    "B_partial_blockade_pct": 42,
+    "C_full_blockade_pct": 14,
+    "D_escalation_pct": 30
   },
   "scenario_range": {
     "A_diplomacy_pct": [
       14,
-      15
+      14
     ],
     "B_partial_blockade_pct": [
-      48,
-      50
+      40,
+      46
     ],
     "C_full_blockade_pct": [
-      13,
-      15
+      10,
+      16
     ],
     "D_escalation_pct": [
-      20,
-      22
+      26,
+      30
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "イランは米国の海上封鎖を打破すると表明し、ホルムズ海峡では船舶への攻撃が続いている。",
-      "items": [
-        2,
-        33,
-        38
-      ],
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-          "published": "2026-12-16"
-        },
-        {
-          "source": "Seatrade Maritime News",
-          "domain": "www.seatrade-maritime.com",
-          "title": "Two confirmed attacks in Hormuz as US and Iran trade counter claims - Seatrade Maritime News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZDVTb2I4M3lhek5rZDN1UEFndVFtRVFLcFFmWTZubmFESk5tYnNKcTVfMWQxc2l5ZTYwM2Z6M0RjTXNVNUxZa2QtMlVhdlZGMlVFTlNrYTZoRFExbmMzaDlUU0xZUzFvTnZ2a2trLTViRnNLUmpRMl9nbGJtOGxaRzEyeV9lV1dfUDJ4dG9Ub3N3aHlQUk5QQk1Jc0dNNHk3XzdsYll0U05HM3BMUWVN?oc=5",
-          "published": "2026-12-14"
-        },
-        {
-          "source": "Al-Monitor",
-          "domain": "www.al-monitor.com",
-          "title": "Iran vows to break US naval blockade as at least 4 ships attacked in Hormuz - Al-Monitor",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmwyclZoSTlZRkxyay1HMTVGSDZtRS1VaFhibEJ3eFVmME51NHR0ODFPN3JXZUdEUTkzUldZTU5rU1NaOG1rOGp3WFY1OEFiM0RlNk1FZjN2ZG5PNmdhbEpPYUlXSVZZMGJZZ1VHWnpOcUxTWENoazlCNHU1WHA5SWdZMDgwUDFKU0NPSi00U1h0V19MUkI4bjU3WnZvWl9ZMWtqeW5tUnZDMmhZ?oc=5",
-          "published": "2026-12-13"
-        }
-      ]
-    },
-    {
-      "text": "仲介者は米イラン協議を前に緊張緩和の窓口を設けたと伝えられる。",
-      "items": [
-        31
-      ],
-      "sources": [
-        {
-          "source": "EnergyNow.com",
-          "domain": "energynow.com",
-          "title": "Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says - EnergyNow.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW9XY1RIS0dyRHREWmRIQThiVmp4RklrTmJlOXhoMHVPcFhMOUNqVzBWY2NqY24xVjh0TTM0YmZDZXJzNDF1WHFkTTdEZHlzTzVuWlRGUHNRNG4zY3NZcnMwQkQ2MlRQMFhCLUY0eG9UVl9VQ245d3d0LVZGMmFzb29mVWJnU3dCREF6azlmbi1IaldNVHZqTFBXWTRrd2hIbUtfTktORE4?oc=5",
-          "published": "2026-12-14"
-        }
-      ]
-    },
-    {
-      "text": "原油価格は4カ月ぶりの安値圏にある。",
+      "text": "イランは米軍の海上封鎖を破るための命令を出し、IRGCはホルムズ海峡でタンカー4隻が爆発したと報じた。",
       "items": [
         4,
-        28
+        36
       ],
       "sources": [
         {
-          "source": "Bloomberg",
-          "domain": "www.bloomberg.com",
-          "title": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient - Bloomberg",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEhRSC1RZDI4a3lkSVNPa0JOZXRSdTIyZ0N0bjIyNXFTb1UzNU5PdmNPMmRGdmpycGxibDlObWs4SDlHYWR0WU1iblFKNldlWHJlYlVwYnl2OVBBU0lUaHVqSGVFMUlEMmdlYUhjbEYzYU5FVGRlQnJxRUNoUjZRWldFNFhMckhfcUEzcFpUYm1UTXhvRHdwWS1vSG1Ndw?oc=5",
-          "published": "2026-12-16"
+          "source": "Newsquawk",
+          "domain": "www.newsquawk.com",
+          "title": "IRGC reports explosions on four oil tankers in Strait of Hormuz as it begins a new phase in the management of maritime traffic in the key waterway, according to Press TV - Newsquawk",
+          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYjVnOU1wWGprQXUtR0tXY1JleGhyOXJQb095bGxEWUVoNFhiX2YtN3MzeFpQUEQ2b2c5dmsyLTJxRzRCYTk4UE1ZUFRwemxLclY2aWZQZUFzU2E0aGh6a1ZqWTNudlRIdi1VYXpVak10SE9tdmhhUk9wYzNHbHBhS0F6R01xYjNMUnR5NkVfc3JNeWs0aU1sZ2xVMG1VWDZuZkFSTHUweldRYkpIT3g1amhEVllONzBMeXllX2RxYUt6c3hZN242Q1l4TXpScGM0aDcyQnM5Zng2R0VRdkVFNjJuZVRUYUVUWnZDV2JfbXBRVGg1TVppYTVZdWJZdlYtYS1MdXFHcGhqMDFya2lFWVBmbGxxV3pES05OZ3V6UE9lcnp2ZjZqenp1MFg?oc=5",
+          "published": "2026-12-17"
         },
         {
           "source": "Reuters",
           "domain": "www.reuters.com",
-          "title": "Oil steady, near 4-month lows on forecasts of oil surplus - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+          "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm9BWEJoNEhTQncxWWlHMVFXSjVobWphMzRIbkZ1YnptWHpuM0VqQ1BFaDAtQUFnWllzRTdDdmlFUEwtSWhfM2JheVhSMmRDNG9HYnZQTHZVUlFDLVg0NWQwQ2hTam9kQnVyMXlvRFF6S1pGbWdzREllZFR2Y3AwS3g4YjNhNWY3QUtLUEZ1SkszLUo5dE5wTWpsYnlnVm81TVBSXy1uMnlrOWxWM29RaUhJSWRfVHRnWVk2WEIzXzVKcU5mNTZyRDVEM1A?oc=5",
           "published": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "text": "米イランは21時間の協議でも和平合意に至らなかった。",
+      "items": [
+        39
+      ],
+      "sources": [
+        {
+          "source": "The New York Times",
+          "domain": "www.nytimes.com",
+          "title": "U.S. And Iran Fail to Agree on Peace Deal After 21 Hours of Talks, Vance Says - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMW1lcTdTd0t4UXdWc1NqQ09Rb3VQRjUxejRkN1FMNV9Eb0JXbGxjaVpMRmJGOE4wUWZQQW4xR1RUZ1JOOWVPdmNNOTJqaWdfYUZZZWtYSjRqU2JsaWhjb3ZJbDJOSG9samNsa3JZV2M2dHJMSWR1U005a2Jmam5seQ?oc=5",
+          "published": "2026-12-14"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "イランは米国の海上封鎖を打破すると表明し、ホルムズ海峡では船舶への攻撃が続いている。仲介者は米イラン協議を前に緊張緩和の窓口を設けたと伝えられる。原油価格は4カ月ぶりの安値圏にある。"
+  "last_manual_note": "イランは米軍の海上封鎖を破るための命令を出し、IRGCはホルムズ海峡でタンカー4隻が爆発したと報じた。米イランは21時間の協議でも和平合意に至らなかった。"
 }
