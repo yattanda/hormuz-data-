@@ -17,6 +17,11 @@ Brier スコアは 4つのシナリオについて (確率 − 当たりなら1�
 予測した日の現状の両方に使う。D の「判定日までに」は「その日までの90日（horizon_days）に」と読む。
 
 同じ判定日の記録が複数あるとき（手動で再実行した日など）は、最後の1行を使う。
+
+推計の入力の情報元の版（feeds_version：v1 → v2 は 2026-12-06・v3 は 12-15 から）ごとにも分けて出す。
+版を変えた効果と予測の当たり外れを混ぜないため。版の記録が無い行（2026-11-29 以前）は v1 に数える
+（その頃の入力は v1 の情報元。10-26 に検索を足した前の 10-25 の1行を含む）。
+「前の日のまま」は版をまたいでも、実際に1つ前の日に出した確率と比べる。
 ファイルは書かない。採点が貯まるまでは、確率の精度を表示で主張しない。
 
   python scripts/score_scenarios.py [--log PATH] [--outcomes PATH]
@@ -30,6 +35,7 @@ from datetime import date, datetime, timedelta, timezone
 
 SCENARIO_KEYS = ("A_diplomacy_pct", "B_partial_blockade_pct", "C_full_blockade_pct", "D_escalation_pct")
 UNIFORM = {k: 100 / len(SCENARIO_KEYS) for k in SCENARIO_KEYS}
+UNLABELED_VERSION = "v1"  # feeds_version を記録する前（2026-11-29 以前）の行
 
 
 def load_log(path):
@@ -53,7 +59,8 @@ def load_log(path):
                 continue
             horizon = int(row.get("horizon_days") or 90)
             by_date[judgment] = {"judgment_date": judgment, "forecast_date": judgment - timedelta(days=horizon),
-                                 "at": row.get("at"), "scenario": probs}
+                                 "at": row.get("at"), "scenario": probs,
+                                 "feeds_version": row.get("feeds_version") or UNLABELED_VERSION}
     return [by_date[d] for d in sorted(by_date)]
 
 
@@ -111,6 +118,7 @@ def score(log, outcomes):
         status = outcomes.get(cur["forecast_date"])
         rows.append({
             "judgment_date": cur["judgment_date"].isoformat(),
+            "feeds_version": cur["feeds_version"],
             "outcome": outcome,
             "model": brier(cur["scenario"], outcome),
             "uniform": brier(UNIFORM, outcome),
@@ -145,6 +153,22 @@ def summarize(rows):
     }
 
 
+def summarize_by_version(rows):
+    """版ごとの summarize。版の名前の順（v1, v2, v3 …）に並べる。"""
+    versions = sorted({r["feeds_version"] for r in rows})
+    return [(v, summarize([r for r in rows if r["feeds_version"] == v])) for v in versions]
+
+
+def version_counts(log):
+    """予測の記録の版ごとの日数と判定日の範囲。"""
+    out = {}
+    for row in log:
+        v = out.setdefault(row["feeds_version"], {"n": 0, "first": row["judgment_date"], "last": row["judgment_date"]})
+        v["n"] += 1
+        v["last"] = row["judgment_date"]
+    return sorted(out.items())
+
+
 def fmt_skill(v):
     return f"{v:+.3f}" if v is not None else "—"
 
@@ -153,6 +177,8 @@ def report(log, outcomes, rows, summary):
     lines = ["## シナリオ確率の採点（多クラスの Brier スコア・0 が満点・2 が最悪）", ""]
     lines.append(f"- 予測の記録: {len(log)} 日分（判定日 "
                  + (f"{log[0]['judgment_date']}〜{log[-1]['judgment_date']}" if log else "なし") + "）")
+    lines.append("- 情報元の版ごと: " + ("・".join(f"{v} {c['n']} 日（判定日 {c['first']}〜{c['last']}）"
+                                                for v, c in version_counts(log)) or "なし"))
     lines.append(f"- 当たりの記録: {len(outcomes)} 日分")
     if summary is None:
         lines.append("- 採点できる日がまだありません（最初の判定日は 2027-01-23）")
@@ -173,8 +199,22 @@ def report(log, outcomes, rows, summary):
                      f"（同じ日の Claude {sq['model']:.3f}） | {fmt_skill(summary['skill_vs_status_quo'])} |")
     else:
         lines.append("| 現状のまま（予測した日の当たりに100%） | 予測した日の当たりが未記録 | — |")
+    by_version = summarize_by_version(rows)
+    if by_version:
+        lines += [
+            "",
+            "### 情報元の版ごと（版の記録の無い 2026-11-29 以前は v1）",
+            "",
+            "| 版 | 採点した日 | Claude の推計 | 一様の技能 | 前の日のままの技能 | 現状のままの技能（日数） |",
+            "|---|---|---|---|---|---|",
+        ]
+        for v, s in by_version:
+            lines.append(f"| {v} | {s['n']} | {s['mean']['model']:.3f} | {fmt_skill(s['skill_vs_uniform'])} | "
+                         f"{fmt_skill(s['skill_vs_persistence'])} | {fmt_skill(s['skill_vs_status_quo'])}"
+                         f"（{s['status_quo_n']}） |")
     lines += [
         "",
+        "版ごとの比べは、判定日の時期（＝その間の情勢）も違う。版の差がそのまま情報元の良し悪しとは限らない。",
         "技能が正なら、その相手より当たっている。日々の予測は判定日が1日ずつずれるだけで中身が近く、"
         "互いに独立ではない。日数が少ないうちは差を読み過ぎない。",
     ]
