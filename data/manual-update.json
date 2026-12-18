@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T09:31:56+09:00",
+  "updated_at": "2026-12-18T09:32:23+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 32,
+    "age_days": 33,
     "stale_after_days": 30,
     "stale": true,
-    "timeline_updated": "2026-12-16",
+    "timeline_updated": "2026-12-17",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,67 +15,75 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-17"
+    "judgment_date": "2027-03-18"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
     "A_diplomacy_pct": 14,
-    "B_partial_blockade_pct": 42,
-    "C_full_blockade_pct": 14,
-    "D_escalation_pct": 30
+    "B_partial_blockade_pct": 44,
+    "C_full_blockade_pct": 16,
+    "D_escalation_pct": 26
   },
   "scenario_range": {
     "A_diplomacy_pct": [
       14,
-      14
+      15
     ],
     "B_partial_blockade_pct": [
       40,
-      46
+      44
     ],
     "C_full_blockade_pct": [
-      10,
-      16
+      15,
+      20
     ],
     "D_escalation_pct": [
-      26,
-      30
+      25,
+      27
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "イランは米軍の海上封鎖を破るための命令を出し、IRGCはホルムズ海峡でタンカー4隻が爆発したと報じた。",
+      "text": "イランが24時間で少なくとも8隻の石油タンカーを攻撃し、開戦以来1日で最多となった。",
       "items": [
-        4,
-        36
+        1,
+        9
       ],
       "sources": [
         {
-          "source": "Newsquawk",
-          "domain": "www.newsquawk.com",
-          "title": "IRGC reports explosions on four oil tankers in Strait of Hormuz as it begins a new phase in the management of maritime traffic in the key waterway, according to Press TV - Newsquawk",
-          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYjVnOU1wWGprQXUtR0tXY1JleGhyOXJQb095bGxEWUVoNFhiX2YtN3MzeFpQUEQ2b2c5dmsyLTJxRzRCYTk4UE1ZUFRwemxLclY2aWZQZUFzU2E0aGh6a1ZqWTNudlRIdi1VYXpVak10SE9tdmhhUk9wYzNHbHBhS0F6R01xYjNMUnR5NkVfc3JNeWs0aU1sZ2xVMG1VWDZuZkFSTHUweldRYkpIT3g1amhEVllONzBMeXllX2RxYUt6c3hZN242Q1l4TXpScGM0aDcyQnM5Zng2R0VRdkVFNjJuZVRUYUVUWnZDV2JfbXBRVGg1TVppYTVZdWJZdlYtYS1MdXFHcGhqMDFya2lFWVBmbGxxV3pES05OZ3V6UE9lcnp2ZjZqenp1MFg?oc=5",
-          "published": "2026-12-17"
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+          "published": "2026-12-18"
         },
         {
-          "source": "Reuters",
-          "domain": "www.reuters.com",
-          "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm9BWEJoNEhTQncxWWlHMVFXSjVobWphMzRIbkZ1YnptWHpuM0VqQ1BFaDAtQUFnWllzRTdDdmlFUEwtSWhfM2JheVhSMmRDNG9HYnZQTHZVUlFDLVg0NWQwQ2hTam9kQnVyMXlvRFF6S1pGbWdzREllZFR2Y3AwS3g4YjNhNWY3QUtLUEZ1SkszLUo5dE5wTWpsYnlnVm81TVBSXy1uMnlrOWxWM29RaUhJSWRfVHRnWVk2WEIzXzVKcU5mNTZyRDVEM1A?oc=5",
-          "published": "2026-12-15"
+          "source": "The Times of Israel",
+          "domain": "www.timesofisrael.com",
+          "title": "Iran reportedly hits at least 8 oil tankers across Mideast within 24 hours - The Times of Israel",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWtPdVdEdDMwRG1aZTY5VThTMUEtNGlpb1VwODJDTnFxc2RhVHZDd0hJNV90SlBFcU9qb0ZlaEpyYmNHRWRsX2ZkTUV3WjhIUnFkVDV1MXl5Y1I3UmduNHh0WG9Ld2JEZGVYSU02X2VVcWI1YklJNWRTUDVDSmlXR25Jc25NcHdJS180ZGdCel9KSk9xWGZFZVUwMk5oNjZnWjBHSlVGOGnSAa4BQVVfeXFMTk5kV3VwYzJwQVBIZDB0b1J6TWliNC1ZM2NLTi1ZNC12c1UtV1V6T0tCTHcxMC1QTHlZRW5kU2FvT3F5dnhKR2tyTjR4ZzdKekRBSFF3VXlmOXhyYTBpY2pKNHRRaVdDSkwwa0djLXpGaHo0Y0hyNFFMdEx4WFliY0o3aTdLbXJsblE5UTN0V0hxd0ZBOGEtLXdWM1lOXzFlTzRjRjBHOENpcXdWN2tR?oc=5",
+          "published": "2026-12-18"
         }
       ]
     },
     {
-      "text": "米イランは21時間の協議でも和平合意に至らなかった。",
+      "text": "米イランは21時間協議したが合意に至らず、イランは真剣な交渉は進んでいないとした。",
       "items": [
+        4,
         39
       ],
       "sources": [
+        {
+          "source": "Reuters",
+          "domain": "www.reuters.com",
+          "title": "Iran says no serious negotiation process with US underway - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnBrZ0pFV2ZPbWlYNkxlRklBMkdJc0NaX1JObFo2VVlhUzdUY2Z2cG5jTl82NzhKYW1HaThNV0xXdEpqcVZHTTZtOFJleDRDTGtYaGFDZFhCT0NQbGFIbnFWZDNsaXM1Z2RIeHE1NUdqYUp5eENSTVpTQ294VXFkd1RGOXo5cm9SbUIxeXVWOXpfVERhMGUyNUNHUUZsWkhROGFkbl96UzhoQXJRaExkdA?oc=5",
+          "published": "2026-12-18"
+        },
         {
           "source": "The New York Times",
           "domain": "www.nytimes.com",
@@ -87,5 +95,5 @@
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "イランは米軍の海上封鎖を破るための命令を出し、IRGCはホルムズ海峡でタンカー4隻が爆発したと報じた。米イランは21時間の協議でも和平合意に至らなかった。"
+  "last_manual_note": "イランが24時間で少なくとも8隻の石油タンカーを攻撃し、開戦以来1日で最多となった。米イランは21時間協議したが合意に至らず、イランは真剣な交渉は進んでいないとした。"
 }
