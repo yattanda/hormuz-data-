@@ -1,58 +1,80 @@
 {
-  "updated_at": "2026-12-20T09:32:22+09:00",
+  "updated_at": "2026-12-21T09:32:08+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 35,
+    "age_days": 36,
     "stale_after_days": 30,
     "stale": true,
-    "timeline_updated": "2026-12-17",
-    "timeline_age_days": 3,
+    "timeline_updated": "2026-12-20",
+    "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
     "note": "この推計に与えた前提の基準日。data/context.json で管理している。"
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-20"
+    "judgment_date": "2027-03-21"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
     "A_diplomacy_pct": 12,
-    "B_partial_blockade_pct": 45,
-    "C_full_blockade_pct": 18,
+    "B_partial_blockade_pct": 49,
+    "C_full_blockade_pct": 14,
     "D_escalation_pct": 25
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      12,
-      12
+      10,
+      14
     ],
     "B_partial_blockade_pct": [
-      38,
-      47
+      48,
+      52
     ],
     "C_full_blockade_pct": [
-      16,
-      20
+      12,
+      15
     ],
     "D_escalation_pct": [
-      25,
-      30
+      22,
+      28
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "イランが過去最多の石油タンカー8隻を攻撃し、海峡外の錨泊船にも攻撃を広げている。",
+      "text": "イラン側は12/21、さらにタンカー2隻がホルムズ海峡で機雷に触れ炎上したと主張した。",
       "items": [
-        7,
+        1,
+        3
+      ],
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+          "published": "2026-12-21"
+        },
+        {
+          "source": "DNE Africa",
+          "domain": "africa.dailynewsegypt.com",
+          "title": "Iran says two more tankers hit Hormuz mines as drones hit Iraq ports - DNE Africa",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SRmRTSWJOUHJyOUhWOWtRY3NvNXVzenl2N2RJU0hMMERqYnU1NzFUZmQ2TVpHWmY2ZFE3LWNHbEhJRG5jS0F0c2xkRjZ5Znc4ODJTWFNScnVmRTZxNHBGbGJmbVFzdUJydGYzdlhn?oc=5",
+          "published": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "text": "攻撃は錨泊中の船など海峡の外にも広がっている。",
+      "items": [
         14,
-        30
+        18
       ],
       "sources": [
         {
@@ -68,40 +90,25 @@
           "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
           "published": "2026-12-19"
-        },
-        {
-          "source": "New York Post",
-          "domain": "nypost.com",
-          "title": "Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management' - New York Post",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVHZ6M3NveUlTVm5vVVZMc1JqLS1ZdTdLVzNyeVRDOUpDLXlGWWsxNFdFWjcwQmF1NFU1dDc4OUFaRjVDYnVFRWthUmJWbXgtMU1zNHNUYVV3YURCLU1ORXdNSUJXZEZXek9yLUthRkloejF4eVgwRDljelVKdURGTlF6dnJERVZHZ1QyaXl1MEFWTU1tOWFnMGZPVjBmM3ExTzlXZWJZMW5fRXdDcncwYndSeFJ4Tml2XzFUTmpFd3NNN2JTemZDZzM2cTFESXkx?oc=5",
-          "published": "2026-12-18"
         }
       ]
     },
     {
-      "text": "イランは米国と協議していないとする一方、カタール首相は仲介を続けていると述べた。",
+      "text": "米国とイランはバグダッドで協議を再開した。",
       "items": [
-        23,
-        27
+        5
       ],
       "sources": [
         {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Qatar continuing mediation efforts between US and Iran, prime minister says - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVU51alNMTEM1MUVCQ2doMjZrVFFLeFVXZExzVXpONU0ybW9XQ0ROMXExRnU3bDNUUlNHZFYzZkEyVURGZ1o5aEV4Sl9MVnlfSXFKWmxoT3RRSng3ZS00VGJFekYwTVJpeWcxY19ZUHhRaDNTNk54LXVnVG94S2cwNXpyY182bGVRdmRaOGtRTmFVWlNYbTRQcVphX3paM0MxSHJGakRyWThDNExiSzZCMWlrby14aWPSAbwBQVVfeXFMTXpOUHpRZFJQdmNuN0F6bHZ5T2lIWjctMDdRbnlhVmhjVk1DdTNPNS1hVk5mWmR1dzRMYUJBd0FtYmo0LXpTV01ma0M5UzZIYzN0Z0dNTjNYTXdpdXh4cE5qUE91Mm1Ed280ekxncVhFaWJzM0Rjdl82OGRaNTNXejFidVY4SXRzQkxhU3J5QjNHcG1seHlwWU1abmVkdC1kYmFKZEVnald0VTVnd0NQUDZIblRqTnBLVEppUzk?oc=5",
-          "published": "2026-12-18"
-        },
-        {
-          "source": "The New Arab",
-          "domain": "www.newarab.com",
-          "title": "Iran says no negotiations ongoing with US, attacks Gulf tankers - The New Arab",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa3BwV2swRzJRbmVVZWhLZ3lnX05OREFoTDFfY3htQjhxUVQxVFMwWkR3aE9NMU84NW03QXJ3ejZhbEtYR2plU3k5d1hCaHpqRkhQNzZlQ0wzMDdXZEtzbVU5blg3MmZBNU5YdU5JZGI3WmNOcG1RM2JhTlN2ZlhUYVNiLW5JVjV6aDliY0UzNNIBlAFBVV95cUxQQ0oxczg5dmhfTVZDMl9oV3M4LXNUM1lPemRkWlFDYXZtc3p6Mm56eWxKVFVKWTJxc1RTX1huNk1yV2U1d21uNEJQRTFNVTVCLTVVNXpYWlQ0NmdQWVphMUZtWVBUY0dTNDBDX3BLNUVkdmpoWW92MGt5dW96LUdKYlR0ejhLazU2MmEtSHFKV3hfUXRi?oc=5",
-          "published": "2026-12-18"
+          "source": "The Guardian",
+          "domain": "www.theguardian.com",
+          "title": "US and Iran renew talks in Baghdad - The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjJpOG9uUF95aThKc0R6MVhRVUVqX3pCQzdNUkZ3bFFKXzRicVo0bHNPOVMtR3dLdXdCQlNOQzBBaTdtN05SNmFDQW5QaVFPTlV6Y0syV05sVlQ0QTJkdW5RbDVxcUxfSC1QY0ZoM1V4UlhBTll1ZkxubXZLdmlQdGhhakN6LTBYOWlxNS1R?oc=5",
+          "published": "2026-12-21"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "イランが過去最多の石油タンカー8隻を攻撃し、海峡外の錨泊船にも攻撃を広げている。イランは米国と協議していないとする一方、カタール首相は仲介を続けていると述べた。"
+  "last_manual_note": "イラン側は12/21、さらにタンカー2隻がホルムズ海峡で機雷に触れ炎上したと主張した。攻撃は錨泊中の船など海峡の外にも広がっている。米国とイランはバグダッドで協議を再開した。"
 }
