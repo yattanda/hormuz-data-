@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T09:32:08+09:00",
+  "updated_at": "2026-12-22T09:32:28+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 36,
+    "age_days": 37,
     "stale_after_days": 30,
     "stale": true,
-    "timeline_updated": "2026-12-20",
+    "timeline_updated": "2026-12-21",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,100 +15,84 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-21"
+    "judgment_date": "2027-03-22"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
     "A_diplomacy_pct": 12,
-    "B_partial_blockade_pct": 49,
-    "C_full_blockade_pct": 14,
-    "D_escalation_pct": 25
+    "B_partial_blockade_pct": 67,
+    "C_full_blockade_pct": 5,
+    "D_escalation_pct": 16
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      10,
-      14
+      11,
+      13
     ],
     "B_partial_blockade_pct": [
-      48,
-      52
+      64,
+      67
     ],
     "C_full_blockade_pct": [
-      12,
-      15
+      5,
+      6
     ],
     "D_escalation_pct": [
-      22,
-      28
+      15,
+      19
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "イラン側は12/21、さらにタンカー2隻がホルムズ海峡で機雷に触れ炎上したと主張した。",
+      "text": "ホルムズ海峡の船舶攻撃は週間の最多記録を更新した。",
       "items": [
-        1,
-        3
+        15
+      ],
+      "sources": [
+        {
+          "source": "BBC",
+          "domain": "www.bbc.com",
+          "title": "Strait of Hormuz ship attacks reach new weekly record - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?oc=5",
+          "published": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "text": "IRGCはクウェートの空軍基地を狙ったと主張した。",
+      "items": [
+        1
       ],
       "sources": [
         {
           "source": "Al Jazeera",
           "domain": "www.aljazeera.com",
-          "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-          "published": "2026-12-21"
-        },
-        {
-          "source": "DNE Africa",
-          "domain": "africa.dailynewsegypt.com",
-          "title": "Iran says two more tankers hit Hormuz mines as drones hit Iraq ports - DNE Africa",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SRmRTSWJOUHJyOUhWOWtRY3NvNXVzenl2N2RJU0hMMERqYnU1NzFUZmQ2TVpHWmY2ZFE3LWNHbEhJRG5jS0F0c2xkRjZ5Znc4ODJTWFNScnVmRTZxNHBGbGJmbVFzdUJydGYzdlhn?oc=5",
-          "published": "2026-12-21"
+          "title": "Iran war live: IRGC claims Kuwait attack; three Iranians killed in Iraq",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+          "published": "2026-12-22"
         }
       ]
     },
     {
-      "text": "攻撃は錨泊中の船など海峡の外にも広がっている。",
+      "text": "イランは仲介の継続を認めつつ、米国が外交を妨げていると非難した。",
       "items": [
-        14,
-        18
+        16
       ],
       "sources": [
         {
-          "source": "New York Post",
-          "domain": "nypost.com",
-          "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor - New York Post",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5",
-          "published": "2026-12-20"
-        },
-        {
-          "source": "CNN",
-          "domain": "www.cnn.com",
-          "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
-          "published": "2026-12-19"
-        }
-      ]
-    },
-    {
-      "text": "米国とイランはバグダッドで協議を再開した。",
-      "items": [
-        5
-      ],
-      "sources": [
-        {
-          "source": "The Guardian",
-          "domain": "www.theguardian.com",
-          "title": "US and Iran renew talks in Baghdad - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjJpOG9uUF95aThKc0R6MVhRVUVqX3pCQzdNUkZ3bFFKXzRicVo0bHNPOVMtR3dLdXdCQlNOQzBBaTdtN05SNmFDQW5QaVFPTlV6Y0syV05sVlQ0QTJkdW5RbDVxcUxfSC1QY0ZoM1V4UlhBTll1ZkxubXZLdmlQdGhhakN6LTBYOWlxNS1R?oc=5",
+          "source": "Al Arabiya English",
+          "domain": "english.alarabiya.net",
+          "title": "Iran says mediation efforts continue but accuses US of obstructing diplomacy - Al Arabiya English",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQck4xWFhkd3pUOVpoeGVLMVhHeFV2LVVraVJGRDU1N2lqcVR5bHJwSi1PODdnYzIxWjU2MHhacnZlR29XdXpZSmUzcFBXTlZkYjhjMUVlYTRodVlScTYtWU56a3hDRHp0b3VqZEx1WFN5TW9VY3pNQWdwNThXRmxWR2NQNnVnYzc4UXdKUUhRUDR2XzFlN2tTZVlvdmtEMk9mc1RXUldRQjYxYmZMVEJVNURRanNwT3BlNzFqZVJXZ0d3R01uaVJzZnlLN1FBcDDSAdQBQVVfeXFMUE9UUjd2d214WVVzR3VfZDY3b2NFcGw0R1hrYTRzMC1Sa2dDa3ViRy1sNE1TaW1RT3BPUXYtVkhxV2MyM1hfd2JqVWY1cW9QTnViT2dPUXR2Qmo5QTVrYmEyMTVGM0hhSlBHWUxDRC02d3kwQm9iZXFrTHVIMnhyLUZhanRKM2xtOUpzN0Y4S2dGOGxWemUtT2xRbGw4RjVWNzVLZUtXcGJSaEpseW5kbWRDb21RQkY4ajlLS2FLSVEzUUlCNG9uaHI5dU1hNVJCa3o4NGs?oc=5",
           "published": "2026-12-21"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "イラン側は12/21、さらにタンカー2隻がホルムズ海峡で機雷に触れ炎上したと主張した。攻撃は錨泊中の船など海峡の外にも広がっている。米国とイランはバグダッドで協議を再開した。"
+  "last_manual_note": "ホルムズ海峡の船舶攻撃は週間の最多記録を更新した。IRGCはクウェートの空軍基地を狙ったと主張した。イランは仲介の継続を認めつつ、米国が外交を妨げていると非難した。"
 }
