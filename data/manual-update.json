@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T09:32:28+09:00",
+  "updated_at": "2026-12-23T09:32:11+09:00",
   "auto_generated": true,
   "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 37,
+    "age_days": 38,
     "stale_after_days": 30,
     "stale": true,
-    "timeline_updated": "2026-12-21",
+    "timeline_updated": "2026-12-22",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,44 +15,52 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-22"
+    "judgment_date": "2027-03-23"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
     "A_diplomacy_pct": 12,
-    "B_partial_blockade_pct": 67,
-    "C_full_blockade_pct": 5,
-    "D_escalation_pct": 16
+    "B_partial_blockade_pct": 66,
+    "C_full_blockade_pct": 7,
+    "D_escalation_pct": 15
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      11,
+      9,
       13
     ],
     "B_partial_blockade_pct": [
       64,
-      67
+      68
     ],
     "C_full_blockade_pct": [
-      5,
-      6
+      6,
+      9
     ],
     "D_escalation_pct": [
-      15,
-      19
+      13,
+      17
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "ホルムズ海峡の船舶攻撃は週間の最多記録を更新した。",
+      "text": "ホルムズ海峡と湾岸での船舶攻撃は1週間で13隻と過去最多になった。",
       "items": [
-        15
+        18,
+        29
       ],
       "sources": [
+        {
+          "source": "Marine Insight",
+          "domain": "www.marineinsight.com",
+          "title": "Record 13 Ships Attacked In A Single Week Around Strait Of Hormuz And Gulf - Marine Insight",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9famg0blpkaWNmZGcyNWxnZWFJM3hQUkZFY0d2eVFSTWlNX09YenFoNGZTUV8zSERLN25nUHVaWFJYWG9IY3VnVDREY195Q0FJMFhiQ1JxVHY0SXNKbFhiTmQtMDFEVnQ4NDJyaXNEbURIRkE2ZjZRRlFOcEVLaHc?oc=5",
+          "published": "2026-12-22"
+        },
         {
           "source": "BBC",
           "domain": "www.bbc.com",
@@ -63,26 +71,19 @@
       ]
     },
     {
-      "text": "IRGCはクウェートの空軍基地を狙ったと主張した。",
+      "text": "イランは仲介の継続を認めつつ米国の妨害を非難し、国連は通航の仕組みを巡る協議の進展を報告した。",
       "items": [
-        1
+        3,
+        30
       ],
       "sources": [
         {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iran war live: IRGC claims Kuwait attack; three Iranians killed in Iraq",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-          "published": "2026-12-22"
-        }
-      ]
-    },
-    {
-      "text": "イランは仲介の継続を認めつつ、米国が外交を妨げていると非難した。",
-      "items": [
-        16
-      ],
-      "sources": [
+          "source": "Gulf News",
+          "domain": "gulfnews.com",
+          "title": "UN reports progress with Iran on Strait of Hormuz shipping mechanism - Gulf News",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcXVRdFVQNnlrdVpEajROQlQxbUpJRG5zaHNucm5wdUoxanhBRFIzbFFDd0dNLV9RSHByNXVFYmF0bHVpRGJiNklGS1V6OU1qeE5yeGRHTC1YV29mUEFBSGw5S0VZbHA0OE0xUDMxWWFEQjVEX0RaOFg3ZVFDbnZNSFpJZWxIamhVM0ZUTzBVdFhvYVdTR2ZpRjNxUzdDaDBELXNnbllEZ3pCNWd1dXFuODBB0gHEAUFVX3lxTE5ZeF9XRWZ3Si13ZGZXRHRZZGhLTUNqdnk3TkljakVFOGVrWTRTQlpvYXB0aXh6VWRzVVZBNVQ1TGNDLUVGRDBiZjQ0S1loYVdYUi1faVZEOUFHVWtDaE51YjhBeUhSNWp5bGRfY3hjZzhDS1p4b0hNTVJEaDktandpVG9DQ1BMZjFmRlFzUVZjcXpJaE92WUdma3oyWXEzU1BISWZtVU1nSVNSWGVUcDZTSnR1V2YzSW1FNG1MLXNHUjRCZ1k?oc=5",
+          "published": "2026-12-23"
+        },
         {
           "source": "Al Arabiya English",
           "domain": "english.alarabiya.net",
@@ -94,5 +95,5 @@
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "ホルムズ海峡の船舶攻撃は週間の最多記録を更新した。IRGCはクウェートの空軍基地を狙ったと主張した。イランは仲介の継続を認めつつ、米国が外交を妨げていると非難した。"
+  "last_manual_note": "ホルムズ海峡と湾岸での船舶攻撃は1週間で13隻と過去最多になった。イランは仲介の継続を認めつつ米国の妨害を非難し、国連は通航の仕組みを巡る協議の進展を報告した。"
 }
