@@ -793,7 +793,11 @@ def with_retries(label, call):
 
 # Claude は Claude Code の CLI を、サブスクの認証（CLAUDE_CODE_OAUTH_TOKEN）で呼ぶ。
 # ツールは使わせず（--tools ""）、プロンプトに入れた材料だけで答えさせる。
-CLAUDE_MODEL = os.environ.get("SCENARIO_CLAUDE_MODEL", "opus")
+# モデルは別名（opus）でなくモデル ID で固定する。別名のままだと新しい版が出た日に黙って替わり、
+# 確率が情勢と関係なく動く（2026-12-22 に 5.5 → 5.6 で B が 49 → 67。docs/data-sources-redesign.md §5-4）。
+# 替えるときは、同じ入力で新旧を比べ（tools/diag_scenario_noise.py）、更新履歴に書いてから替える。
+# このモデルが使えなくなった日は推計が失敗し、前回の値が残る
+CLAUDE_MODEL = os.environ.get("SCENARIO_CLAUDE_MODEL") or "claude-opus-5-6"
 CLAUDE_SYSTEM = "あなたは中東情勢と海上輸送の専門アナリストです。指示された JSON だけを返し、説明文やコードフェンスは書きません。"
 CLAUDE_TIMEOUT_SEC = 600
 
@@ -854,7 +858,13 @@ def sample_model_id(samples):
 # Gemini は最大60ポイント、Claude は最大7ポイントだった（tools/diag_scenario_noise.py）。
 # Gemini の経路は 2026-10-26 に外した（docs/data-sources-redesign.md Q8）。
 # Claude が失敗した日は更新しない（前回の値を残す）
-CLAUDE_LABEL = f"Claude（{CLAUDE_MODEL}）"
+def model_label(model):
+    """表示用の名前。claude-opus-5-6 → Claude（Opus 5.6）。形が違えばそのまま入れる。"""
+    m = re.fullmatch(r"claude-([a-z]+)-(\d+)-(\d{1,2})", model)
+    return f"Claude（{m[1].capitalize()} {m[2]}.{m[3]}）" if m else f"Claude（{model}）"
+
+
+CLAUDE_LABEL = model_label(CLAUDE_MODEL)
 
 
 def source_text():
@@ -1113,7 +1123,7 @@ def scenario_log_entry(manual, news_count, model_id=None, status_quo_ai=None, in
 
     採点（scripts/score_scenarios.py）は judgment_date ごとに、判定日に当たったシナリオと
     照らす。git の履歴からも復元できるが、採点に使いやすい形で持つ。
-    model は CLI が返した実際のモデル ID（取れなかった日は None）、model_requested は指定した別名。
+    model は CLI が返した実際のモデル ID（取れなかった日は None）、model_requested は指定したモデル（2026-12-23 までは別名 opus）。
     status_quo_ai は AI の「今日判定したら当たるシナリオ」の見立て（verify_status_quo）。採点の正解には使わない。
     inputs はその回に推計へ渡した見出しの記録のパス（scenario_inputs_path）。
     context_updated は前提（シナリオの定義を含む）の基準日。定義を直した日の前後を採点で分けるため
@@ -1234,6 +1244,9 @@ def main(argv=None):
         sys.exit(1)
     model_id = sample_model_id(samples)
     print(f"[Manual] 中央値: {data['scenario']} / 幅: {data['scenario_range']} / モデル: {model_id or '不明'}")
+    if CLAUDE_MODEL.startswith("claude-") and model_id != CLAUDE_MODEL:
+        print(f"::warning::指定したモデル {CLAUDE_MODEL} と、答えたモデル {model_id or '不明'} が違います。"
+              "確率の系列が切れていないか確かめてください。", file=sys.stderr)
 
     data["reported_figures"] = verify_reported_figures(samples, news_items)
     price_warnings = []
