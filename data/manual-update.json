@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23T09:32:11+09:00",
+  "updated_at": "2026-12-24T09:31:48+09:00",
   "auto_generated": true,
-  "source": "Claude（opus） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
+  "source": "Claude（Opus 5.6） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-11-15",
-    "age_days": 38,
+    "age_days": 39,
     "stale_after_days": 30,
     "stale": true,
-    "timeline_updated": "2026-12-22",
+    "timeline_updated": "2026-12-23",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,50 +15,73 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-23"
+    "judgment_date": "2027-03-24"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 12,
-    "B_partial_blockade_pct": 66,
-    "C_full_blockade_pct": 7,
-    "D_escalation_pct": 15
+    "A_diplomacy_pct": 9,
+    "B_partial_blockade_pct": 64,
+    "C_full_blockade_pct": 8,
+    "D_escalation_pct": 19
   },
   "scenario_range": {
     "A_diplomacy_pct": [
       9,
-      13
+      11
     ],
     "B_partial_blockade_pct": [
-      64,
-      68
+      58,
+      66
     ],
     "C_full_blockade_pct": [
-      6,
-      9
+      7,
+      11
     ],
     "D_escalation_pct": [
-      13,
-      17
+      17,
+      20
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "ホルムズ海峡と湾岸での船舶攻撃は1週間で13隻と過去最多になった。",
+      "text": "トランプ氏は対イラン攻撃の当面の計画はないと述べ、原油は約3%下落。",
       "items": [
-        18,
-        29
+        5,
+        12
       ],
       "sources": [
         {
-          "source": "Marine Insight",
-          "domain": "www.marineinsight.com",
-          "title": "Record 13 Ships Attacked In A Single Week Around Strait Of Hormuz And Gulf - Marine Insight",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9famg0blpkaWNmZGcyNWxnZWFJM3hQUkZFY0d2eVFSTWlNX09YenFoNGZTUV8zSERLN25nUHVaWFJYWG9IY3VnVDREY195Q0FJMFhiQ1JxVHY0SXNKbFhiTmQtMDFEVnQ4NDJyaXNEbURIRkE2ZjZRRlFOcEVLaHc?oc=5",
+          "source": "Reuters",
+          "domain": "www.reuters.com",
+          "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+          "published": "2026-12-24"
+        },
+        {
+          "source": "BBC",
+          "domain": "www.bbc.com",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting - BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
+          "published": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "text": "一方、海峡周辺の船舶攻撃は週間最多を更新し、イランは米封鎖の突破を宣言した。",
+      "items": [
+        31,
+        34
+      ],
+      "sources": [
+        {
+          "source": "Anadolu Ajansı",
+          "domain": "aa.com.tr",
+          "title": "Iran vows to break US blockade in Strait of Hormuz - Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFFETjYxcUNKMmNFQ2xrQ3dVWFVGN2tKeUZmNFpVVDV3ZTJBZGdDcXJKdWVkX251LTBCUUY4OXRpMHVib011RC0zamMxM090alhBZzhERV9tLVV0bUZfNVAtZm44azg2bEdaV3lNY0ZtSmQwU0RuQlI1SS1zSk1CVHF1OEYwazIxZzJlSTEzZkgzWkJJcWc?oc=5",
           "published": "2026-12-22"
         },
         {
@@ -69,31 +92,8 @@
           "published": "2026-12-21"
         }
       ]
-    },
-    {
-      "text": "イランは仲介の継続を認めつつ米国の妨害を非難し、国連は通航の仕組みを巡る協議の進展を報告した。",
-      "items": [
-        3,
-        30
-      ],
-      "sources": [
-        {
-          "source": "Gulf News",
-          "domain": "gulfnews.com",
-          "title": "UN reports progress with Iran on Strait of Hormuz shipping mechanism - Gulf News",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcXVRdFVQNnlrdVpEajROQlQxbUpJRG5zaHNucm5wdUoxanhBRFIzbFFDd0dNLV9RSHByNXVFYmF0bHVpRGJiNklGS1V6OU1qeE5yeGRHTC1YV29mUEFBSGw5S0VZbHA0OE0xUDMxWWFEQjVEX0RaOFg3ZVFDbnZNSFpJZWxIamhVM0ZUTzBVdFhvYVdTR2ZpRjNxUzdDaDBELXNnbllEZ3pCNWd1dXFuODBB0gHEAUFVX3lxTE5ZeF9XRWZ3Si13ZGZXRHRZZGhLTUNqdnk3TkljakVFOGVrWTRTQlpvYXB0aXh6VWRzVVZBNVQ1TGNDLUVGRDBiZjQ0S1loYVdYUi1faVZEOUFHVWtDaE51YjhBeUhSNWp5bGRfY3hjZzhDS1p4b0hNTVJEaDktandpVG9DQ1BMZjFmRlFzUVZjcXpJaE92WUdma3oyWXEzU1BISWZtVU1nSVNSWGVUcDZTSnR1V2YzSW1FNG1MLXNHUjRCZ1k?oc=5",
-          "published": "2026-12-23"
-        },
-        {
-          "source": "Al Arabiya English",
-          "domain": "english.alarabiya.net",
-          "title": "Iran says mediation efforts continue but accuses US of obstructing diplomacy - Al Arabiya English",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQck4xWFhkd3pUOVpoeGVLMVhHeFV2LVVraVJGRDU1N2lqcVR5bHJwSi1PODdnYzIxWjU2MHhacnZlR29XdXpZSmUzcFBXTlZkYjhjMUVlYTRodVlScTYtWU56a3hDRHp0b3VqZEx1WFN5TW9VY3pNQWdwNThXRmxWR2NQNnVnYzc4UXdKUUhRUDR2XzFlN2tTZVlvdmtEMk9mc1RXUldRQjYxYmZMVEJVNURRanNwT3BlNzFqZVJXZ0d3R01uaVJzZnlLN1FBcDDSAdQBQVVfeXFMUE9UUjd2d214WVVzR3VfZDY3b2NFcGw0R1hrYTRzMC1Sa2dDa3ViRy1sNE1TaW1RT3BPUXYtVkhxV2MyM1hfd2JqVWY1cW9QTnViT2dPUXR2Qmo5QTVrYmEyMTVGM0hhSlBHWUxDRC02d3kwQm9iZXFrTHVIMnhyLUZhanRKM2xtOUpzN0Y4S2dGOGxWemUtT2xRbGw4RjVWNzVLZUtXcGJSaEpseW5kbWRDb21RQkY4ajlLS2FLSVEzUUlCNG9uaHI5dU1hNVJCa3o4NGs?oc=5",
-          "published": "2026-12-21"
-        }
-      ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "ホルムズ海峡と湾岸での船舶攻撃は1週間で13隻と過去最多になった。イランは仲介の継続を認めつつ米国の妨害を非難し、国連は通航の仕組みを巡る協議の進展を報告した。"
+  "last_manual_note": "トランプ氏は対イラン攻撃の当面の計画はないと述べ、原油は約3%下落。一方、海峡周辺の船舶攻撃は週間最多を更新し、イランは米封鎖の突破を宣言した。"
 }
