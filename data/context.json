@@ -1,6 +1,6 @@
 {
   "_comment": "推計（Claude）のプロンプトに注入する前提を集約したファイル。scripts/fetch_manual.py が読み込む。ここを更新すれば Python コードを変更せずに前提を差し替えられる。値を変えたら context_updated も必ず更新すること。値を見直して据え置きと確かめたときも context_updated を更新し、何を確かめたかを context_review_log に1件足す（2026-10-08〜。見直しの記録が無いと、変える必要のない前提でも表示側に「更新されていません」の注意が出続ける）。",
-  "context_updated": "2026-11-15",
+  "context_updated": "2026-12-24",
   "context_review_log": [
     {
       "date": "2026-10-08",
@@ -25,6 +25,12 @@
       "result": "シナリオ D の定義の文を変更：D を「全面戦争の再開」か「武力による海峡の制圧」に限り、対象を限った報復の応酬・主体の分からない船への攻撃・米国とイラン以外の勢力の攻撃は含めないと明記した（運営者 2026-10-26 決定・hormuz-ops/drafts/scenario-d-definition.md）。D の範囲が狭くなるため、この日の前後で確率の系列が切れうる。数値の前提は変更なし",
       "checked": "scenario_definitions.D_escalation_pct（hormuz-map の /hormuz/ のシナリオ D のカードも同じ日に直す）",
       "not_rechecked": "normal_flow_mbpd（2026-10-08 の見直しのまま）・normal_vessels_per_day・untracked_share_reported（2026-10-26 の見直しのまま）"
+    },
+    {
+      "date": "2026-12-24",
+      "result": "値の変更なし（前回の値の変更は 2026-10-26、シナリオの定義の変更は 2026-11-15）。基準日が動いても、確率の系列はこの日では切れない。normal_flow_mbpd に、EIA が 2026-11 に出した四半期の値を記録として足した（eia_quarterly・計算にも表示にも使っていない）",
+      "checked": "normal_flow_mbpd：EIA の World Oil Transit Chokepoints は Last Updated March 3, 2026・最新の期 1H25・20.9 のまま。EIA の Global Energy Security Data（2026年11月版）の 2Q25 は 21.1 で、1H25 の値と矛盾しない。流量カードの分子の基準（PortWatch の 2025年上半期のタンカー積載量）と期間をそろえるため、2025年後半の値には替えない。normal_vessels_per_day：data/portwatch-hormuz.json（12/23 取得）の baselines.2025.total は 85.5 のまま。untracked_share_reported：Lloyd's List Intelligence の Strait of Hormuz Brief を 2026-08-05〜12-03 の15本見て、全船種の追跡できない割合を示した版は無かった（2026-07-29 の版の 70% が最新）。12/3 の版で年内は休み、再開は年明け",
+      "not_rechecked": "dark_factor（表示に使っていない）。シナリオの定義は見直していない"
     }
   ],
   "stale_after_days": 30,
@@ -45,6 +51,13 @@
       "2023": 21.8,
       "2024": 20.7,
       "1H25": 20.9
+    },
+    "eia_quarterly": {
+      "_comment": "記録だけ（計算にも表示にも使っていない）。EIA が Vortexa のタンカー追跡から推計したホルムズ海峡の石油の流量・百万バレル/日。AIS を切った船の扱いが PortWatch と違い、当サイトの「AIS で見えた流量」とは水準が大きく異なる。",
+      "values": {"2Q25": 21.1, "3Q25": 21.4, "4Q25": 21.6, "1Q26": 15.0, "2Q26": 5.1, "3Q26": 9.1},
+      "edition": "Global Energy Security Data（Short-Term Energy Outlook 2026年11月版の付属）",
+      "checked_on": "2026-12-24",
+      "source_url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php"
     },
     "todo": "EIA が新しい期を公表したら値と basis_year を更新する。"
   },
