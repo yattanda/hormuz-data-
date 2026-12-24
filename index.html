@@ -263,10 +263,11 @@
         <a href="https://github.com/yattanda/hormuz-data-/blob/main/docs/hormuz-flow-method.md" target="_blank" rel="noopener" style="color:var(--c-text-mute);">算出方法</a></div>
       <div id="flow-capnote" style="display:none;font-size:0.63rem;margin-top:4px;"></div>
       <div id="ctx-note-flow" class="note-warn"></div>
+      <div id="flow-eia-ref" style="display:none;font-size:0.63rem;margin-top:4px;"></div>
       <div id="flow-reported" style="display:none;margin-top:6px;padding-top:6px;border-top:1px solid var(--c-rule);font-size:0.62rem;line-height:1.55;"></div>
     </div>
     <div class="card-footer" style="flex-wrap:wrap;">
-     <span style="flex:1;min-width:0;">出典: IMF PortWatch を加工して作成（平常時流量は EIA）／ 対象日: <span id="flow-period">—</span></span>
+     <span style="flex:1;min-width:0;">出典: IMF PortWatch を加工して作成（平常時流量・参考値は EIA）／ 対象日: <span id="flow-period">—</span></span>
     <div style="flex-basis:100%;font-size:0.58rem;color:var(--c-text-mute);margin-top:2px;">週1回更新（IMF PortWatch・約1週間遅れ）</div>
 </div>
   </div>
@@ -610,6 +611,28 @@ function setNote(id, text) {
 }
 
 /**
+ * カード2の参考値：EIA の四半期の流量の推計（context.json の normal_flow_mbpd.eia_quarterly）。
+ * 主な値とは時期も集計方法も違うので、計算には使わず、対象の期と公表月を添えて文章でだけ示す。
+ * 期（latest・例 3Q26）と値の組が読めなければ何も出さない。
+ */
+function renderEiaFlowReference(q) {
+  const m = /^([1-4])Q(\d{2})$/.exec((q && q.latest) || '');
+  const v = m && q.values && q.values[q.latest];
+  if (typeof v !== 'number') { setNote('flow-eia-ref', ''); return; }
+  const start = (Number(m[1]) - 1) * 3 + 1;
+  const published = q.published_label ? `・${q.published_label}公表` : '';
+  setNote('flow-eia-ref', `参考：EIA の推計では、20${m[2]}年${start}〜${start + 2}月期の平均は ${v.toFixed(1)} 百万BPD（タンカー追跡に基づく推計${published}）。上の値とは時期・集計方法が異なります。`);
+  if (!/^https:\/\//.test(q.source_url || '')) return;
+  const a = document.createElement('a');
+  a.href = q.source_url;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  a.style.color = 'var(--c-text-mute)';
+  a.textContent = '出典';
+  document.getElementById('flow-eia-ref').append(' ', a);
+}
+
+/**
  * カード1（日次通航数）とカード2（AIS で見えた流量）。どちらも data/portwatch-hormuz.json の
  * 直近7日の平均から出す。取れないときに AI 推計で埋めない（docs/data-sources-redesign.md §4）。
  */
@@ -688,6 +711,8 @@ async function loadPortWatch() {
     setText('flow-normal', '—');
     setBar('flow-bar', 'flow-pct', null);
   }
+  renderEiaFlowReference(nf && nf.eia_quarterly);
+
   // PortWatch は通航があっても積載量を 0 で返す日がある（2026-10-15 など）。0 のまま平均に入るので、
   // その日があった週は流量が低めに出ることを書く。
   const nocap = w.tanker_days_without_capacity;

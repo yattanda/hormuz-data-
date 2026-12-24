@@ -53,7 +53,9 @@
       "1H25": 20.9
     },
     "eia_quarterly": {
-      "_comment": "記録だけ（計算にも表示にも使っていない）。EIA が Vortexa のタンカー追跡から推計したホルムズ海峡の石油の流量・百万バレル/日。AIS を切った船の扱いが PortWatch と違い、当サイトの「AIS で見えた流量」とは水準が大きく異なる。",
+      "_comment": "流量カードの参考の1行に latest の期の値を出す（index.html の renderEiaFlowReference。計算と推計には使っていない）。EIA が新しい期を公表したら values・latest・published_label・edition・checked_on を直す。EIA が Vortexa のタンカー追跡から推計したホルムズ海峡の石油の流量・百万バレル/日。AIS を切った船の扱いが PortWatch と違い、当サイトの「AIS で見えた流量」とは水準が大きく異なる。",
+      "latest": "3Q26",
+      "published_label": "2026年11月",
       "values": {"2Q25": 21.1, "3Q25": 21.4, "4Q25": 21.6, "1Q26": 15.0, "2Q26": 5.1, "3Q26": 9.1},
       "edition": "Global Energy Security Data（Short-Term Energy Outlook 2026年11月版の付属）",
       "checked_on": "2026-12-24",
