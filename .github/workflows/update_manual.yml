@@ -65,42 +65,8 @@ jobs:
           git diff --staged --quiet || git commit -m "chore: update manual $(date -u '+%Y-%m-%d %H:%M UTC')"
           git push
 
-      # 影の試し実行：本番の直後に、別の版の情報元（SHADOW_FEEDS）で同じ推計を試す。ファイルは書かず
-      # コミットもしない。結果（予測の記録に足すはずだった1行と、推計に渡した見出し）は成果物に残し、
-      # 本番と並べて比べる。11/30〜12/4 は次の版 v2 を影で5日比べた（2026-11-29 運営者）。
-      # 本番を v2 にしたので、影は前の版 v1 に向け、v2 が大きな出来事への反応を鈍らせすぎて
-      # いないかを2週間ほど見る（2026-12-04 運営者）。
-      # v2 が重い記事を落としていたので、各検索の中を関連度の順で取る v3 も影に足し、v2 と並べる
-      # （2026-12-05 運営者「v3 として影で並べる」）。版ごとに shadow/<版>/ に分けて残す。
-      # 本番を v3 にしたので、影は前の版 v2 だけにし、2週間ほど並べて見る（2026-12-14）。
-      # 本番（cron-job.org からの起動）の回だけ動く。失敗しても本番には影響しない。比べ終えたら版を外す
-      - name: Shadow run (other feeds)
-        if: github.event_name == 'workflow_dispatch' && inputs.dry_run != true
-        continue-on-error: true
-        env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          SHADOW_FEEDS: v2
-        run: |
-          for v in $SHADOW_FEEDS; do
-            d="$RUNNER_TEMP/shadow/$v"
-            mkdir -p "$d"
-            python scripts/fetch_manual.py --dry-run --feeds "$v" \
-              --dry-run-entry "$d/scenario-log-entry.json" \
-              --dry-run-inputs "$d/scenario-inputs.json" > "$d/log.txt" 2>&1 \
-              || echo "::warning::影の試し実行（$v）が失敗しました"
-            echo "== 影 $v"
-            grep -E "^\[(RSS|Manual)\]" "$d/log.txt" | grep -v "Error fetching" | tail -8 || true
-          done
-
-      - name: Upload shadow result
-        if: github.event_name == 'workflow_dispatch' && inputs.dry_run != true
-        continue-on-error: true
-        uses: actions/upload-artifact@v4
-        with:
-          name: shadow-${{ github.run_id }}
-          path: ${{ runner.temp }}/shadow/
-          if-no-files-found: ignore
-          retention-days: 30
+      # 本番と別の版の情報元を並べる影の試し実行は 2026-12-25 に外した（v3 と v2 の差が日ごとの振れの範囲）。
+      # 別の版を確かめるときは、この画面の手動の起動で dry_run をオン、feeds を v2 などにする
 
       # 食い違いの検査と採点。WARN はこの実行の要約に出す。推計が失敗した日も、
       # 今あるファイルで検査する。ここが失敗してもワークフローは止めない
