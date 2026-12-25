@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T09:31:48+09:00",
+  "updated_at": "2026-12-25T09:31:52+09:00",
   "auto_generated": true,
   "source": "Claude（Opus 5.6） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
-    "updated": "2026-11-15",
-    "age_days": 39,
+    "updated": "2026-12-24",
+    "age_days": 1,
     "stale_after_days": 30,
-    "stale": true,
-    "timeline_updated": "2026-12-23",
+    "stale": false,
+    "timeline_updated": "2026-12-24",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,75 +15,82 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-24"
+    "judgment_date": "2027-03-25"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 9,
+    "A_diplomacy_pct": 11,
     "B_partial_blockade_pct": 64,
     "C_full_blockade_pct": 8,
-    "D_escalation_pct": 19
+    "D_escalation_pct": 17
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      9,
-      11
+      11,
+      13
     ],
     "B_partial_blockade_pct": [
-      58,
-      66
+      62,
+      65
     ],
     "C_full_blockade_pct": [
       7,
-      11
+      10
     ],
     "D_escalation_pct": [
-      17,
-      20
+      16,
+      17
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "トランプ氏は対イラン攻撃の当面の計画はないと述べ、原油は約3%下落。",
+      "text": "トランプ氏は対イラン軍事行動の当面の計画はないと表明。",
       "items": [
-        5,
-        12
+        22,
+        24
       ],
       "sources": [
-        {
-          "source": "Reuters",
-          "domain": "www.reuters.com",
-          "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-          "published": "2026-12-24"
-        },
         {
           "source": "BBC",
           "domain": "www.bbc.com",
           "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting - BBC",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
           "published": "2026-12-24"
+        },
+        {
+          "source": "NPR",
+          "domain": "www.npr.org",
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran - NPR",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOExuTmlEdTloWjROc3JVeGlPWE1mczNZX01NdlFScVVpMk43ckZQZnNYNDlobERDLWpkb1dqWFk4MzhwZGNfMHl6TE5CMWVBOTVpN2Vpb0xIM1kzLUZBdG5NTDRSdXhtMnZV?oc=5",
+          "published": "2026-12-23"
         }
       ]
     },
     {
-      "text": "一方、海峡周辺の船舶攻撃は週間最多を更新し、イランは米封鎖の突破を宣言した。",
+      "text": "イランは2日間でタンカー14隻が触雷と主張し、米国は虚偽と否定。",
       "items": [
-        31,
-        34
+        1
       ],
       "sources": [
         {
-          "source": "Anadolu Ajansı",
-          "domain": "aa.com.tr",
-          "title": "Iran vows to break US blockade in Strait of Hormuz - Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFFETjYxcUNKMmNFQ2xrQ3dVWFVGN2tKeUZmNFpVVDV3ZTJBZGdDcXJKdWVkX251LTBCUUY4OXRpMHVib011RC0zamMxM090alhBZzhERV9tLVV0bUZfNVAtZm44azg2bEdaV3lNY0ZtSmQwU0RuQlI1SS1zSk1CVHF1OEYwazIxZzJlSTEzZkgzWkJJcWc?oc=5",
-          "published": "2026-12-22"
-        },
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+          "published": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "text": "船舶攻撃は週間で過去最多を更新した。",
+      "items": [
+        36
+      ],
+      "sources": [
         {
           "source": "BBC",
           "domain": "www.bbc.com",
@@ -95,5 +102,5 @@
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "トランプ氏は対イラン攻撃の当面の計画はないと述べ、原油は約3%下落。一方、海峡周辺の船舶攻撃は週間最多を更新し、イランは米封鎖の突破を宣言した。"
+  "last_manual_note": "トランプ氏は対イラン軍事行動の当面の計画はないと表明。イランは2日間でタンカー14隻が触雷と主張し、米国は虚偽と否定。船舶攻撃は週間で過去最多を更新した。"
 }
