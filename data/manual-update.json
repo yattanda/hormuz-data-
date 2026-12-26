@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25T09:31:52+09:00",
+  "updated_at": "2026-12-26T09:31:55+09:00",
   "auto_generated": true,
   "source": "Claude（Opus 5.6） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-12-24",
-    "age_days": 1,
+    "age_days": 2,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-24",
+    "timeline_updated": "2026-12-25",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,51 +15,74 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-25"
+    "judgment_date": "2027-03-26"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 11,
-    "B_partial_blockade_pct": 64,
-    "C_full_blockade_pct": 8,
-    "D_escalation_pct": 17
+    "A_diplomacy_pct": 9,
+    "B_partial_blockade_pct": 59,
+    "C_full_blockade_pct": 11,
+    "D_escalation_pct": 21
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      11,
-      13
+      9,
+      11
     ],
     "B_partial_blockade_pct": [
-      62,
-      65
+      54,
+      61
     ],
     "C_full_blockade_pct": [
-      7,
-      10
+      10,
+      12
     ],
     "D_escalation_pct": [
-      16,
-      17
+      20,
+      23
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "トランプ氏は対イラン軍事行動の当面の計画はないと表明。",
+      "text": "イラン海軍はホルムズ付近でタンカー2隻が機雷で炎上したと主張。",
       "items": [
-        22,
-        24
+        1,
+        13
       ],
       "sources": [
         {
-          "source": "BBC",
-          "domain": "www.bbc.com",
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
-          "published": "2026-12-24"
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+          "published": "2026-12-26"
+        },
+        {
+          "source": "Anadolu Ajansı",
+          "domain": "aa.com.tr",
+          "title": "Iran says 2 more tankers exploded after mine hits near Hormuz - Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONi14cGJ6amlZblo1dWgzNDEzeUVvcGNRU05zb0xOYjVyTzBsYm5ISGhGU3BhS2ZncXZFSmtuaUtyc1pNWkFEbWZ3MF9Reng2RDU5RjV6U1hXY2NMZ3FFY3BMNXFWZGIzSjdiYklheENRNkNzdmxNRU1jVVRJM2pZd1kzMlFUTmY2dDl0NDM0T1NWWUYwN0Q0OGFVY0h0S0NvX3RCdHB5VGw?oc=5",
+          "published": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "text": "トランプ氏は対イラン攻撃の当面の計画はないと述べた。",
+      "items": [
+        30,
+        31
+      ],
+      "sources": [
+        {
+          "source": "DW.com",
+          "domain": "www.dw.com",
+          "title": "'No immediate plan' for Iran strikes, Trump says after Eisenkot meeting - DW.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSDFUZ2xHS3dYdXJidWtDaTBCMjFaUXBvZEFpM0tnMHdXRWZpc3dTaTdhcDlfdl9kN2pOcnRoVU9rWXlfbDZValR5R1N3OWJjTkM1X2lLbjRJcEdsSzFBanZONXZEWHFTZmxSYnFKT3BPUFhOMVQ2dlNpOGhZYmNqMm5NdU13a0tMRktFQjhnWFlSbUxaODNta3B4cHJGaWVy0gGgAUFVX3lxTFA0R1pFOUE5RVVmNUJXaFp1cXdjVGMyV2JDZi1LWTJWRzZ5aW5FT1R3cTIxTXd5bU1mM2lIYWJra1lmb21xMGdKTUVBelo5VFN5bWZDS0JyeXdzRjd3N0ZqeG5tNnM2aVhXeGoyQktocGs3LW5WeEVlMHUyTjZTT0FTbDZPTDNUYlMtdGJ3d3RvTC1GVlRFSVNOVVZRdjJBN2s?oc=5",
+          "published": "2026-12-23"
         },
         {
           "source": "NPR",
@@ -71,36 +94,21 @@
       ]
     },
     {
-      "text": "イランは2日間でタンカー14隻が触雷と主張し、米国は虚偽と否定。",
+      "text": "イランは戦争再開なら湾岸の米系AI基盤を狙うと警告。",
       "items": [
-        1
+        4
       ],
       "sources": [
         {
           "source": "Al Jazeera",
           "domain": "www.aljazeera.com",
-          "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-          "published": "2026-12-25"
-        }
-      ]
-    },
-    {
-      "text": "船舶攻撃は週間で過去最多を更新した。",
-      "items": [
-        36
-      ],
-      "sources": [
-        {
-          "source": "BBC",
-          "domain": "www.bbc.com",
-          "title": "Strait of Hormuz ship attacks reach new weekly record - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?oc=5",
-          "published": "2026-12-21"
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+          "published": "2026-12-26"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "トランプ氏は対イラン軍事行動の当面の計画はないと表明。イランは2日間でタンカー14隻が触雷と主張し、米国は虚偽と否定。船舶攻撃は週間で過去最多を更新した。"
+  "last_manual_note": "イラン海軍はホルムズ付近でタンカー2隻が機雷で炎上したと主張。トランプ氏は対イラン攻撃の当面の計画はないと述べた。イランは戦争再開なら湾岸の米系AI基盤を狙うと警告。"
 }
