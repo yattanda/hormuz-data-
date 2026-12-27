@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T09:31:55+09:00",
+  "updated_at": "2026-12-27T09:31:58+09:00",
   "auto_generated": true,
   "source": "Claude（Opus 5.6） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-12-24",
-    "age_days": 2,
+    "age_days": 3,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-25",
+    "timeline_updated": "2026-12-26",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,16 +15,16 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-26"
+    "judgment_date": "2027-03-27"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
     "A_diplomacy_pct": 9,
-    "B_partial_blockade_pct": 59,
-    "C_full_blockade_pct": 11,
-    "D_escalation_pct": 21
+    "B_partial_blockade_pct": 60,
+    "C_full_blockade_pct": 13,
+    "D_escalation_pct": 18
   },
   "scenario_range": {
     "A_diplomacy_pct": [
@@ -32,83 +32,68 @@
       11
     ],
     "B_partial_blockade_pct": [
-      54,
-      61
+      57,
+      62
     ],
     "C_full_blockade_pct": [
-      10,
-      12
+      9,
+      14
     ],
     "D_escalation_pct": [
-      20,
-      23
+      18,
+      21
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "イラン海軍はホルムズ付近でタンカー2隻が機雷で炎上したと主張。",
+      "text": "イラン外相は、米国との本格的な停戦協議は行われていないと述べた。",
       "items": [
-        1,
-        13
+        8,
+        13,
+        14
+      ],
+      "sources": [
+        {
+          "source": "The Malaysian Reserve",
+          "domain": "themalaysianreserve.com",
+          "title": "No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnB3bFZEUHROTjlNTDlJeXZ3UnhLMHhKZnE3ZTNXZlVPRmtCMVF6Y1ZsRVFPdV90bDdfaEVOdVpBS191cVFoWDFUdHVzT256ZGJHeHd3QWJHajQwMC0xcWtqMFhqZ1BKS2FLZnU4ZnN3Z29MT1oxdFhSaVZBM08wTnZDTWM1Y0FTbVgtYV92dEVuQS1aMzlHakg5cjdLbkl4OEFOckJGLXl0eV9a?oc=5",
+          "published": "2026-12-26"
+        },
+        {
+          "source": "Middle East Eye",
+          "domain": "www.middleeasteye.net",
+          "title": "Araghchi says Iran not engaging in any 'serious' ceasefire talks with US - Middle East Eye",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYTZHMVBhcVBhajBIRlJIcnk1endjZ05iWmRYZUU1S2Nwdm1GSUdXbG5SSV9jVTNBQXpRNDRoT0d1SVo2OTFIbm9pQVJvdTFaUDZzMU00V21TSDFlTGJJMnVQLUJmTmFISzFuZUZ0bDVVQloycmRlaWRvTnNwalJPTmZxMDJVa216OHprcHltZjhfcklmZ3V5dVk0c0t1YTVWX2VQTHFfb1BQY0JEYjZwVV9vQnpYdHg1TGNv?oc=5",
+          "published": "2026-12-26"
+        },
+        {
+          "source": "Türkiye Today",
+          "domain": "www.turkiyetoday.com",
+          "title": "No serious ceasefire talks underway with US, Iran says - Türkiye Today",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGJfQTRvS2ZtZzhjSTNpWllzbVRPcFByR3lfZUlNTFI0czlVendRMy11SlBTcWZQRGtQQkxLc3hLMlVtY2NGWUlfVVozZWJ4LUxfQURTbzFJWFRvYURuWXVRMVVNTE9KVjZyV3pPLWJQNXYyZmNNSFNEczlRU2FaNUszZnhaU01WN0thNUxRakhnQ01VZTlaaVhPaWh3dw?oc=5",
+          "published": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "text": "イラン海軍は、ホルムズ海峡で石油タンカーが機雷に接触し炎上したと主張した。",
+      "items": [
+        6
       ],
       "sources": [
         {
           "source": "Al Jazeera",
           "domain": "www.aljazeera.com",
-          "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-          "published": "2026-12-26"
-        },
-        {
-          "source": "Anadolu Ajansı",
-          "domain": "aa.com.tr",
-          "title": "Iran says 2 more tankers exploded after mine hits near Hormuz - Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONi14cGJ6amlZblo1dWgzNDEzeUVvcGNRU05zb0xOYjVyTzBsYm5ISGhGU3BhS2ZncXZFSmtuaUtyc1pNWkFEbWZ3MF9Reng2RDU5RjV6U1hXY2NMZ3FFY3BMNXFWZGIzSjdiYklheENRNkNzdmxNRU1jVVRJM2pZd1kzMlFUTmY2dDl0NDM0T1NWWUYwN0Q0OGFVY0h0S0NvX3RCdHB5VGw?oc=5",
-          "published": "2026-12-25"
-        }
-      ]
-    },
-    {
-      "text": "トランプ氏は対イラン攻撃の当面の計画はないと述べた。",
-      "items": [
-        30,
-        31
-      ],
-      "sources": [
-        {
-          "source": "DW.com",
-          "domain": "www.dw.com",
-          "title": "'No immediate plan' for Iran strikes, Trump says after Eisenkot meeting - DW.com",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSDFUZ2xHS3dYdXJidWtDaTBCMjFaUXBvZEFpM0tnMHdXRWZpc3dTaTdhcDlfdl9kN2pOcnRoVU9rWXlfbDZValR5R1N3OWJjTkM1X2lLbjRJcEdsSzFBanZONXZEWHFTZmxSYnFKT3BPUFhOMVQ2dlNpOGhZYmNqMm5NdU13a0tMRktFQjhnWFlSbUxaODNta3B4cHJGaWVy0gGgAUFVX3lxTFA0R1pFOUE5RVVmNUJXaFp1cXdjVGMyV2JDZi1LWTJWRzZ5aW5FT1R3cTIxTXd5bU1mM2lIYWJra1lmb21xMGdKTUVBelo5VFN5bWZDS0JyeXdzRjd3N0ZqeG5tNnM2aVhXeGoyQktocGs3LW5WeEVlMHUyTjZTT0FTbDZPTDNUYlMtdGJ3d3RvTC1GVlRFSVNOVVZRdjJBN2s?oc=5",
-          "published": "2026-12-23"
-        },
-        {
-          "source": "NPR",
-          "domain": "www.npr.org",
-          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran - NPR",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOExuTmlEdTloWjROc3JVeGlPWE1mczNZX01NdlFScVVpMk43ckZQZnNYNDlobERDLWpkb1dqWFk4MzhwZGNfMHl6TE5CMWVBOTVpN2Vpb0xIM1kzLUZBdG5NTDRSdXhtMnZV?oc=5",
-          "published": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "text": "イランは戦争再開なら湾岸の米系AI基盤を狙うと警告。",
-      "items": [
-        4
-      ],
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-          "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-          "published": "2026-12-26"
+          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+          "published": "2026-12-27"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "イラン海軍はホルムズ付近でタンカー2隻が機雷で炎上したと主張。トランプ氏は対イラン攻撃の当面の計画はないと述べた。イランは戦争再開なら湾岸の米系AI基盤を狙うと警告。"
+  "last_manual_note": "イラン外相は、米国との本格的な停戦協議は行われていないと述べた。イラン海軍は、ホルムズ海峡で石油タンカーが機雷に接触し炎上したと主張した。"
 }
