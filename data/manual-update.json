@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T09:31:58+09:00",
+  "updated_at": "2026-12-28T09:31:55+09:00",
   "auto_generated": true,
   "source": "Claude（Opus 5.6） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-12-24",
-    "age_days": 3,
+    "age_days": 4,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-26",
+    "timeline_updated": "2026-12-27",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,85 +15,101 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-27"
+    "judgment_date": "2027-03-28"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 9,
+    "A_diplomacy_pct": 11,
     "B_partial_blockade_pct": 60,
-    "C_full_blockade_pct": 13,
-    "D_escalation_pct": 18
+    "C_full_blockade_pct": 8,
+    "D_escalation_pct": 21
   },
   "scenario_range": {
     "A_diplomacy_pct": [
       9,
-      11
+      13
     ],
     "B_partial_blockade_pct": [
-      57,
+      59,
       62
     ],
     "C_full_blockade_pct": [
-      9,
-      14
+      7,
+      9
     ],
     "D_escalation_pct": [
       18,
-      21
+      23
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "イラン外相は、米国との本格的な停戦協議は行われていないと述べた。",
+      "text": "米国がイランに数日以内の直接協議を求めたと報じられた。",
       "items": [
-        8,
-        13,
-        14
+        4,
+        6,
+        7
       ],
       "sources": [
         {
-          "source": "The Malaysian Reserve",
-          "domain": "themalaysianreserve.com",
-          "title": "No serious US-Iran ceasefire talks currently underway – Iranian FM - The Malaysian Reserve",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnB3bFZEUHROTjlNTDlJeXZ3UnhLMHhKZnE3ZTNXZlVPRmtCMVF6Y1ZsRVFPdV90bDdfaEVOdVpBS191cVFoWDFUdHVzT256ZGJHeHd3QWJHajQwMC0xcWtqMFhqZ1BKS2FLZnU4ZnN3Z29MT1oxdFhSaVZBM08wTnZDTWM1Y0FTbVgtYV92dEVuQS1aMzlHakg5cjdLbkl4OEFOckJGLXl0eV9a?oc=5",
-          "published": "2026-12-26"
+          "source": "Reuters",
+          "domain": "www.reuters.com",
+          "title": "US asked Iran for direct talks, says senior Iranian official - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+          "published": "2026-12-28"
         },
         {
-          "source": "Middle East Eye",
-          "domain": "www.middleeasteye.net",
-          "title": "Araghchi says Iran not engaging in any 'serious' ceasefire talks with US - Middle East Eye",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYTZHMVBhcVBhajBIRlJIcnk1endjZ05iWmRYZUU1S2Nwdm1GSUdXbG5SSV9jVTNBQXpRNDRoT0d1SVo2OTFIbm9pQVJvdTFaUDZzMU00V21TSDFlTGJJMnVQLUJmTmFISzFuZUZ0bDVVQloycmRlaWRvTnNwalJPTmZxMDJVa216OHprcHltZjhfcklmZ3V5dVk0c0t1YTVWX2VQTHFfb1BQY0JEYjZwVV9vQnpYdHg1TGNv?oc=5",
-          "published": "2026-12-26"
+          "source": "Anadolu Ajansı",
+          "domain": "www.aa.com.tr",
+          "title": "US urged Iran to hold direct talks 'within days' to avoid escalation: Report - Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWFKUUFXMGRtM21qRVEwY2FPTmJWV1B2bHpFZGFmdzJmM0tGLU9LNmRmYS1fMjJ1ZF9vTVh0aEJQcjI5SGgxZ0lQWURIb2VGU2hISEp4VGJYaldlNlE2aFBNRFA3am56YXlvOERXYUZzd0hFWnNtT21uV3VGQ1UzdWhBeWxvelhIa3NGODZxZ1ZhN0FxY3hqUDN3UkVEREF1MkJzMWNIVG9reDY2OVc5VGxxYk1IUQ?oc=5",
+          "published": "2026-12-28"
         },
         {
-          "source": "Türkiye Today",
-          "domain": "www.turkiyetoday.com",
-          "title": "No serious ceasefire talks underway with US, Iran says - Türkiye Today",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGJfQTRvS2ZtZzhjSTNpWllzbVRPcFByR3lfZUlNTFI0czlVendRMy11SlBTcWZQRGtQQkxLc3hLMlVtY2NGWUlfVVozZWJ4LUxfQURTbzFJWFRvYURuWXVRMVVNTE9KVjZyV3pPLWJQNXYyZmNNSFNEczlRU2FaNUszZnhaU01WN0thNUxRakhnQ01VZTlaaVhPaWh3dw?oc=5",
-          "published": "2026-12-26"
+          "source": "Axios",
+          "domain": "www.axios.com",
+          "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\" - Axios",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wRDFZaXFaUVhmODB3NHFGZ0RjS0FsY3padTBtTUpkQ1pfRE9TM3Z1dzlOejBXSDl1RW4xNXFqLUVpX2hma055cGM2c2VEMktyajdSaXFfaEUyV0FWZ3R3RDE4WEdzZkxNTFdpUkZ4b0ZMQQ?oc=5",
+          "published": "2026-12-28"
         }
       ]
     },
     {
-      "text": "イラン海軍は、ホルムズ海峡で石油タンカーが機雷に接触し炎上したと主張した。",
+      "text": "イランはタンカー2隻がホルムズ海峡で触雷したと主張し、JMICは更なる攻撃を警告した。",
       "items": [
-        6
+        1,
+        3,
+        13
       ],
       "sources": [
         {
           "source": "Al Jazeera",
           "domain": "www.aljazeera.com",
-          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-          "published": "2026-12-27"
+          "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+          "published": "2026-12-28"
+        },
+        {
+          "source": "Gulf News",
+          "domain": "gulfnews.com",
+          "title": "251 maritime incidents: JMIC warns of more attacks on tankers in Strait of Hormuz - Gulf News",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeW5wVG1tcjhDOW9YNnQyWlg5RHRsNlZYazduLVZFdVlVSEhsd19PbUFodC1UTVN1SkYxdzVrZ3dIVW9XeHVWWEZId3RYal8yRmVWUkpQQWlzMmp3M3F5NzY5S0d5dzFpbXZKVWtwSU5LTTBMblFoc2pUZVlCYnExdnBJbUFuQ3RwNzlJRDJQN2hMWFV0alhuOUxhQjMxMUpLOHJHTFdCTEtKckJ2a3JLdUl1ckw0VWw0a1RoRHVDQlduUdIB1AFBVV95cUxPMTdaSEFHUnVuQ2hvNkpCS1hnTGVfS2VBNjRUMEdSTUVNUy11S0RvdzJ1V202VkJoOUhqNFNaX0ZRdjBadmJyem80WFVkTTRxSlVVODdjRmg3NTktRmtubnlxQUNaQVFBWTVCUDQ3TEh1TW9QQ1FGcUNCWTg4Z0dXWklMSlRkMVRSQkUwTlJXN1pwdUtfNm1VLUszUzBYanRFZGJvcEdwd3piN1IteUl5SnVTYkIxTkJVN2VYa3dOWkVwRHpraEdPajZMdjNpb0FJN2pFTw?oc=5",
+          "published": "2026-12-28"
+        },
+        {
+          "source": "The New Region",
+          "domain": "thenewregion.com",
+          "title": "IRGC says two tankers hit naval mines in Strait of Hormuz - The New Region",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NT0Z2UXF5Xy1BLVVrV3JXa3ZZZjV3eDhFcVgyRThKd2pFRldjR0ZvUjJyTGk4TjJpdndad0VFUUg1LTFrcXl6LUJQdw?oc=5",
+          "published": "2026-12-28"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "イラン外相は、米国との本格的な停戦協議は行われていないと述べた。イラン海軍は、ホルムズ海峡で石油タンカーが機雷に接触し炎上したと主張した。"
+  "last_manual_note": "米国がイランに数日以内の直接協議を求めたと報じられた。イランはタンカー2隻がホルムズ海峡で触雷したと主張し、JMICは更なる攻撃を警告した。"
 }
