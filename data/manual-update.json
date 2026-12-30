@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29T09:31:46+09:00",
+  "updated_at": "2026-12-30T09:32:19+09:00",
   "auto_generated": true,
   "source": "Claude（Opus 5.6） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-12-24",
-    "age_days": 5,
+    "age_days": 6,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-28",
+    "timeline_updated": "2026-12-29",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,43 +15,43 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-29"
+    "judgment_date": "2027-03-30"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 9,
+    "A_diplomacy_pct": 8,
     "B_partial_blockade_pct": 63,
-    "C_full_blockade_pct": 8,
+    "C_full_blockade_pct": 9,
     "D_escalation_pct": 20
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      9,
-      10
+      7,
+      9
     ],
     "B_partial_blockade_pct": [
       61,
-      64
+      63
     ],
     "C_full_blockade_pct": [
       8,
-      9
+      11
     ],
     "D_escalation_pct": [
       19,
-      21
+      22
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "米国が直接協議を求めたが、イランは制裁解除と海上封鎖の終了が先だとして拒んだ。",
+      "text": "米国が直接協議を求めたが、イランは制裁解除と海上封鎖の終了が先だとして拒否した。",
       "items": [
-        21,
-        26
+        32,
+        33
       ],
       "sources": [
         {
@@ -62,45 +62,38 @@
           "published": "2026-12-28"
         },
         {
-          "source": "Reuters",
-          "domain": "www.reuters.com",
-          "title": "US asked Iran for direct talks, says senior Iranian official - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+          "source": "The New York Times",
+          "domain": "www.nytimes.com",
+          "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWVEemlESUhLcmJXLVBPQUVyMXdaVW1XeHRNek1tTDRtQlM3WVhGal9vVk1td1MweTVQZWhUSlVkODlxbFczdWRiRVNjQ1VNRXhfemR6c0cyMFNoaGcwR1N5Q2lFM3NOemZXZ2FZaUlCTTdwLWdhTTVQMkQyaTJaemJBaw?oc=5",
           "published": "2026-12-28"
         }
       ]
     },
     {
-      "text": "ホルムズ海峡のオマーン付近でタンカー2隻が被弾した。",
+      "text": "米軍はイランの機雷敷設用無人艇を破壊し、カタールのLNG船などへの攻撃も続いている。",
       "items": [
-        4
+        12,
+        14
       ],
       "sources": [
         {
-          "source": "investingLive",
-          "domain": "investinglive.com",
-          "title": "Two tankers struck near Oman in Strait of Hormuz, testing oil market's calm - investingLive",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjZNNnFkb3hDZ0pkeVFzYU5makdjSXVmSGZUbnJuYmgwMV8wVjQ5RU1IelFqLXlwRDZxVVhiZTBIeXVBSzVteWV4dVVMU1Z4SV9ZSEcwM0VRY1RVcXprTUJRVjZYYkpVeTBGcEtYcTdHbmdiTW9MYmYtLTBsOWhPaFp2QVNsWVhHS200aHQxQXpCTG1BNGRsUUl4bV9INUtiQllGZEYtUVl4QjhxS2lCQXB3NA?oc=5",
-          "published": "2026-12-29"
-        }
-      ]
-    },
-    {
-      "text": "IRGCは、タンカー2隻が機雷に触れたと主張した。",
-      "items": [
-        28
-      ],
-      "sources": [
+          "source": "gCaptain",
+          "domain": "gcaptain.com",
+          "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens - gCaptain",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXFJRDFaZU0xaDhWUVluUXNkWmZkUTEwOVlwSy1iNzE2c05zWGNFa2xyYUNUcGVTWmFWcDI0dVhKdFdDQUJTc0VCZ3ZrY3RfMU44TWlCMG9JRTVBTGptRVZEbVlleGNndWJfZ2xSMVFKX3JjZVRCVDhSbmpaZVVJV2FkVWpyWXJYRGoxMFpWbF9KNFR5WFZ1RElWTGtURzVCLWc?oc=5",
+          "published": "2026-12-30"
+        },
         {
-          "source": "The New Region",
-          "domain": "thenewregion.com",
-          "title": "IRGC says two tankers hit naval mines in Strait of Hormuz - The New Region",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NT0Z2UXF5Xy1BLVVrV3JXa3ZZZjV3eDhFcVgyRThKd2pFRldjR0ZvUjJyTGk4TjJpdndad0VFUUg1LTFrcXl6LUJQdw?oc=5",
-          "published": "2026-12-28"
+          "source": "Democracy Now!",
+          "domain": "www.democracynow.org",
+          "title": "U.S. Says It Sank Iranian Mine-Laying Drone as More Ships Are Struck Near Strait of Hormuz - Democracy Now!",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaEMzNFVRWG1mVU9DdlRBWnlyUEl4bG0tZlREd1pJSlNBU0ZhYk1XX3pEUkVwaTdXV3dpQ1FPQW1uRXBFcnZ6UFkwaWVXcDQ0OW10QVRNLWp5Y0dDRHkwYVlkMDZXMjFONnBQZTFPSnlKN3B3VnluQXFGNGxrTUtYQWhZc1hXOGlNQWdiaXJyclNtYVZFSXFyMW9jLW16Z3NHZzJPbElKamdTa25WdEhtODlkMXFMUm1TTjVXNURva2g3RzJaWkJxQmNGbi11QzhxWHFCVQ?oc=5",
+          "published": "2026-12-30"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "米国が直接協議を求めたが、イランは制裁解除と海上封鎖の終了が先だとして拒んだ。ホルムズ海峡のオマーン付近でタンカー2隻が被弾した。IRGCは、タンカー2隻が機雷に触れたと主張した。"
+  "last_manual_note": "米国が直接協議を求めたが、イランは制裁解除と海上封鎖の終了が先だとして拒否した。米軍はイランの機雷敷設用無人艇を破壊し、カタールのLNG船などへの攻撃も続いている。"
 }
