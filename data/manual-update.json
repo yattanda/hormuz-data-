@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-30T09:32:19+09:00",
+  "updated_at": "2026-12-31T09:32:13+09:00",
   "auto_generated": true,
   "source": "Claude（Opus 5.6） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-12-24",
-    "age_days": 6,
+    "age_days": 7,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-29",
+    "timeline_updated": "2026-12-30",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,85 +15,108 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-30"
+    "judgment_date": "2027-03-31"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 8,
-    "B_partial_blockade_pct": 63,
+    "A_diplomacy_pct": 9,
+    "B_partial_blockade_pct": 46,
     "C_full_blockade_pct": 9,
-    "D_escalation_pct": 20
+    "D_escalation_pct": 36
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      7,
+      8,
       9
     ],
     "B_partial_blockade_pct": [
-      61,
-      63
+      45,
+      50
     ],
     "C_full_blockade_pct": [
-      8,
-      11
+      7,
+      10
     ],
     "D_escalation_pct": [
-      19,
-      22
+      34,
+      37
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "米国が直接協議を求めたが、イランは制裁解除と海上封鎖の終了が先だとして拒否した。",
+      "text": "トランプ氏が対イラン協議を招集し、攻撃再開の是非を検討している。",
       "items": [
-        32,
-        33
+        3,
+        4
       ],
       "sources": [
+        {
+          "source": "Ynetnews",
+          "domain": "www.ynetnews.com",
+          "title": "Trump convenes Iran talks as Israel goes on high alert over possible US attack - Ynetnews",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84cGYycGVyOHEzZjI5TjFZNjZzVjNMZU1GYnlJcHZMNEF0V3pOM0ltakMyaXBBYUQzeGZZb3huZVdiNk9oUmdQeXB4bVBLYXFjNXA5UWJB?oc=5",
+          "published": "2026-12-31"
+        },
+        {
+          "source": "Around Prague",
+          "domain": "aroundprague.cz",
+          "title": "Iran Vows to Break U.S. Blockade as Trump Weighs Whether to Resume Strikes - Around Prague",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSmh0bDV6eGlJSTlnTXJReXg0WVg5eW5HQWk1RjNxak1velRjR0tLYzJsMlhjS3QzNUdHS0s1ZG85T1l6WGFERzY0anVoTXI5VktKNk1YREhWOEQtQnhHemtRd09vNm93eTFpY2lDcTJqQzJvX2p4QWdOQTNNV1VLVGxfQkx5dnNFV3hlMzV0OFVBZE9xbW1WU2g2cF9TU1Ftb2ZlUE4zUkYwQ3V1ZE1wSw?oc=5",
+          "published": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "text": "イランは制裁と海上封鎖の解除なしの協議を拒否。",
+      "items": [
+        28,
+        38
+      ],
+      "sources": [
+        {
+          "source": "Haaretz",
+          "domain": "www.haaretz.com",
+          "title": "Iran Rejects U.S. Direct Talks Offer Unless Sanctions and Naval Blockade End - Haaretz",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQU0tjTVBuWXdxTGE4eGxyaGcwWEQ3MjFDaXRGSG5pWEtiWk85YzMzZ2EyaVJoN1ZGZDl1djRVUHpfcmRkVlUtVlRkSVFnQnc5NTh1U2JBVWpUS3N5dEVCUDllaEJNSFhFNUpqZDdrNVFZU1UtT2FBbnBuUTQ0eWZ1WUgtOHJ2OUIweFdWUlBjZTItbVBFRGdqeXZoTXBZTHplOG1JdmRpQmpCeGt3NzRTdzEySDJsVzRLaVFvRkQ0QXljT2NkaUVaOE03V2VPQ2pnNG9ZdFhZeEpEOWpicXdNUkxOZFVyS1FqeXhIbEJsREtocnAtOFAwWW5pRkdYekUxblVBMS16bngtSWZt?oc=5",
+          "published": "2026-12-29"
+        },
         {
           "source": "Reuters",
           "domain": "www.reuters.com",
           "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
           "published": "2026-12-28"
-        },
-        {
-          "source": "The New York Times",
-          "domain": "www.nytimes.com",
-          "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWVEemlESUhLcmJXLVBPQUVyMXdaVW1XeHRNek1tTDRtQlM3WVhGal9vVk1td1MweTVQZWhUSlVkODlxbFczdWRiRVNjQ1VNRXhfemR6c0cyMFNoaGcwR1N5Q2lFM3NOemZXZ2FZaUlCTTdwLWdhTTVQMkQyaTJaemJBaw?oc=5",
-          "published": "2026-12-28"
         }
       ]
     },
     {
-      "text": "米軍はイランの機雷敷設用無人艇を破壊し、カタールのLNG船などへの攻撃も続いている。",
+      "text": "海峡付近ではタンカーの炎上が相次ぐ。",
       "items": [
-        12,
-        14
+        1,
+        6
       ],
       "sources": [
         {
-          "source": "gCaptain",
-          "domain": "gcaptain.com",
-          "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens - gCaptain",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXFJRDFaZU0xaDhWUVluUXNkWmZkUTEwOVlwSy1iNzE2c05zWGNFa2xyYUNUcGVTWmFWcDI0dVhKdFdDQUJTc0VCZ3ZrY3RfMU44TWlCMG9JRTVBTGptRVZEbVlleGNndWJfZ2xSMVFKX3JjZVRCVDhSbmpaZVVJV2FkVWpyWXJYRGoxMFpWbF9KNFR5WFZ1RElWTGtURzVCLWc?oc=5",
-          "published": "2026-12-30"
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+          "published": "2026-12-31"
         },
         {
-          "source": "Democracy Now!",
-          "domain": "www.democracynow.org",
-          "title": "U.S. Says It Sank Iranian Mine-Laying Drone as More Ships Are Struck Near Strait of Hormuz - Democracy Now!",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaEMzNFVRWG1mVU9DdlRBWnlyUEl4bG0tZlREd1pJSlNBU0ZhYk1XX3pEUkVwaTdXV3dpQ1FPQW1uRXBFcnZ6UFkwaWVXcDQ0OW10QVRNLWp5Y0dDRHkwYVlkMDZXMjFONnBQZTFPSnlKN3B3VnluQXFGNGxrTUtYQWhZc1hXOGlNQWdiaXJyclNtYVZFSXFyMW9jLW16Z3NHZzJPbElKamdTa25WdEhtODlkMXFMUm1TTjVXNURva2g3RzJaWkJxQmNGbi11QzhxWHFCVQ?oc=5",
-          "published": "2026-12-30"
+          "source": "Howl.Link",
+          "domain": "t.co",
+          "title": "Fifth oil tanker burns near Strait of Hormuz: Iranian Navy - Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zaWx2U2gwdmJmOFF0emIxbURuMDMxTkUwaFIyZUxsVW44OFhCVTY0WEQ2Qkc4VDZOZm1z?oc=5",
+          "published": "2026-12-31"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "米国が直接協議を求めたが、イランは制裁解除と海上封鎖の終了が先だとして拒否した。米軍はイランの機雷敷設用無人艇を破壊し、カタールのLNG船などへの攻撃も続いている。"
+  "last_manual_note": "トランプ氏が対イラン協議を招集し、攻撃再開の是非を検討している。イランは制裁と海上封鎖の解除なしの協議を拒否。海峡付近ではタンカーの炎上が相次ぐ。"
 }

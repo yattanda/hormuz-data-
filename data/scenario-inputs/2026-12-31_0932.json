@@ -1,0 +1,367 @@
+{
+  "at": "2026-12-31T09:32:13+09:00",
+  "context_sha256": "09557a67d21b4da006444323b4cc4afa354601560c91c92f09092d8b4ee47f48",
+  "feeds_version": "v3",
+  "items": [
+    {
+      "n": 1,
+      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "source": "Al Jazeera",
+      "domain": "www.aljazeera.com",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "published": "2026-12-31T00:00:00+00:00",
+      "feed": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "n": 2,
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "source": "BBC",
+      "domain": "feeds.bbci.co.uk",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T21:03:27+00:00",
+      "feed": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "n": 3,
+      "title": "Trump convenes Iran talks as Israel goes on high alert over possible US attack - Ynetnews",
+      "source": "Ynetnews",
+      "domain": "www.ynetnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84cGYycGVyOHEzZjI5TjFZNjZzVjNMZU1GYnlJcHZMNEF0V3pOM0ltakMyaXBBYUQzeGZZb3huZVdiNk9oUmdQeXB4bVBLYXFjNXA5UWJB?oc=5",
+      "published": "2026-12-30T20:33:07+00:00",
+      "feed": "https://news.google.com/rss/search?q=Iran+US+talks+OR+negotiations+OR+mediation+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 4,
+      "title": "Iran Vows to Break U.S. Blockade as Trump Weighs Whether to Resume Strikes - Around Prague",
+      "source": "Around Prague",
+      "domain": "aroundprague.cz",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSmh0bDV6eGlJSTlnTXJReXg0WVg5eW5HQWk1RjNxak1velRjR0tLYzJsMlhjS3QzNUdHS0s1ZG85T1l6WGFERzY0anVoTXI5VktKNk1YREhWOEQtQnhHemtRd09vNm93eTFpY2lDcTJqQzJvX2p4QWdOQTNNV1VLVGxfQkx5dnNFV3hlMzV0OFVBZE9xbW1WU2g2cF9TU1Ftb2ZlUE4zUkYwQ3V1ZE1wSw?oc=5",
+      "published": "2026-12-30T20:22:53+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+strait+Iran+blockade+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 5,
+      "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+      "source": "Al Jazeera",
+      "domain": "www.aljazeera.com",
+      "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+      "published": "2026-12-30T19:08:05+00:00",
+      "feed": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "n": 6,
+      "title": "Fifth oil tanker burns near Strait of Hormuz: Iranian Navy - Howl.Link",
+      "source": "Howl.Link",
+      "domain": "t.co",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zaWx2U2gwdmJmOFF0emIxbURuMDMxTkUwaFIyZUxsVW44OFhCVTY0WEQ2Qkc4VDZOZm1z?oc=5",
+      "published": "2026-12-30T18:13:38+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+strait+Iran+blockade+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 7,
+      "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post",
+      "source": "The Washington Post",
+      "domain": "www.washingtonpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
+      "published": "2026-12-30T18:00:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=Iran+war+oil+price+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 8,
+      "title": "Year in Review: How the Strait of Hormuz Became Shipping’s Defining Crisis of 2026 - WWD",
+      "source": "WWD",
+      "domain": "wwd.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUpwcnplZUt5RHlSUU5KMFJ3Q1JFLVhpX2hrT0J1Z2JXdjRPaVIxeXNqOFI5YXRuWDRxT21DWjNJQ3dGRzJEdndSNGZfVmZCbUFaTkZ3bTN4cy11MkFvajRkRlUydDN2a1NpRm52V2tDTG1QQ1cxYnlFS1RCWVc3SjItb0RjZXp5UEl6eVhSekczaWhjY0g1WV8zLVpIVEVfS0lsZlZaQU1qYTJTeU01QnZsQXJwZFBhaWc?oc=5",
+      "published": "2026-12-30T17:01:12+00:00",
+      "feed": "https://news.google.com/rss/search?q=war+risk+insurance+tanker+Hormuz+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 9,
+      "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks - Bloomberg",
+      "source": "Bloomberg",
+      "domain": "www.bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTc3Y1BkeWplSXB2enk1MUtMVzBELUx3ZWE3VEtodXhxQ0tmdkFfZ1hneldkZzliNExEZ2xaZUN1clNaSXI1cUtzUE5Ddk96anNIaUw5U0xMY3JTUVNPc0tkWlhjUFFMQTZMa3FKOXZzZ2cwcUktRXhNV3ZJelRzX0hvbE9ZaDBWVmN1bW56M0xqSzU4YW02cDBNQlZyM3FpbFhqRWh6ZS1SMkROV0FybUNFU0Y?oc=5",
+      "published": "2026-12-30T16:05:06+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+oil+flow+tanker+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 10,
+      "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts - Financial Times",
+      "source": "Financial Times",
+      "domain": "www.ft.com",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRFpsTGU1Tm1GVUFwMFU1OGhRV2UxQWxpVDBydWlPWGRXdDllRm5hV0d5R3JrdjB1V3NQSG1paG9tWGEtN2QxUEVnbXVpT24zMFM1a2U5dWQ2dER1MU5JWGFNT0R6dWJ5MWw5VGJDNVZ4elYybzJYZVg1WENrdFZFeGRXSkg?oc=5",
+      "published": "2026-12-30T15:27:47+00:00",
+      "feed": "https://news.google.com/rss/search?q=Iran+war+oil+price+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 11,
+      "title": "Iran’s Guards Say Two Tankers Hit Mines in Strait of Hormuz - EnergyNow.com",
+      "source": "EnergyNow.com",
+      "domain": "energynow.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamJLVm5XOWtabTJVVmRTZHgwMkxqdGtFdHhYYU5HYzBGdlhlQ19hcjZyTjRPWTJ6X1ZKYmtPdjIyMVc4ZWw5eWIya284SThKQ2ZVWm14MlljRjlfRHVFd1ZsRlBZWG5qdzh5OERHOVI1azM3REMya08xcW1oWHlXdG5YTUdINi1EcDR2WUQxczg0QVE?oc=5",
+      "published": "2026-12-30T13:44:54+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+ship+attacked+OR+seized+OR+mine+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 12,
+      "title": "AMERICAN ENERGY SNAPSHOT: Beyond Hormuz – The Pressures Keeping Fuel Markets Tight - EnergyNow.com",
+      "source": "EnergyNow.com",
+      "domain": "energynow.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVlFjYjEweHQ5SUhBM2hWUEpaMWs0QnktcWQ5aGpUMHVQQ2VVLXFJWGwyVzJNWWgzcUF3cEEyY2doV3djeTBxNlVBaGJZWjFQY1JPSDNqQ1RLblBkVmRkeEtPTlhtVTJ0NXdqdlJIMEFxRmc5bEpUTGdEVlRCbDRQZnlQaHkxT2tyVjU0cHlyZzVhYUFEYnNUdXM5N1I2ZFdTbjBuWjFtcUR5dGhCdnk0?oc=5",
+      "published": "2026-12-30T13:38:48+00:00",
+      "feed": "https://news.google.com/rss/search?q=war+risk+insurance+tanker+Hormuz+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 13,
+      "title": "How a Houthi Blockade in the Red Sea Tightens Iran’s Grip on Global Energy Supplies - EnergyNow.com",
+      "source": "EnergyNow.com",
+      "domain": "energynow.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEJndXMtbHRQb1Q1YnhKMk1vdGtSUG5GWGdDZHRMOUFwbVVDM3V0OHVCTzVhemt2clNmZFFTUjRKa05kdFNLYUNrTU9fQ1dHQnpCLWJ5YzFqazJESlhBOGtCU1F0MlVaVHBzbG5Bcmx3b1ZNS0E3X2pkNTF5TXVIUC1KMVJqNUNHZThmNF83T05jUHN5QzFlMmU1SzBpMkJQVWdUSFJlbGNXUVgxdGJ3cFN1dw?oc=5",
+      "published": "2026-12-30T12:18:03+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+strait+Iran+blockade+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 14,
+      "title": "Why Iran has warned South Korea over naval operations near Hormuz - Al Jazeera",
+      "source": "Al Jazeera",
+      "domain": "www.aljazeera.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0oxWGVZRWVFNHNDU0pOWS01SW5GRUlSWmo4czNxN0lMTW1pQm5rTHRBOVAwYnNtd2QwRGdtZFdiUGtQbG8tcTFnZkhOcGdIa2lXRW80WmFrOHFJQks5ZFUtVjNBMFMyM2Zqd0ZXckZILUJnbGxtVVprUlcyYXVtYTFlLTNVYTdGQ2Y1ZldGYV9Bc1RPZHlSWW9ZWnZpTG9sdkZSM0ZYbHNzcFXSAbABQVVfeXFMT21mdklZNExuOWNoN2xjczVLSlM3andKX0dkYXB1ZlgtQmV4OFdDbjBKLUNtNG15OFhSZmd2V2lCMTEwOFhnY21EWGJTc0lzRzZfdUpXTERJQmppaTJRMndvR0JuQ1UwUkh0bmdtanlLaHh0S3NtUnl5V1N0SkVMVXYyNE9xMjBkdkhTNF9rWlBQQ2FVaDg2MmJZLWQtQUxOV1hQNEh1T1lfM3pGY25pOHA?oc=5",
+      "published": "2026-12-30T10:52:28+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+strait+Iran+blockade+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 15,
+      "title": "Iran will keep Strait of Hormuz closed and break US blockade, Khamenei aide says - Iran International",
+      "source": "Iran International",
+      "domain": "www.iranintl.com",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBteWczQUp4U2wwZzdZeld2dXpYSzFKSTEtQXBJUGJXSnN6NjgwM1Y1LTk2UTFETmJrSWp0Y0Rpdzc5RFVyXzdJZ2pfdnZ5RVhCWlE?oc=5",
+      "published": "2026-12-30T09:23:48+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+strait+Iran+blockade+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 16,
+      "title": "Caribbean geopolitical risks could reshape 2027 oil market outlook - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "domain": "www.aa.com.tr",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHB2SkZkaEZQWWZpbXlKRUt5cTk4REppdTVfSGcycEFHU3VkOFQ0eC10aHhSaXJ0TW9ib1o0d1FBNDUtNUsyQXUtcWFvN1hqbVRPWDRvM0kzRDFfdm9zZ0NjTURiX0RSQlExNXMzekRJd1dhLUdiOGZLYV9pZ3kycFdsZVRVcWtSa3NLLVlHcEtiVi1pTGF2cFNoSUZtcXFOdjJxMzBMUkYtYy1j0gG0AUFVX3lxTE5tRHQxWEtSdFZaa2NPMUhNUlJ2YW5wdzNyMmsxZXVSRkwxRmwwOFBaX0VRaF9jN3p1eWo3Um14bWdfWnhSbFdpOUYtQkxYM3k2ZXprTXBZZm1BOWlpYmcxT2pHVHJaUGplcWxrcHQyaFRYaG9IZnhfal9XaHp1aHNENTB1cUhzS0szcnlaQ25FXzVJM3NOVXEyOHdNZmlkTjFkUERPaEpoYnRBc1k1QW9EdXJGcQ?oc=5",
+      "published": "2026-12-30T09:18:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=war+risk+insurance+tanker+Hormuz+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 17,
+      "title": "Oil rebounds from four-month low amid Hormuz, Kuwait attacks - Al-Monitor",
+      "source": "Al-Monitor",
+      "domain": "www.al-monitor.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQai01WGZueUtOeHVwczk2NVBMV2dod0ZhNTVwVEdFVmhuVkVJRHN5LXEzaDJVSEgxbk9sRU5qdU1wdDYxY0YwMmRHbGRmQlBPVFVCM2hxWF83V285VHBTVTB1RkV5dHdLMENEOHl2TGNvQ2ZWSDg4OEdqMHNmM2piR3BDcVJ0Yk1YQTBuREcxdG9UdzdRelNnNkVLOFVGTElH?oc=5",
+      "published": "2026-12-30T03:32:08+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+ship+attacked+OR+seized+OR+mine+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 18,
+      "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next. - WSJ",
+      "source": "WSJ",
+      "domain": "www.wsj.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
+      "published": "2026-12-30T03:00:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=Iran+war+oil+price+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 19,
+      "title": "The Iran War Didn’t Break Global Oil Markets - The Dispatch",
+      "source": "The Dispatch",
+      "domain": "thedispatch.com",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR2RXS3lESXg5U0lPZ2tQb0RrNlF2dnFjdFZKSllKeWZXMHctVXRwcG5lZ3d2blNoX3hTUk5kLTBqYURpSmpBZ2ltQThYNEdDRl82dWpjdU96THgxTEExUjJZNHNYNF9PV0hVaG05dFpXckc0R3BkdjBGNld6UW56eHRPZHc?oc=5",
+      "published": "2026-12-29T18:50:25+00:00",
+      "feed": "https://news.google.com/rss/search?q=Iran+war+oil+price+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 20,
+      "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+      "source": "New York Times",
+      "domain": "rss.nytimes.com",
+      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+      "published": "2026-12-29T16:47:43+00:00",
+      "feed": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml"
+    },
+    {
+      "n": 21,
+      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+      "source": "New York Times",
+      "domain": "rss.nytimes.com",
+      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+      "published": "2026-12-29T15:51:46+00:00",
+      "feed": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml"
+    },
+    {
+      "n": 22,
+      "title": "U.S. Says It Sank Iranian Mine-Laying Drone as More Ships Are Struck Near Strait of Hormuz - Democracy Now!",
+      "source": "Democracy Now!",
+      "domain": "www.democracynow.org",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaEMzNFVRWG1mVU9DdlRBWnlyUEl4bG0tZlREd1pJSlNBU0ZhYk1XX3pEUkVwaTdXV3dpQ1FPQW1uRXBFcnZ6UFkwaWVXcDQ0OW10QVRNLWp5Y0dDRHkwYVlkMDZXMjFONnBQZTFPSnlKN3B3VnluQXFGNGxrTUtYQWhZc1hXOGlNQWdiaXJyclNtYVZFSXFyMW9jLW16Z3NHZzJPbElKamdTa25WdEhtODlkMXFMUm1TTjVXNURva2g3RzJaWkJxQmNGbi11QzhxWHFCVQ?oc=5",
+      "published": "2026-12-29T15:28:49+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+ship+attacked+OR+seized+OR+mine+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 23,
+      "title": "Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes - WSJ",
+      "source": "WSJ",
+      "domain": "www.wsj.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTdOQk1QQkV0YUZQbFRBYVVwcHhJNDVMNlFackNmR3hPbGhJc25DdTNSVlByZHJUalVMdGgzMElaVmJKd2NVaElRckp3WGhZV0NESWxhUmkyMTRXSURUTzZ6MVY2QTZlMzJmTEdGSndyQi00ZnItTUVmYUk2bUlaSVYyMFBOcmQtekMtNFNoNXZjR1pNVHlYcExkR3JxY2R4VlZad2ZwdGwzSzRiYTZ6cUhfQ0lJcTQ?oc=5",
+      "published": "2026-12-29T15:21:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=war+risk+insurance+tanker+Hormuz+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 24,
+      "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns - Kitco",
+      "source": "Kitco",
+      "domain": "www.kitco.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYWpfUlB0MDdiZ3QzQlpPOXoydzJuTDNncUtpeWJqdVNsU3ZJUWlQYlY5NEI3dmpac2xYRjJub0F5T3ZIeEhBaFJiUlJlaFdqM01VckhpV3FwcHpxZHdUTnpfLVlMNXplb3Zfajk1MXhCNms3V0poRml6RE9VMVpxNFhjcmpmTUROMGw5UVlnUnV6RnFpTW4tOC02ajdMelh5RzFNQWJkazg4eHRtM09kWmo2MVRpS2M2YnJjbQ?oc=5",
+      "published": "2026-12-29T15:04:36+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+oil+flow+tanker+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 25,
+      "title": "Oil Prices Fly Blind as the Hormuz Enigma Deepens: Bousso - EnergyNow.com",
+      "source": "EnergyNow.com",
+      "domain": "energynow.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQekw1WFJNUFRkc2k0UVUyRWEzSXJLV25ldkdCcC1hTDM4Y3N5amZGV3NXUWN1VHZUMVVMS3ktejJTbkJBQmoyMHFkeER4Y0E3b2VFYzlLY1lPaW5NZzY4U3BQUjNMR1duQVJoNTVpMXhJQnBuUGx6by1EWnYzOXNpY1FYSG16VXlISFh3NXlGcWs?oc=5",
+      "published": "2026-12-29T12:54:17+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+oil+flow+tanker+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 26,
+      "title": "Yearender: How Strait of Hormuz became a global flashpoint and the banner headline of 2026 - TRT World",
+      "source": "TRT World",
+      "domain": "www.trtworld.com",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xb19jVEdqODktSmotaUtUaXdnMG4yY2lfbjkxX3kyQk9RMnBsMWhtNW1IUzZSVDk5SU1qTXh5c29lNExpdy1vcnFIeUlWSVNIUVZ0RHhHT1Y?oc=5",
+      "published": "2026-12-29T10:38:48+00:00",
+      "feed": "https://news.google.com/rss/search?q=war+risk+insurance+tanker+Hormuz+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 27,
+      "title": "Oil Edges Higher As Fresh Tanker Attacks Stoke Supply Concerns - Nasdaq",
+      "source": "Nasdaq",
+      "domain": "www.nasdaq.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnN2NzBKM0pzMDRQbmFRU0hZeWNNaExiYjdvYlZtdHNkdTBCRldBaldKeXJkdG82SUY0bkFNVkRRR2tiVEt4a2tjVkNGLWVFT2diX1RRcUZMblhEbGllRDA2c0dTMzQwUkxCUVlTVmg3WEtiQXhLLTlnU3dhQURMODNUTTgwTGVFNURSV2huUElVX2Zzc1E?oc=5",
+      "published": "2026-12-29T10:01:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+oil+flow+tanker+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 28,
+      "title": "Iran Rejects U.S. Direct Talks Offer Unless Sanctions and Naval Blockade End - Haaretz",
+      "source": "Haaretz",
+      "domain": "www.haaretz.com",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQU0tjTVBuWXdxTGE4eGxyaGcwWEQ3MjFDaXRGSG5pWEtiWk85YzMzZ2EyaVJoN1ZGZDl1djRVUHpfcmRkVlUtVlRkSVFnQnc5NTh1U2JBVWpUS3N5dEVCUDllaEJNSFhFNUpqZDdrNVFZU1UtT2FBbnBuUTQ0eWZ1WUgtOHJ2OUIweFdWUlBjZTItbVBFRGdqeXZoTXBZTHplOG1JdmRpQmpCeGt3NzRTdzEySDJsVzRLaVFvRkQ0QXljT2NkaUVaOE03V2VPQ2pnNG9ZdFhZeEpEOWpicXdNUkxOZFVyS1FqeXhIbEJsREtocnAtOFAwWW5pRkdYekUxblVBMS16bngtSWZt?oc=5",
+      "published": "2026-12-29T07:13:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=Iran+US+talks+OR+negotiations+OR+mediation+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 29,
+      "title": "Oil Prices Rise As Hormuz Tanker Attacks Renew Supply Concerns - Forbes Middle East",
+      "source": "Forbes Middle East",
+      "domain": "www.forbesmiddleeast.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUNRRnlkUWt2MDU3MEt4YVM5UkFBZjhXVWtoS0IyLUNCdHRocFVMbDhRVEZ5R05DTEtQcnlvUFNjZGxKSzdFNkczcXR5WjBXOG9Za2I0TzdtUjJSRDZaczFxa0ktbW9UZFZ3LXkya2E0dHJZUVMzQlJWMnJ3dVNqTzQ1MTJ2dFFXOWxkWmhvRC1nTG14NlRacGJTdVRMZlZEa2N1ZnFybHJSSTdkVEJ2NWZ3?oc=5",
+      "published": "2026-12-29T06:38:32+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+oil+flow+tanker+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 30,
+      "title": "Iran Update, December 28, 2026 - Institute for the Study of War",
+      "source": "Institute for the Study of War",
+      "domain": "understandingwar.org",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3RPV00waTVMY1NtLS1IYzNWWmtrR1BMWExqX2JjUTRRSmhtQWwwSFdibHBTcTdBOU42czA1RG4xaHRSQ3NXQ3ZERDhsdG5ldnZoX25tRzdDS2Q4MTdNSENGVVppMF9sNzNBOTVMNzYyc245NHg3T0NTS0NJMGFhaERsT0xtQQ?oc=5",
+      "published": "2026-12-29T04:18:13+00:00",
+      "feed": "https://news.google.com/rss/search?q=Iran+US+talks+OR+negotiations+OR+mediation+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 31,
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks - CNBC",
+      "source": "CNBC",
+      "domain": "www.cnbc.com",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5",
+      "published": "2026-12-29T03:59:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+strait+Iran+blockade+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 32,
+      "title": "Iran Continues Harassing Vessel Traffic With Three More Strikes - The Maritime Executive",
+      "source": "The Maritime Executive",
+      "domain": "maritime-executive.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNak5DSU1ERFBhVm5nRkRCLTVIX2hXbjVya2NFcmtHVTVjRlRJZmZTbHpvTjhqWWNGUHNRVU5UNkZBTkhuMzYxMXo0NktoQjVkQWphTmw5MDc1Rm51Tkc4QVVGazhSOTMzd2x1dG8xTFd2UEsxVFBzcGVadG0xT1kxVXlHcms0dElnb0xVRGNlS1gwZDhfWXFPa0d4R0RmRzBqYmV6Ug?oc=5",
+      "published": "2026-12-29T01:32:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+ship+attacked+OR+seized+OR+mine+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 33,
+      "title": "Iran War Rerouted Oil, Spiked Pump Prices and Rattled Markets - Briefs Finance",
+      "source": "Briefs Finance",
+      "domain": "www.briefs.co",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEpXMG1MWTZBaDZCVG5RbzNpbUJoNGZNcXRnNjU2VW5hZG8tQjU3VnFGVGFYUDlySGg4S3ZsQ2ttbGpxLU1RUnJZMXlOamVaTW1pZ3NIbnhSS3gyangzbzhBck1PdTZjMk9lMXRmRjc4d085dnA5RXliRFRQNHJkb3BEQW5xVHZHVEh6NmdTSzVTdw?oc=5",
+      "published": "2026-12-28T21:00:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=Iran+war+oil+price+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 34,
+      "title": "Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
+      "source": "WSJ",
+      "domain": "www.wsj.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGo2MmlqZ1pDSEJFdGE3LUhsREtTYmdWdE1RTDcwbHpSQVVWYWdJaWllWS1oQndBN3liUWtDVjZYZ1pYU01HSWU5WUpIVm81WVBjZWthQWsxNk5BZ2E1a2tJUmlZT3dTYUhVUWR1Zm9uQ1FUVlZ1aElOVXEtN3ZPRVFWX2E5bU1xeWZDYS1rYmYydkp4Y2R1ZW5CdkJEWnVab3pr?oc=5",
+      "published": "2026-12-28T17:03:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=Iran+US+talks+OR+negotiations+OR+mediation+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 35,
+      "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban - Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "domain": "oilprice.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc2dLX0ZXd05heHh2QklXSTlTV212TWI5YmdtY3RGVzBUa3B1X0xGQVhuNUFCb1RHcXBDZTBqM09jY2s5bmtRV0plYi1PWk9vU3JjbDhXdHNLN2p0aUllRjRWQ1VxU3ktS1oteXoxd2J0bnZrTVEzUkRJM3M1VTNnWWw0N1hxMHpuZ0J0Q0ExTWtBNDFnbURFR1pqVWRCQ3FGOHlwOV9IN3F0UdIBrwFBVV95cUxQVzlXNy0tQjB5cTdmbWRac0dCMTJCUE5VZmRlRzF4Q1JhLVk0MFpTdTIzSGh3MXloTTZSV3hvSHdnSW5OVDZqODBONUo4UXlrYjZPRHR4bTZ4SXFyY3dhN2tuLUh1VTZKek4tN3l3dUpvSVlaajFBMkpVeG5nMzl2a0tqS202T3MtVkhpb28ybFVPTl96SkVGUmN0ejBRdHZ2NlZ2bDRhNWZFVzFZTHRR?oc=5",
+      "published": "2026-12-28T17:00:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=Iran+war+oil+price+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 36,
+      "title": "Iran says direct talks with US ‘meaningless’ without addressing sanctions - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbW5Gd3o0eFlSZl9MVkVMQXRMY19XcXVhaGtMU2lVQWtyR01kMHVqVm1XbEhzV1dyaUhja3hyYjVkZ1FZSGZmZXBidkI5emJ4dkd0RHd4c3A3N0NmUDJVVnFQWktWaVZkMUtBS0NDdnZJaWVBcGZ1TVFsMFd3UC1RdFM5cFU0Z0x3cVpoT2dyb3dDZjVybHkxX255R1V0dzhoT3RaS1phSTVYaHJRd1FGZDBn?oc=5",
+      "published": "2026-12-28T11:53:22+00:00",
+      "feed": "https://news.google.com/rss/search?q=Iran+US+talks+OR+negotiations+OR+mediation+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 37,
+      "title": "Iran Steps Up Attacks on Ships in the Middle East - Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "domain": "oilprice.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd2x6YmpDLWFyMGJNMGo2WkppYXctQlNtNGNkS1pGMi04emZtb2t1S1ducmN3c0xmWEZWWkZXUDE4Sm8zSmZxTUoxdWtqYnVSLWZZb3c3Mi1vNmdFNTc4dWk2THFTekVvelZkUzRiOW1obzZWVTVwblo5d2tRY0R2TkpjRUVHdUIxNk16RWhZQTR0U2RFaXkzTjRsNk5sUdIBowFBVV95cUxQYWl2cko0V09adGNJdDFpQ1FmY0hWMExVMUdkX2NTVVhNdWZUeUVKbFpyRjFjems2Q0xTaU1MNlBCZGc1OEx1LVQycFQxWlRzUy04aVlqVXAxMTI1MFVaa2FNUW16YXpaU2ZxY0Y3T2N3QWk4Z3NscTM3Z2VqakNUWGZJSE9NN1gtbWQzWkVYWkg1ZmstU0UtckR0cGZ3QVpuMG9r?oc=5",
+      "published": "2026-12-28T10:25:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+ship+attacked+OR+seized+OR+mine+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 38,
+      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+      "source": "Reuters",
+      "domain": "www.reuters.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+      "published": "2026-12-28T10:20:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=Iran+US+talks+OR+negotiations+OR+mediation+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 39,
+      "title": "Oil edges lower with Hormuz flows and tanker attacks in focus - The Business Times",
+      "source": "The Business Times",
+      "domain": "www.businesstimes.com.sg",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0ZvWEs1U1I1VkMxT3hLSWtFc0REUkQ0cWxRbi16d01uQjRwcHBMOFl4bEVjcmFBVS01OXJjSjFsYlNVTmkzY2xnekNkRHN2Q1A2T0ZLRkZuS2otWHhCRjE5UzRLVzZUeWxJWkphY1dkWUhGRk9uV3o2dkpURzNKMTN4Z0FPTHMyRTUtanpKajBSU0w3X0xwRlgwLWkzQm1nWGY4SVBmZw?oc=5",
+      "published": "2026-12-28T01:02:00+00:00",
+      "feed": "https://news.google.com/rss/search?q=Hormuz+oil+flow+tanker+when:4d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "n": 40,
+      "title": "In Yemen, an Ancient Port City Girds for War",
+      "source": "New York Times",
+      "domain": "rss.nytimes.com",
+      "link": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
+      "published": "2026-12-27T13:35:15+00:00",
+      "feed": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml"
+    }
+  ]
+}
