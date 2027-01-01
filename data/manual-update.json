@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T09:32:13+09:00",
+  "updated_at": "2027-01-01T09:31:57+09:00",
   "auto_generated": true,
   "source": "Claude（Opus 5.6） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-12-24",
-    "age_days": 7,
+    "age_days": 8,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-30",
+    "timeline_updated": "2026-12-31",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,108 +15,92 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-03-31"
+    "judgment_date": "2027-04-01"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 9,
-    "B_partial_blockade_pct": 46,
-    "C_full_blockade_pct": 9,
-    "D_escalation_pct": 36
+    "A_diplomacy_pct": 6,
+    "B_partial_blockade_pct": 49,
+    "C_full_blockade_pct": 7,
+    "D_escalation_pct": 38
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      8,
-      9
+      6,
+      7
     ],
     "B_partial_blockade_pct": [
-      45,
-      50
+      47,
+      51
     ],
     "C_full_blockade_pct": [
-      7,
-      10
+      5,
+      8
     ],
     "D_escalation_pct": [
-      34,
-      37
+      37,
+      41
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "トランプ氏が対イラン協議を招集し、攻撃再開の是非を検討している。",
-      "items": [
-        3,
-        4
-      ],
-      "sources": [
-        {
-          "source": "Ynetnews",
-          "domain": "www.ynetnews.com",
-          "title": "Trump convenes Iran talks as Israel goes on high alert over possible US attack - Ynetnews",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84cGYycGVyOHEzZjI5TjFZNjZzVjNMZU1GYnlJcHZMNEF0V3pOM0ltakMyaXBBYUQzeGZZb3huZVdiNk9oUmdQeXB4bVBLYXFjNXA5UWJB?oc=5",
-          "published": "2026-12-31"
-        },
-        {
-          "source": "Around Prague",
-          "domain": "aroundprague.cz",
-          "title": "Iran Vows to Break U.S. Blockade as Trump Weighs Whether to Resume Strikes - Around Prague",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSmh0bDV6eGlJSTlnTXJReXg0WVg5eW5HQWk1RjNxak1velRjR0tLYzJsMlhjS3QzNUdHS0s1ZG85T1l6WGFERzY0anVoTXI5VktKNk1YREhWOEQtQnhHemtRd09vNm93eTFpY2lDcTJqQzJvX2p4QWdOQTNNV1VLVGxfQkx5dnNFV3hlMzV0OFVBZE9xbW1WU2g2cF9TU1Ftb2ZlUE4zUkYwQ3V1ZE1wSw?oc=5",
-          "published": "2026-12-31"
-        }
-      ]
-    },
-    {
-      "text": "イランは制裁と海上封鎖の解除なしの協議を拒否。",
-      "items": [
-        28,
-        38
-      ],
-      "sources": [
-        {
-          "source": "Haaretz",
-          "domain": "www.haaretz.com",
-          "title": "Iran Rejects U.S. Direct Talks Offer Unless Sanctions and Naval Blockade End - Haaretz",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQU0tjTVBuWXdxTGE4eGxyaGcwWEQ3MjFDaXRGSG5pWEtiWk85YzMzZ2EyaVJoN1ZGZDl1djRVUHpfcmRkVlUtVlRkSVFnQnc5NTh1U2JBVWpUS3N5dEVCUDllaEJNSFhFNUpqZDdrNVFZU1UtT2FBbnBuUTQ0eWZ1WUgtOHJ2OUIweFdWUlBjZTItbVBFRGdqeXZoTXBZTHplOG1JdmRpQmpCeGt3NzRTdzEySDJsVzRLaVFvRkQ0QXljT2NkaUVaOE03V2VPQ2pnNG9ZdFhZeEpEOWpicXdNUkxOZFVyS1FqeXhIbEJsREtocnAtOFAwWW5pRkdYekUxblVBMS16bngtSWZt?oc=5",
-          "published": "2026-12-29"
-        },
-        {
-          "source": "Reuters",
-          "domain": "www.reuters.com",
-          "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-          "published": "2026-12-28"
-        }
-      ]
-    },
-    {
-      "text": "海峡付近ではタンカーの炎上が相次ぐ。",
+      "text": "トランプ氏が対イラン攻撃の再開を検討し、イラン外相は「戦争の用意がある」と述べた。",
       "items": [
         1,
-        6
+        14
       ],
       "sources": [
         {
           "source": "Al Jazeera",
           "domain": "www.aljazeera.com",
-          "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-          "published": "2026-12-31"
+          "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+          "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+          "published": "2027-01-01"
         },
         {
-          "source": "Howl.Link",
-          "domain": "t.co",
-          "title": "Fifth oil tanker burns near Strait of Hormuz: Iranian Navy - Howl.Link",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zaWx2U2gwdmJmOFF0emIxbURuMDMxTkUwaFIyZUxsVW44OFhCVTY0WEQ2Qkc4VDZOZm1z?oc=5",
+          "source": "New York Times",
+          "domain": "rss.nytimes.com",
+          "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+          "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+          "published": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "text": "戦闘再燃の懸念の中、地域の外交努力が活発化している。",
+      "items": [
+        1
+      ],
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "domain": "www.aljazeera.com",
+          "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+          "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+          "published": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "text": "原油価格は6%超上昇した。",
+      "items": [
+        20
+      ],
+      "sources": [
+        {
+          "source": "BBC",
+          "domain": "feeds.bbci.co.uk",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-31"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "トランプ氏が対イラン協議を招集し、攻撃再開の是非を検討している。イランは制裁と海上封鎖の解除なしの協議を拒否。海峡付近ではタンカーの炎上が相次ぐ。"
+  "last_manual_note": "トランプ氏が対イラン攻撃の再開を検討し、イラン外相は「戦争の用意がある」と述べた。戦闘再燃の懸念の中、地域の外交努力が活発化している。原油価格は6%超上昇した。"
 }
