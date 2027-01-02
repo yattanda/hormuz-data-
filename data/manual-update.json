@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01T09:31:57+09:00",
+  "updated_at": "2027-01-02T09:31:34+09:00",
   "auto_generated": true,
   "source": "Claude（Opus 5.6） による推計（入力: Google ニュース検索・BBC・Al Jazeera・New York Times の公開RSS）",
   "context": {
     "updated": "2026-12-24",
-    "age_days": 8,
+    "age_days": 9,
     "stale_after_days": 30,
     "stale": false,
-    "timeline_updated": "2026-12-31",
+    "timeline_updated": "2027-01-01",
     "timeline_age_days": 1,
     "timeline_stale_after_days": 7,
     "timeline_stale": false,
@@ -15,92 +15,77 @@
   },
   "scenario_horizon": {
     "days": 90,
-    "judgment_date": "2027-04-01"
+    "judgment_date": "2027-04-02"
   },
   "war_risk_premium_manual": null,
   "war_risk_premium_verified": false,
   "war_risk_premium_source": null,
   "scenario": {
-    "A_diplomacy_pct": 6,
-    "B_partial_blockade_pct": 49,
-    "C_full_blockade_pct": 7,
-    "D_escalation_pct": 38
+    "A_diplomacy_pct": 1,
+    "B_partial_blockade_pct": 2,
+    "C_full_blockade_pct": 1,
+    "D_escalation_pct": 96
   },
   "scenario_range": {
     "A_diplomacy_pct": [
-      6,
-      7
+      1,
+      2
     ],
     "B_partial_blockade_pct": [
-      47,
-      51
+      2,
+      3
     ],
     "C_full_blockade_pct": [
-      5,
-      8
+      1,
+      1
     ],
     "D_escalation_pct": [
-      37,
-      41
+      94,
+      96
     ]
   },
   "scenario_samples": 5,
   "reported_figures": [],
   "note_sentences": [
     {
-      "text": "トランプ氏が対イラン攻撃の再開を検討し、イラン外相は「戦争の用意がある」と述べた。",
+      "text": "トランプ大統領は米国とイスラエルが対イラン攻撃を再開したと表明した。",
       "items": [
-        1,
-        14
+        6
       ],
       "sources": [
         {
           "source": "Al Jazeera",
           "domain": "www.aljazeera.com",
-          "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-          "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-          "published": "2027-01-01"
+          "title": "Trump says US and Israel have resumed strikes on Iran",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+          "published": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "text": "テヘランでは指導部が標的とされ、国内はほぼ全面的なネット遮断下にある。",
+      "items": [
+        1,
+        2
+      ],
+      "sources": [
+        {
+          "source": "New York Times",
+          "domain": "rss.nytimes.com",
+          "title": "Airstrikes on Tehran targeted Iran’s senior leadership.",
+          "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/airstrikes-on-tehran-targeted-irans-senior-leadership",
+          "published": "2027-01-02"
         },
         {
           "source": "New York Times",
           "domain": "rss.nytimes.com",
-          "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-          "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-          "published": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "text": "戦闘再燃の懸念の中、地域の外交努力が活発化している。",
-      "items": [
-        1
-      ],
-      "sources": [
-        {
-          "source": "Al Jazeera",
-          "domain": "www.aljazeera.com",
-          "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-          "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-          "published": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "text": "原油価格は6%超上昇した。",
-      "items": [
-        20
-      ],
-      "sources": [
-        {
-          "source": "BBC",
-          "domain": "feeds.bbci.co.uk",
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31"
+          "title": "Iran is under a nearly total internet blackout.",
+          "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
+          "published": "2027-01-02"
         }
       ]
     }
   ],
   "note_price_warnings": [],
-  "last_manual_note": "トランプ氏が対イラン攻撃の再開を検討し、イラン外相は「戦争の用意がある」と述べた。戦闘再燃の懸念の中、地域の外交努力が活発化している。原油価格は6%超上昇した。"
+  "last_manual_note": "トランプ大統領は米国とイスラエルが対イラン攻撃を再開したと表明した。テヘランでは指導部が標的とされ、国内はほぼ全面的なネット遮断下にある。"
 }
